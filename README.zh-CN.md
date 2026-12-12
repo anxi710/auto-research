@@ -1,6 +1,6 @@
 # 可迁移的科研工作流
 
-[![版本 0.1.15](https://img.shields.io/badge/version-0.1.15-blue)](skills/research-workflow/SKILL.md)
+[![版本 0.1.17](https://img.shields.io/badge/version-0.1.17-blue)](skills/research-workflow/SKILL.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![批量工具所需 Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#环境要求)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -69,6 +69,9 @@ Python 和工具徽章仅适用于可选的批量文献分析流程。
 分析时，助手会说明各项比较纳入了哪些样本，并寻找能推翻关键结论的反例。
 等待决定时可以先完成独立工作。
 对于独立任务，助手只创建所需的输出。
+
+使用[音视频资料](skills/research-workflow/references/workflow.md#use-recorded-sources)时，助手会标明相关时间段或原文位置。
+助手会区分直接观察、字幕、转述和研究主张。
 
 默认由研究者审核每个研究中间产出，再继续依赖它的工作。
 [人工审核流程](skills/research-workflow/references/human-review.md)规定产出版本、待决事项和显式限定范围的审核豁免。

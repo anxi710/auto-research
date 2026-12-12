@@ -2,7 +2,7 @@
 name: research-workflow
 description: Start or resume evidence-based research from project records or supplied material. Route literature, experiment, analysis, writing and review tasks. Evaluate requested workflow changes.
 metadata:
-  version: "0.1.15-review.1"
+  version: "0.1.17-media.1"
 ---
 
 # Research workflow
@@ -61,6 +61,7 @@ Do not substitute another outcome or change the protocol without approval.
 
 Separate source claims, observations, hypotheses and conclusions.
 Cite the relevant passage, figure, table or result path and state actual reading depth.
+For audio, video or transcripts, follow [recorded sources](references/workflow.md#use-recorded-sources) at the current stage.
 Preserve negative results, failed attempts and conflicts.
 Label synthetic examples.
 Never invent evidence, budgets or approvals.

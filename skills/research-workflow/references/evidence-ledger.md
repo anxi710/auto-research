@@ -147,6 +147,11 @@ The reviewer inspects the recorded page and section locations.
 The checker does not understand PDF page layout.
 It does not contact DOI services.
 
+The ledger has no time or frame locator.
+Keep [recording times](workflow.md#use-recorded-sources) in the linked note or review.
+For a transcript excerpt, bind a quoted passage to the permitted text snapshot.
+Do not use the recording hash for a transcript.
+
 If you have a permitted local snapshot, set `artifact` and `sha256` together.
 The hash identifies the stored content, which can be an excerpt or metadata rather than full text.
 When no local snapshot exists, set both fields to `null`.

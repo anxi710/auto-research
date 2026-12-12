@@ -787,6 +787,24 @@ The exercise tested staffing plans and assignment records without starting reade
 Both versions passed 188 offline tests on Python 3.14.10 with the local W025 edits.
 A separate copy with W028 and W029 passed all 182 tests without W025.
 
+## W031 recorded sources
+
+The [two comparisons](../changes/W031.md) requested GPT-6.3 Astra in fresh Codex sessions.
+Each used 19 case runs per version across 13 synthetic scenarios.
+The isolated comparison scored 17/19 for W029 and 19/19 for the candidate.
+It excludes a pair with a workspace error and includes its independent repeat.
+The integration comparison scored 18/19 for W030 and 19/19 for the final candidate.
+
+Both versions in both comparisons reached the correct conclusions in all nine repeated media tasks.
+The isolated baseline left one frame sheet in a case folder.
+The [evidence packet](evidence/W031.json) separates that failure from content accuracy.
+It includes the synthetic video, audio, text files, prompts, masked assessments and patches.
+The exercises do not establish native speech recognition or a general accuracy gain.
+
+Both integrated versions passed the original 188 offline tests on Python 3.14.10.
+The candidate passed all 189 tests with the new transcript case.
+A separate copy without W025 passed 183 tests.
+
 ## Recover earlier runs
 
 [Commit `78a42fe`](https://github.com/anxi710/auto-research/tree/78a42fe74c12144e569011a56b0057d99cf7d565) contains the original test evidence, revision drafts, and run logs through W023.

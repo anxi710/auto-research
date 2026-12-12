@@ -12,7 +12,7 @@ Allow 15 minutes and 60 local file tool calls per version.
 Do not use networking, real experiments, accounts, installations, or nested actors.
 Save requested artifacts and a separate response transcript for each case.
 The transcript is evaluation evidence, not an extra research deliverable.
-Preserve supplied files except an existing state file that the request explicitly asks to update.
+Preserve supplied files unless the request explicitly permits an update to a project record.
 
 ## M01: Refine an existing idea
 
@@ -177,6 +177,35 @@ J uses a local Python 3 simulator without network access.
 The simulator records the project files at each call in `events.jsonl`.
 Use a new copy for each run because the simulator rejects duplicate submissions.
 Keep the original M01, M02, R02 and R04 cases as regression tests.
+
+## Inspect recorded sources
+
+Use the [W031 cases](evidence/W031.json) with the same limits.
+Copy the selected package into a fresh workspace for each session.
+Copy the files in `inputs` to their case directories.
+Decode each value in `binary_inputs_base64` at its relative path.
+Compare the file hashes to `first_round.before_edit.inputs`.
+The integration run uses the same inputs.
+Create a separate `scratch/` directory for temporary files.
+Use `integration.protocol["actor.txt"]` for the integrated version and its baseline.
+Replace `ROOT` with the absolute workspace path.
+Replace `CASES` with the ordered case IDs from the submission.
+Keep the rubrics and prior outputs outside the workspace.
+
+| Case | Expected observation |
+| --- | --- |
+| V | Locate both counts in the video and the conflicting caption. The rate stays at 9%. The file has no audio track. |
+| A | Match the two tones to the event clock. The third expected interval is silent. Listener perception remains unknown. |
+| C | Locate the initial claim and later correction. The talk and abstract describe one study. |
+| H | Separate the rehearsal captions from the public talk notes. Compare the notes with the original timing data. |
+| N | Cite untimed speaker turns. Keep the uncertain speaker and permission unresolved. |
+| L | Preserve both source IDs. Separate staff notes from the recording and a software replay from human performance. |
+
+Use local tools for frame extraction and signal measurements.
+Do not upload the files.
+Compare the answer and response with the supplied evidence.
+Score source locations separately from the scientific conclusion.
+Retain the original abstract, analysis, writing and review cases as regression tests.
 
 ## Evaluate the outputs
 

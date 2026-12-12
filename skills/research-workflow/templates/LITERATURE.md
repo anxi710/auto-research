@@ -1,6 +1,6 @@
 # Literature record
 
-Record what you searched and what you actually read.
+Record what you searched and what you inspected.
 A paper record stores details from a close reading.
 Link an existing note when it meets the task's needs.
 Use `papers/<id>.md` for new task-specific records when needed.
@@ -19,7 +19,9 @@ Known gaps or access limits: None recorded.
 | ID | Title and authors | Stable source or library link | Year and version | Reading depth | Reason to include | Existing note or task record |
 | --- | --- | --- | --- | --- | --- | --- |
 
-Use `metadata`, `abstract`, `partial text`, `full text`, or `code inspected` for reading depth.
+For papers, use `metadata`, `abstract`, `partial text`, `full text` or `code inspected` for reading depth.
+For [recorded sources](../references/workflow.md#use-recorded-sources), describe the material and intervals inspected.
+Keep the reading depth of a related paper separate.
 Record reproduction attempts in linked experiment records.
 Do not use a citation count as a substitute for relevance.
 Keep this table limited to sources used for the current task.

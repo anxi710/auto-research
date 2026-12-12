@@ -1,6 +1,6 @@
 # A portable research workflow
 
-[![Version 0.1.15](https://img.shields.io/badge/version-0.1.15-blue)](skills/research-workflow/SKILL.md)
+[![Version 0.1.17](https://img.shields.io/badge/version-0.1.17-blue)](skills/research-workflow/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python 3.11+ for bulk tools](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requirements)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -69,6 +69,9 @@ It saves job details and the remaining budget before the first status query.
 It reports which observations count and looks for counterexamples to key claims.
 You can ask it to finish independent work while a decision is pending.
 For a standalone task, it creates only the requested output.
+
+For [recorded sources](skills/research-workflow/references/workflow.md#use-recorded-sources), it cites the relevant intervals or passages.
+It distinguishes direct observations from captions, notes and claims about the study.
 
 The researcher reviews each intermediate research output before dependent work continues.
 The [human review procedure](skills/research-workflow/references/human-review.md) covers exact versions, unresolved choices, and explicit waivers with limited scope.

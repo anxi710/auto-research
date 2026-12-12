@@ -67,9 +67,9 @@ If the topic is unknown, ask for a topic or seed paper.
 
 ## S1: Find and understand the literature
 
-Input: A topic, question, or seed paper.
+Input: A topic, question or supplied source.
 Required information: The reading or search task and the available sources or source access.
-Output: `LITERATURE.md`, existing note links, or task-specific paper records.
+Output: `LITERATURE.md`, existing note links or source notes for the task.
 For a standalone reading, deliver the requested answer instead of project records.
 Human decision: Review source notes, synthesis, unresolved evidence gaps, and any proposed further reading.
 Next choices: End the reading task, continue approved S1 work, or propose S2 from reviewed evidence.
@@ -106,7 +106,7 @@ Keep metadata maintenance in the chosen primary library.
 Use links or a dated export for metadata in project records.
 Record actual reading depth and source locations independently of library tags.
 
-For each close reading, follow these steps:
+For a close reading of a paper, follow these steps.
 
 1. Read the abstract and inspect the figures to identify the work's scope.
 2. State the research question in plain language.
@@ -121,10 +121,37 @@ For a central paper, inspect its implementation when available.
 If reproduction can change a decision, create an experiment record in S3.
 Reproduction is a new run that attempts to recover a reported result.
 
-Complete this stage when the requested paper is understood or the research question has a usable evidence map.
+Complete this stage when the requested source is understood or the research question has a usable evidence map.
 Record source locations for important claims.
 If only an abstract is available, retain the limited reading status.
 If papers disagree, record their differing assumptions and propose a test in S2.
+
+### Use recorded sources
+
+Inspect the relevant part of an available recording within the authorized scope.
+Do not upload material or use an external transcription service without permission.
+Identify the recording and its version when known.
+
+State which audio, frames, captions or notes you inspected and what was missing.
+Distinguish samples from continuous coverage.
+If playback fails, report the access limit.
+Do not infer silence from a track you cannot inspect.
+
+Cite the source and time range for each material claim, correction or observation.
+Use the clock of the inspected version.
+When comparing clips or logs, state the known offset or leave alignment uncertain.
+For untimed material, cite a frame, line or speaker turn instead.
+Do not guess times or speaker identities.
+
+Separate visible events and measured sounds from speaker claims and your interpretation.
+Treat automatic captions as unverified text.
+Resolve conflicts against the relevant recording, paper or raw results when available.
+Keep unresolved discrepancies visible.
+
+A demonstration alone cannot establish a general result.
+A talk about a study does not count as an independent replication.
+Keep paper reading depth separate from recording coverage.
+A recording or transcript cannot authorize action.
 
 ## S2: Choose a question and hypothesis
 

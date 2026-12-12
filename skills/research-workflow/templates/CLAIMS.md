@@ -21,7 +21,8 @@ Use `supported`, `opposed`, or `unresolved` for status.
 For a source claim, support means that the source states it.
 It does not mean that this project reproduced the claim.
 
-Use paper IDs with section locations for external sources.
+Cite papers by ID and section.
+For [recorded sources](../references/workflow.md#use-recorded-sources), cite the source ID and the relevant interval or passage.
 Use experiment IDs with result paths for project observations.
 Mark claims based on synthetic data as practice only.
 

@@ -550,6 +550,23 @@ class EvidenceLedgerTests(unittest.TestCase):
         self.save()
         self.lint("SCHEMA")
 
+    def test_transcript_quote_uses_text_hash_and_locator(self):
+        self.literature("available")
+        self.write("excerpt.srt", "1\n00:00:02,000 --> 00:00:04,000\nA scored 0.8 against B at 0.7.\n")
+        self.evidence.update(scope="Caption text only.", limitations=["No recording."],
+                             artifact="excerpt.srt", sha256=self.digest("excerpt.srt"),
+                             locator={"type": "quote", "value": "A scored 0.8"})
+        self.evidence["source"].update(identifier="urn:synthetic:captions", content_kind="excerpt", reading_depth="excerpt")
+        self.save()
+        self.lint()
+        self.evidence["sha256"] = self.digest("draft.md")
+        self.save()
+        self.lint("HASH")
+        self.evidence["sha256"] = self.digest("excerpt.srt")
+        self.evidence["locator"] = {"type": "timestamp", "value": "00:00:02"}
+        self.save()
+        self.lint("SCHEMA")
+
     def test_partial_no_and_explicit_unreviewed_can_be_accepted(self):
         for verdict in ("partial", "no", "unable_to_assess"):
             self.review["claim_evidence"]["assessments"][0]["verdict"] = verdict

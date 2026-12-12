@@ -17,6 +17,7 @@ Type: Unknown.
 Actual reviewer or AI simulation: Unknown.
 Audience and time available: Unknown.
 Files and versions under review: Unknown.
+[Recorded sources](../references/workflow.md#use-recorded-sources), inspected portions and gaps, if applicable: None recorded.
 Requested review scope: Unknown.
 Decision needed: Unknown.
 Relevant venue rules: Not assessed.
