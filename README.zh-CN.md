@@ -1,6 +1,6 @@
 # 可迁移的科研工作流
 
-[![版本 0.1.11](https://img.shields.io/badge/version-0.1.11-blue)](skills/research-workflow/SKILL.md)
+[![版本 0.1.13](https://img.shields.io/badge/version-0.1.13-blue)](skills/research-workflow/SKILL.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![批量工具所需 Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#环境要求)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -63,7 +63,8 @@ Python 和工具徽章仅适用于可选的批量文献分析流程。
 ```
 
 对于新项目，助手会在目标仓库中创建 `research/STATE.md` 和 `research/BRIEF.md`。
-对于已有项目，助手会保留现有记录结构，并先阅读已保存的证据。
+接续已有项目时，助手沿用现有记录，核对当前决定、相关证据与作业状态。
+遇到有争议的判断，助手会寻找能区分不同解释的观察。等待决定时可以先完成独立工作。
 对于独立任务，助手只创建所需的输出。
 
 默认由研究者审核每个研究中间产出，再继续依赖它的工作。

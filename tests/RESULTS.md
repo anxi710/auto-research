@@ -749,3 +749,11 @@ All 451 selected previous files and the earlier test-results text remained uncha
 The [integration record](evidence/W024-integration.json) separates these checks from the standalone native cases.
 Native delivery cases were not repeated after the entry version and return-to-Markdown wording changes.
 Remote CI for this integrated head remains pending at this recording point.
+
+## W026 research workflow entry
+
+The [routing comparison](../changes/W026.md) used three synthetic cases per version.
+Both versions preserved review boundaries and identified the counterexample.
+The shorter entry left one subgroup difference implicit.
+The [responses and independent review](evidence/W026.json) cover one run per version.
+They do not establish a research quality or efficiency gain.

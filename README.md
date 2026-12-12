@@ -1,6 +1,6 @@
 # A portable research workflow
 
-[![Version 0.1.11](https://img.shields.io/badge/version-0.1.11-blue)](skills/research-workflow/SKILL.md)
+[![Version 0.1.13](https://img.shields.io/badge/version-0.1.13-blue)](skills/research-workflow/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python 3.11+ for bulk tools](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requirements)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -63,7 +63,9 @@ Start from the stage that the task needs.
 ```
 
 For a new project, the assistant creates `research/STATE.md` and `research/BRIEF.md` in the target repository.
-For an existing project, it keeps the record layout and reads the saved evidence first.
+For an existing project, it uses the current decision, relevant evidence and known job status.
+For disputed claims, it looks for observations that distinguish competing explanations.
+You can ask it to finish independent work while a decision is pending.
 For a standalone task, it creates only the requested output.
 
 The researcher reviews each intermediate research output before dependent work continues.
