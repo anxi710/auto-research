@@ -787,6 +787,27 @@ The exercise tested staffing plans and assignment records without starting reade
 Both versions passed 188 offline tests on Python 3.14.10 with the local W025 edits.
 A separate copy with W028 and W029 passed all 182 tests without W025.
 
+## W030 experimental design and analysis
+
+The [change record](../changes/W030.md) covers four P0 lessons from W027.
+The [isolated comparison](evidence/W030-isolated.json) started from W028.
+The [integration comparison](evidence/W030.json) included W029 in both versions after a version conflict.
+Both requested GPT-6.3 Astra in fresh Codex sessions.
+
+Each version passed 18 core assessments across ten synthetic cases and all 12 primary diagnostics.
+The independent workshop case met six essential criteria and two additional criteria in each version.
+One integration baseline table overstated ties in a subgroup by one.
+The total and the main contrasts were correct.
+
+Both comparisons tied on the fixed criteria.
+In each comparison, all three candidate reports in P tabulated actual events by outcome.
+All three baseline reports grouped results by patch status.
+This later observation did not affect the scores.
+The comparisons do not establish higher accuracy in real research.
+
+All four versions passed 188 offline tests on Python 3.14.10.
+Both candidates passed 182 tests without the optional W025 changes.
+
 ## W031 recorded sources
 
 The [two comparisons](../changes/W031.md) requested GPT-6.3 Astra in fresh Codex sessions.

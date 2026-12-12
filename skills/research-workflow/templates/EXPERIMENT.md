@@ -34,10 +34,13 @@ Plan changes after viewing results: None recorded.
 | --- | --- |
 | Data and version | Unknown. |
 | Split and contamination controls | Unknown. |
-| Baseline and reproduction status | Unknown. |
+| Baseline, explanation it tests and reproduction status | Unknown. |
+| Steps essential to the hypothesis | Unknown. |
+| Provisional choices and evidence for revision | Unknown. |
 | Method under test | Unknown. |
 | Changed variable | Unknown. |
 | Conditions held fixed | Unknown. |
+| Starting state, alternatives and remaining budget for a decision | Unknown. |
 | Metric and direction | Unknown. |
 | Evaluation code and version | Unknown. |
 | Protocol version and fixed files | Unknown. |
@@ -94,7 +97,9 @@ Difference from the expected result: Not assessed.
 Interpretation: None yet.
 Alternative explanations: None assessed.
 Missing or excluded observations: None assessed.
-Paired gains and losses, if available: None assessed.
+Paired gains, losses and overlap with earlier gains, if available: None assessed.
+Evidence of the proposed mechanism in gains and losses, if relevant: None assessed.
+Assumptions or choices to keep or revise: None assessed.
 Counterexamples, failures and limits: None assessed.
 Claim status: Unresolved.
 Decision and reason: None yet.

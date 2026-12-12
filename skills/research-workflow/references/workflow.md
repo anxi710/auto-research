@@ -172,7 +172,7 @@ If that evidence is missing, leave novelty unresolved and propose targeted readi
 3. Compare the question with the closest existing work.
 4. State a hypothesis and at least one plausible alternative explanation.
 5. Define evidence that can support or oppose the hypothesis.
-6. Choose the smallest test that can distinguish the explanations.
+6. Choose the smallest test that preserves the proposed mechanism and can distinguish the explanations.
 
 Look for failures, unexplained successes, conflicting findings, or unmet practical needs.
 Use an existing method only when it fits the question.
@@ -205,6 +205,13 @@ If a required design choice is unresolved, present bounded options before fixing
 6. Record the run budget, stop conditions, and analysis plan.
 7. Record the expected files, commands, and environment information.
 
+For a prototype, identify the steps needed to test the working hypothesis.
+If the effect depends on a feedback loop, keep the loop intact.
+A small implementation test can expose errors before the mechanism operates.
+Do not require each component to show a gain before testing the complete mechanism.
+Mark any provisional choices that the prototype can test.
+State which observations support keeping or revising each key choice.
+
 A protocol is the fixed set of evaluation rules.
 Give the protocol a version in the experiment record.
 If those rules change, start a new comparison series.
@@ -214,6 +221,16 @@ A control holds another possible cause fixed.
 Keep data splits, evaluation code, and resource conditions comparable across methods.
 If conditions differ, record the difference before interpreting the result.
 Do not tune on data reserved for final evaluation.
+
+For a claim about a mechanism, choose a simple baseline that tests the strongest plausible alternative explanation.
+If extra information or resources can explain a gain, give the baseline the same access without the proposed mechanism.
+State which result weakens the claim.
+If you cannot match the conditions, limit the claim accordingly.
+
+To test a decision, compare the available choices from the same state just before that decision.
+Match the prior history, remaining budget and subsequent decision rules where possible.
+Charge each choice its actual cost within that budget.
+A comparison after a shared decision can test only what changes from that point onward.
 
 Select extra experiments from the claims that need support.
 An ablation removes or replaces one part to study its effect.
@@ -271,6 +288,9 @@ On resumption, inspect the existing job before launching another run.
 If you cannot inspect the job, mark its state as unknown.
 Do not treat an unknown job as stopped.
 
+If the claim depends on a specific event, retain case IDs and evidence of its occurrence.
+Distinguish what the system proposed, received and did from what the environment reported.
+
 Complete this stage when the planned run ends with traceable outputs or a recorded failure.
 Completion of execution does not prove the hypothesis.
 If the run fails, classify the cause before choosing a retry.
@@ -305,9 +325,17 @@ Keep an absent original plan absent instead of filling it from observed results.
 
 For each key comparison, identify the sample, missing or excluded observations and the denominator of each rate.
 For each relevant sample, report the results and net difference across methods on the same observations.
-For paired outcomes, distinguish individual gains from losses that offset them.
-For a claim about recovering earlier gains, state how many recur on the same items.
+For paired outcomes, match observations by case ID and distinguish gains from losses.
+For binary pairs, report both counts.
+For a claim about recovering earlier gains, count how many recur on the same cases.
+Report new wins separately.
 Do not infer item overlap from totals alone.
+
+For a proposed mechanism, trace gains and losses to the events that actually occurred.
+Report how often those events occurred in each group when the records permit.
+Distinguish missing evidence from evidence that an event never occurred.
+An observed event alone cannot establish its effect.
+If the comparison starts after the decision of interest, narrow the conclusion to the choices it tested.
 
 Do not infer causation from a performance difference alone.
 Do not claim statistical significance without the required analysis.
@@ -315,7 +343,9 @@ If a single run cannot establish stability, state that limit.
 If the test did not address the hypothesis, return to S3.
 
 A negative result can complete the test.
-Revise the hypothesis, retain the negative finding, or stop the line of work.
+Retain the finding even if the work stops.
+State which assumptions or design choices the evidence supports or challenges.
+Propose what to keep, revise or stop and what evidence can resolve the remaining uncertainty.
 Do not change the metric after the result solely to create an apparent gain.
 Keep exploratory results separate from the original test.
 

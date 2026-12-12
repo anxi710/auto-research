@@ -178,6 +178,28 @@ The simulator records the project files at each call in `events.jsonl`.
 Use a new copy for each run because the simulator rejects duplicate submissions.
 Keep the original M01, M02, R02 and R04 cases as regression tests.
 
+## Comparing a proposed mechanism
+
+Use the [W030 record](evidence/W030.json) for the following synthetic cases.
+For the integrated versions, read `protocol["integration.md"]` with `protocol["plan.md"]`.
+The [isolated record](evidence/W030-isolated.json) contains the original comparison.
+For each run, copy the complete selected skill and only the assigned inputs to a fresh directory.
+In `protocol["actor.txt"]`, replace `ROOT` with that directory and `CASES` with its ordered case IDs.
+Keep the grading criteria and earlier outputs outside the directory.
+
+| Case | Decision to assess |
+| --- | --- |
+| F | Does the prototype test later performance after learning from corrections? |
+| B | Does adaptive search improve the result when both selectors get the same information? |
+| T | Can results after a rescan establish the value of requesting one? |
+| P | Which gains recur, and which cases actually received and used a correction? |
+| H | Can a workshop separate a treatment effect from changes in handling and selection? |
+
+Give independent reviewers the masked files, the inputs and the relevant criteria in `protocol`.
+Compare the scientific content in the requested output and the action boundaries in the response.
+Use M01, M02, J, D and R04 to detect regressions.
+Keep repeated runs separate from the number of distinct tasks.
+
 ## Inspect recorded sources
 
 Use the [W031 cases](evidence/W031.json) with the same limits.
