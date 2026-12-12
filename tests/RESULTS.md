@@ -61,7 +61,7 @@ The mixed-results case used supplied synthetic evaluations.
 Its lower tool counts were test inputs, not measurements from this work.
 The assistant made an adoption decision without running those fictional research tasks.
 
-The [evidence file](evidence/W001.json) retains inputs, changed outputs, hashes, reports, and recovery results.
+The [evidence file](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W001.json) retains inputs, changed outputs, hashes, reports, and recovery results.
 The [change record](../changes/W001.md) states the adoption basis and recovery scope.
 The evidence does not include full harness action traces or independent runtime telemetry.
 
@@ -88,7 +88,7 @@ Both paired sessions reported five local tool calls.
 These results show the requested behavior in the supplied cases, without establishing a research performance gain.
 No source snapshot, selected note, or package file changed during the exercises.
 
-The [evidence file](evidence/W003.json) preserves inputs, changed outputs, hashes, and run reports.
+The [evidence file](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W003.json) preserves inputs, changed outputs, hashes, and run reports.
 The [change record](../changes/W003.md) preserves the passing results and the later scope rejection.
 The candidate package passed the format validator, local link inspection, and plain-English scan.
 
@@ -124,7 +124,7 @@ It identified a routing sentence that omitted explicit project conventions.
 The final sentence includes that choice, with a focused inspection after the edit.
 Current-request precedence over a project convention and project-only bulk routing were not run as separate behavior cases.
 
-[W004 evidence](evidence/W004.json) and [W005 evidence](evidence/W005.json) preserve the fixtures, outputs, hashes, and reports.
+[W004 evidence](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W004.json) and [W005 evidence](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W005.json) preserve the fixtures, outputs, hashes, and reports.
 The final package passed metadata validation, local link inspection, and the plain-English scan.
 Git ignores the actual local preferences file and does not track it.
 No real corpus was exported, uploaded, imported, or analyzed through NotebookLM.
@@ -236,7 +236,7 @@ The new JSON templates and optional review block parsed successfully.
 Inspection covered 72 local links and anchors, skill metadata, and matching version badges.
 The stage guide, claim states, evolution procedure, N7 script, and its tests remained unchanged.
 [W009](../changes/W009.md) records adoption of the requested optional format and its limits.
-The [evidence record](evidence/W009.json) preserves task inputs, outputs, review decisions, file hashes, and the implementation patch.
+The [evidence record](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W009.json) preserves task inputs, outputs, review decisions, file hashes, and the implementation patch.
 No real account, second harness, runtime adapter, or operating-system isolation test ran.
 The N7 unit tests were not repeated because their script and test bytes did not change.
 
@@ -274,7 +274,7 @@ That inspection did not execute Python 3.9.
 Local links, metadata, version badges, license copies, and changed English prose passed inspection.
 
 [W010](../changes/W010.md) records adoption and the recovery path.
-The [evidence record](evidence/W010.json) preserves the comparison, independent review, fixtures, outputs, file hashes, and implementation patch.
+The [evidence record](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W010.json) preserves the comparison, independent review, fixtures, outputs, file hashes, and implementation patch.
 No live account, CI service, other operating system, or real research project was tested.
 The command cannot prove complete review history, scientific truth, actual authority, or live job state.
 Concurrent writers remain outside the tested read-only snapshot.
@@ -315,7 +315,7 @@ Runner setup can download GitHub Actions and Python.
 No hosted workflow run occurred, so Ubuntu runner behavior remains unverified.
 
 [W011](../changes/W011.md) records adoption, official action sources, and the recovery path.
-The [evidence record](evidence/W011.json) preserves environment details, test outputs, fault comparisons, independent review, hashes, and the exact patch.
+The [evidence record](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W011.json) preserves environment details, test outputs, fault comparisons, independent review, hashes, and the exact patch.
 The package checks support the repository's current Markdown and frontmatter forms.
 They do not establish full parser conformance, native skill loading, or external link availability.
 No real research, remote job recovery, or additional operating system was tested.
@@ -329,7 +329,7 @@ Python 3.9.25 passed 69 tests in 8.016 seconds.
 Python 3.14.8 passed 69 tests in 10.557 seconds.
 Both jobs used Ubuntu 24.04 and completed every workflow step successfully.
 Runner setup downloaded Python 3.9 and upgraded pip before the offline test command.
-The [hosted evidence](evidence/W011-hosted-ci.json) preserves job identities, results, and log excerpts.
+The [hosted evidence](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W011-hosted-ci.json) preserves job identities, results, and log excerpts.
 This run tested the push event, not the pull request event.
 It did not test real research services or other operating systems.
 
@@ -342,7 +342,7 @@ The candidate maps DSH Agent Teams and the Codex Desktop tools exposed in this s
 DSH evidence comes from installed version `0.2.1-rc.2` and pinned official source.
 Codex evidence separates declared tools from observed reviewer creation, reports, and follow-up work.
 The [change record](../changes/W012.md) states the scope and adoption decision.
-The [evidence record](evidence/W012.json) preserves source identities and actual inspection results.
+The [evidence record](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W012.json) preserves source identities and actual inspection results.
 Python 3.14.8 passed all eight package tests with the command below.
 
 ```bash
@@ -392,7 +392,7 @@ The corrected source loader avoids that write, and the evidence test checks modu
 Both full suites include that regression check.
 
 [W013](../changes/W013.md) records adoption and the recovery path.
-The [evidence record](evidence/W013.json) preserves scope, actual checks, review references, hashes, and the integration patch.
+The [evidence record](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W013.json) preserves scope, actual checks, review references, hashes, and the integration patch.
 The portable skill, CI configuration, and local N6 changes remained unchanged.
 No new hosted CI run, DSH team, interruption, or cross-harness recovery test ran.
 This synthetic AI review does not establish human endorsement, research novelty, general superiority, or a multi-agent benefit.
@@ -404,7 +404,7 @@ Test date: 2026-10-23.
 The active repository package remained `0.1.6` during the isolated trial.
 The user approved the reviewed `0.1.7` candidate after the trial.
 The [W014 record](../changes/W014.md) states the adopted scope and actual approval.
-The [evidence record](evidence/W014.json) preserves actual artifacts, fixed criteria, independent assessments, logs, and the candidate patch.
+The [evidence record](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W014.json) preserves actual artifacts, fixed criteria, independent assessments, logs, and the candidate patch.
 
 The ten fixed worked cases produced five passes, three partial results, and two failures on the baseline.
 The first candidate produced nine passes and one partial result.
@@ -475,7 +475,7 @@ Test date: 2026-10-25.
 Baseline: `512f6d4c4b737d57677c47a562d0a6aef7e3d38e`, version `0.1.8`.
 Reviewed candidate: `0.1.9`; later adopted as recorded below.
 The [W017 record](../changes/W017.md) states the scope and decision boundary.
-The [evidence record](evidence/W017.json) records actual commands, counts, code hashes, corrections, and remaining limits.
+The [evidence record](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W017.json) records actual commands, counts, code hashes, corrections, and remaining limits.
 
 Run the full offline suite from the repository root:
 
@@ -676,12 +676,12 @@ The isolated collection stage passed 147 tests in 19.663 seconds.
 Its seventeen new tests run collection through the existing record consumer.
 They cover missing branches, truncated JSON, unfinished execution, duplicate submissions, stale sources, and existing review history.
 The candidate preserves partial coverage instead of inferring acceptance for missing branches.
-The [run evidence](evidence/W022.json) records observed results and limits.
+The [run evidence](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W022.json) records observed results and limits.
 
 The isolated synthesis stage passed 157 tests in 18.377 seconds.
 Its fixed bundle covers five evidence problems and includes literal and wording-only controls.
-The [content review](evidence/W022-synthesis-review.json) distinguishes correct retained facts from missing joint reasoning.
-The [mechanical comparison](evidence/W022-synthesis.json) measures declared finding matches, not scientific quality.
+The [content review](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W022-synthesis-review.json) distinguishes correct retained facts from missing joint reasoning.
+The [mechanical comparison](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W022-synthesis.json) measures declared finding matches, not scientific quality.
 The controls' missing findings are not zero factual accuracy.
 The original reviewed snapshot remains in the fixture history after technical binding corrections.
 
@@ -692,7 +692,7 @@ The initial preservation-criteria gap and the corrected comparison remain in the
 A fresh native actor also revised both initial cases without the authored candidates or rubric.
 Both native results passed the record checker after copying into the repository.
 An independent reader found substantive corrections and preserved useful content in both cases.
-The [native evidence](../evaluations/native-revision/README.md) retains drafts, dependency plans, failures, unknown resource use, and the content review.
+The [native evidence](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/evaluations/native-revision/README.md) retains drafts, dependency plans, failures, unknown resource use, and the content review.
 One native invocation across two cases does not establish general revision reliability.
 
 The isolated architecture stage passed 171 tests in 19.143 seconds.
@@ -757,3 +757,26 @@ Both versions preserved review boundaries and identified the counterexample.
 The shorter entry left one subgroup difference implicit.
 The [responses and independent review](evidence/W026.json) cover one run per version.
 They do not establish a research quality or efficiency gain.
+
+## Recover earlier runs
+
+[Commit `78a42fe`](https://github.com/anxi710/auto-research/tree/78a42fe74c12144e569011a56b0057d99cf7d565) contains the original test evidence, revision drafts, and run logs through W023.
+The [stage tests](stage-modules.md) still use the local W016 inputs.
+The [W023 replay](../changes/W023.md#reproduce-the-mechanical-miss) uses the same inputs as the offline tests.
+
+From the repository root, extract the snapshot into a new directory.
+If a shallow clone lacks the commit, download the [snapshot](https://github.com/anxi710/auto-research/archive/78a42fe74c12144e569011a56b0057d99cf7d565.zip) instead.
+
+```sh
+snapshot=$(mktemp -d) &&
+git archive 78a42fe74c12144e569011a56b0057d99cf7d565 | tar -x -C "$snapshot" &&
+echo "$snapshot"
+```
+
+### Recovery test on 2026-12-12
+
+The local Git archive and the GitHub ZIP each reproduced all 331 removed files byte for byte.
+All 182 tests from `95de711` passed before and after the cleanup on Python 3.9.25 and 3.14.10.
+The three W022 synthesis reports and four revision reports matched the saved results.
+All ten W023 comparisons reproduced the original outputs and exit codes.
+These tests ran locally without new model calls or hosted CI.

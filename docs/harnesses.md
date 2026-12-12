@@ -164,5 +164,5 @@ Do not translate every backend failure into one generic retry.
 DSH Team errors can carry stable codes, but storage and child-service failures can also produce other errors.
 The Codex collaboration declarations provide no common failure-code catalog.
 Preserve the actual error and the known scope of its effects.
-The [N6 evidence](../tests/evidence/W012.json) records source versions, observations, and inspection limits.
+The [N6 evidence](https://github.com/anxi710/auto-research/blob/78a42fe74c12144e569011a56b0057d99cf7d565/tests/evidence/W012.json) records source versions, observations, and inspection limits.
 No runtime adapter, restart guarantee, or measured research improvement follows from this map.

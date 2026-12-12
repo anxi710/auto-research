@@ -13,6 +13,7 @@ Keep detailed procedures separate from its task entry point.
 | `skills/research-workflow/scripts/` | Hold commands that travel with the skill. |
 | `docs/` | Explain installation and repository structure. |
 | `tests/` | Hold behavior cases, script tests, and results. |
+| `evaluations/` | Hold replay scripts and selected results. [Recover earlier runs](../tests/RESULTS.md#recover-earlier-runs) from Git or GitHub. |
 | `changes/` | Record proposals, evidence, decisions, and recovery paths. |
 | `RESEARCH.local.md` | Store optional preferences outside Git. |
 | The selected research directory | Hold research records and outputs. |
