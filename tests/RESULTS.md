@@ -910,6 +910,19 @@ All versions identified one data collection and a reanalysis.
 The candidates also retained both comparison weeks in three of three publication sentences per run.
 Each version passed 189 offline tests on Python 3.14.10.
 
+## W037 prior analysis plans
+
+The [W037 comparison](../changes/W037.md) used 15 fresh GPT-6.3 Astra sessions per version.
+Both versions preserved the evidence about prior planning in 15/15 tasks.
+Neither inferred that no plan existed in the 12 cases where its existence was unknown.
+The [packet](evidence/W037.json) keeps the four historical controls separate from these totals.
+
+In G, all five baseline notes said that no plan was available.
+All five candidate notes also said that its existence was unknown.
+This observation followed the runs and did not affect scoring.
+The comparison shows no measured reduction in errors.
+Both versions passed 189 offline tests.
+
 ## Recover earlier runs
 
 [Commit `78a42fe`](https://github.com/anxi710/auto-research/tree/78a42fe74c12144e569011a56b0057d99cf7d565) contains the original test evidence, revision drafts, and run logs through W023.

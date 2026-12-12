@@ -324,11 +324,18 @@ Use [CLAIMS.md](../templates/CLAIMS.md) when the project first forms conclusions
 
 Record the source and version of imported outputs, available code and data, actual conditions, and missing history.
 Separate a source's report from execution evidence that you can inspect.
-Do not invent a prior hypothesis, plan date, protocol, or run status.
-When no prior analysis plan exists, label the new analysis as exploratory.
-Keep an absent original plan absent instead of filling it from observed results.
+Do not invent a prior hypothesis, plan, date, protocol, or run status.
 
-1. If a prior plan exists, compare the actual run conditions with that plan.
+For imported results, state what the sources establish about the prior analysis plan.
+If the materials omit the plan, state that limit in the analysis.
+One example is “No prior analysis plan was supplied. Whether one existed is unknown.”
+Missing records or lack of preregistration alone cannot establish that no plan existed.
+If a source identifies a plan you cannot inspect, cite that source and leave the contents unknown.
+Report that no plan existed only when a source explicitly supports that statement.
+
+Label a new analysis as exploratory unless prior evidence shows that it was planned before the results were known.
+
+1. Compare actual run conditions with the parts of the plan that you can inspect.
 2. Compare the method with the baseline under those conditions.
 3. Calculate the metric and uncertainty that the data supports.
 4. Separate observed differences from explanations of those differences.

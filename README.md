@@ -1,6 +1,6 @@
 # A portable research workflow
 
-[![Version 0.1.19](https://img.shields.io/badge/version-0.1.19-blue)](skills/research-workflow/SKILL.md)
+[![Version 0.1.20](https://img.shields.io/badge/version-0.1.20-blue)](skills/research-workflow/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python 3.11+ for bulk tools](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requirements)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -102,7 +102,7 @@ Scope -> Study -> Question -> Design -> Run -> Analyze -> Write
 Review can run at any stage.
 Start with an existing idea in Question or Design, imported results in Analyze, or a draft in Write or Review.
 Use the supplied materials without recreating unrelated earlier stages.
-Missing original plans remain unknown when existing results enter the workflow.
+If the records omit an analysis plan, that alone leaves its existence unknown.
 New evidence can return the work to an earlier stage.
 Failed runs and negative results stay in the project history.
 

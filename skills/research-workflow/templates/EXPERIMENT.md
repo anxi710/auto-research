@@ -13,7 +13,8 @@ Use this section when a run or results already exist.
 Source and received date: Unknown.
 Original result and raw artifact paths: Unknown.
 Available conditions and supporting records: Unknown.
-Prior plan status and source: Unknown.
+Evidence about whether a prior analysis plan existed: Unknown.
+Plan source and parts available for inspection: Unknown.
 Missing history: Unknown.
 
 ## Identity and plan
@@ -87,8 +88,7 @@ A completed run does not imply a supported hypothesis.
 
 ## Analysis
 
-If no prior plan exists, label new analysis as exploratory.
-Label unplanned analysis chosen after viewing results as exploratory.
+Use [S5](../references/workflow.md#s5-analyze-and-decide) to distinguish planned analyses from new exploratory work.
 
 Analysis status and prior plan source: Unknown.
 

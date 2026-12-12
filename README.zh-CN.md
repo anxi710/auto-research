@@ -1,6 +1,6 @@
 # 可迁移的科研工作流
 
-[![版本 0.1.19](https://img.shields.io/badge/version-0.1.19-blue)](skills/research-workflow/SKILL.md)
+[![版本 0.1.20](https://img.shields.io/badge/version-0.1.20-blue)](skills/research-workflow/SKILL.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![批量工具所需 Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#环境要求)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -101,7 +101,7 @@ AI 审查通过或执行完成均不等于人工批准。
 评审可以在任何阶段进行。
 已有 idea 可以直接进入提问或设计，已有结果可以进入分析，已有稿件可以进入写作或评审。
 使用已有材料，无需重建无关的前序阶段。
-导入已有结果时，缺失的原始计划仍保留为未知。
+材料未附分析计划时，仅凭这一点无法判断事前是否制定过计划。
 新证据可以让研究回到先前的阶段。
 失败的运行和负面结果会保留在项目历史中。
 

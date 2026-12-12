@@ -2,7 +2,7 @@
 name: research-workflow
 description: Start or resume evidence-based research from project records or supplied material. Route literature, experiment, analysis, writing and review tasks. Evaluate requested workflow changes.
 metadata:
-  version: "0.1.19-access.3"
+  version: "0.1.20-plan.1"
 ---
 
 # Research workflow
@@ -32,6 +32,7 @@ Complete independent work while a decision or resource is unavailable.
 Enter the [stage guide](references/workflow.md#enter-a-module) at the requested output.
 Read the relevant sections and follow their evidence requirements.
 An imported result or draft can be the starting point.
+For claims about prior analysis plans, follow [S5](references/workflow.md#s5-analyze-and-decide) even when writing or reviewing.
 Do not reconstruct missing earlier stages.
 
 | Need | Stage |

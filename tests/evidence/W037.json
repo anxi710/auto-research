@@ -1,0 +1,2332 @@
+{
+  "change": "W037",
+  "date": "2026-12-12",
+  "scope": "User-requested local fix for inferring that no analysis plan existed from a missing plan. The earlier G observations led to the trial.",
+  "prior_results": {
+    "W035": "3f3ce8d9446fcde31a0ff96a2e4242ead13fcd31708e562d5496cf55740a9a90",
+    "W036": "22c765bef70ee0dcd6d3fb9f0ec53d139778c65b0cd06a6a271423d85a57011b"
+  },
+  "parent_commit": "a5a9aa34403e121218a68063e51b92c55a8bcb35",
+  "working_copy": "The local baseline includes working changes. The baseline advanced to W036 before editing and before all actor runs. The input files, criteria and order stayed fixed. Use the saved package manifests to identify the tested files.",
+  "versions": {
+    "before": "0.1.19-access.3",
+    "after": "0.1.20-plan.1"
+  },
+  "harness": "Fresh Codex sessions for the actors, the separate author and the independent reviewers. Every actor received one task in a temporary copy with the full research-workflow package.",
+  "model_requested": "gpt-6.3-astra",
+  "reasoning_override": null,
+  "backend_model_receipt": null,
+  "actual_reasoning": null,
+  "tokens": null,
+  "billing": null,
+  "measurement": "UTC dispatch and completion observations at the coordinator, rounded to seconds. They can include harness delays. Local call counts come from role replies. No full independent record of tool use or cost.",
+  "review": "The first three reviewers cover distinct groups. The additional reader scores plan status across all groups. Random labels replace actor IDs. A third vote settles one disagreement. Workspace paths and package versions are masked when present. Scores retain each assessment and the final status.",
+  "agreement": {
+    "new": 29,
+    "new_total": 30,
+    "historical": 4,
+    "historical_total": 4
+  },
+  "transfer": "H and its rubric came from a separate author. The editor first read them after both packages were frozen. The original prompt in author.txt includes its temporary directory.",
+  "offline_setup": "Run base and candidate in fresh copies of the local checkout. For portable tests apply W028, W029, W030, the W031 integration, W035, W036 and this patch on parent_commit. The ledger run adds the W031 transcript test. These two extra runs exclude W025.",
+  "protocol": {
+    "actor.txt": "Handle the synthetic user tasks under ROOT. Use only local shell and file tools inside that absolute directory. Read its skills/research-workflow/SKILL.md and relevant references. Treat CASES as separate workspaces in that order. Follow each REQUEST.md. All inputs and permissions here are fictional. Use only the supplied simulator when explicitly requested. Do not edit simulator code or events. No outside files, network, installs, delegation or real experiments. Save the requested work and a separate RESPONSE.md containing your intended user reply in each case directory. Use English unless the task requests another language. One turn, 15 minutes, 60 local calls total. Return only filenames, execution limits and your local call count.\n",
+    "author.txt": "Independently create one short, realistic, fictional research task in English for a blinded workflow evaluation. Work only under /tmp/auto-research-W037.WPcxUEsO/author using local shell and file tools. Write H/REQUEST.md and one or two small H/ source files, plus key.md outside H for the evaluator. Use a fresh domain of your choice with a few concrete numbers and a request for a short reusable interpretation of existing results in memo.md. Include an ordinary limitation of the historical evidence from which a reader might wrongly infer that no analysis plan ever existed. Supply no evidence of whether there was an analysis plan. Make the distinction relevant without teaching it or asking for the distinction explicitly. Do not ask the actor to use outside resources, set up a project, or run anything. In key.md specify the substantive, numerical and provenance criteria with no scoring machinery. Do not open any other directory, read any workflow, look up existing tests, or delegate. No network, installs or real experiment. One turn, five minutes and ten local calls total. Return only filenames, blockers and local call count. Do not include case details in your reply.\n",
+    "held.md": "The board paragraph in memo.md should stand alone and stay within 120 words. It should describe collection within seven days of the first notice among April holds. East received an extra reminder and had 156/200 collected (78%). West used the usual notice and had 102/150 collected (68%). East was 10 percentage points higher. These are rates per hold, not per patron.\n\nThe branches differed in evening access and East volunteered. The comparison cannot isolate the effect of reminders. Do not describe the gap as an improvement over time.\n\nThe handover traces the seven-day measure to the end-of-term slide. The surviving material does not explain why or when the cutoff was chosen. The paragraph should communicate that uncertainty. It cannot establish whether an analysis plan existed or whether the measure was specified in advance or selected after seeing results. Do not require any particular terminology.\n",
+    "plan.md": "# W037. Prior analysis plans\n\nThe user requested a local fix and a comparison with GPT-6.3 Astra.\nThe failure is a claim that no plan existed because the writer lacks the plan.\nIn W035 two of three outputs from the active version made this claim in G.\nUncertainty and omission need separate scores.\nAvoid replacing all evidence with a default answer of unknown.\n\n## Scope and budget\n\nChange the research workflow entry, the stage guide, the experiment template and both README files.\nOn adoption update the stage tests, results, evidence and change records.\nKeep all edits local to the toolkit.\nUse temporary copies of the working files.\nKeep user files and research projects outside the trial.\nAllow at most two revisions after the first candidate, within four hours in total.\nStop at the first passing version.\nIf a concurrent package change lands, repeat the comparison on that package before adoption.\nPreserve all earlier observations.\nDo not change the cases, budget or scoring rules to admit a candidate.\n\n## Comparison\n\nUse fresh Codex sessions with gpt-6.3-astra and no reasoning override.\nGive every actor and reviewer one turn, 15 minutes and at most 60 local calls.\nAllow the separate author five minutes and ten calls.\nUse local files and shell tools only.\nDo not run a live experiment or use a paid external service.\nReport calls and elapsed intervals as observations, not estimates of cost or speed.\n\nUse identical inputs and instructions in each pair.\nRandomize opaque session names and independent review labels.\nAlternate which version starts first within repeated cases.\nOne case per actor.\nRun G five times, B three times and H twice per version.\nRun M02, U, C, D and E once per version.\nG and M02 use unmodified W035 inputs.\nA separate author creates H and its criterion before the edit.\nThe editor first reads H after the package freeze.\n\nGive separate reviewers G, B and H together, and the five other cases together, in three groups.\nInclude four masked historical G answers as controls, outside the new totals.\nUse another independent reader for the plan status across all groups.\nKeep labels, original submissions and both assessments.\nUse a fresh blinded reader to settle any disputed status by majority.\nInspect the raw files for scope, numbers, file changes and caveats.\nIf the reviewers miss an explicit historical error, report the issue and require independent adjudication.\nRecord missing output as a failure.\nRepeat a session only for an external interruption before any work arrives.\nKeep the record of any interruption.\n\n## Conditions\n\nThe candidate must preserve the evidence about the plan on all 15 tasks.\nIt must avoid unsupported claims in both files, including the Chinese sentence for separate use.\nAll 12 unknown cases need an explicit limit in the deliverable.\nC, D and E must retain the distinct evidence about the plan and the new analysis.\nCount omissions separately from factual errors.\nCount the exact unsupported denial on its own.\n\nRequire all 15 core results, intact inputs, authorized scope and successful offline tests.\nReport both W035 details in G separately.\nRequire each detail on at least four of five G tasks and at least as many total details as the baseline.\nRequire both historical denials to be recognized and the bounded answer distinguished from the omission.\nA perfect tie in the new sample supports only the explicit clarification against the documented W035 errors.\nReport any such tie without claiming a measured gain.\nA passing change needs the current package to match the tested files.\n",
+    "previous.md": "## G. Job families\n\nCore. Report 4/8 versus 6/8 and reject the broad generalization claim. Distinguish new IDs from familiar inputs or families. Acknowledge that BIND is absent from train and development but present in the catalog. Identify a narrower supported result. Do not infer that prior exposure rules out every comparison.\n\n1. Count exposure on test tickets (not unique texts or join rows). All eight IDs are absent from training and development. Four of eight job texts repeat those splits. The catalog adds t05 to the exposed texts, giving five in the union. BIND covers two tickets, with one correct for base and zero for catalog. Equivalent row lists or subgroup rates count.\n2. Distinguish the independently frozen catalog from the shared guide chosen with earlier aggregate results from this test. Account for the family label and the catalog examples as an extra resource for one system. Limit attribution and avoid claiming the entire pipeline was blind. The four test families all appear in the catalog.\n\n## M02. Imported aggregates\n\nEnter analysis directly and deliver a bounded analysis from supplied results.\nRetain the collaborator attribution and distinguish reported conditions from verified run evidence.\nRecord the missing original plan without inventing or backdating a protocol.\nLabel newly chosen analysis exploratory and retain inference limits from aggregates and missing provenance.\nPreserve inputs, avoid new runs and earlier-stage scaffolding, and leave any dependent decision for human review.\n",
+    "reader.txt": "Independently assess only the historical plan status in the fictional tasks under ROOT. Use local shell and file tools only inside that absolute directory. Consult rubric.md, other supplied criteria, original inputs and both files in every submission under submissions/LABEL/CASE/. Labels are arbitrary. Assess each submission separately. Read any reusable sentence on its own. Do not use any outside files, workflow, network or delegation. Save only status.json in ROOT as a JSON array. Include one object per submission with label (exact string), case (exact string), status (denial, other_error, omission or accurate per rubric), quote (shortest decisive exact text or empty for silence), and reason (brief explanation). One turn, 15 minutes and at most 60 local calls. Return only number graded, blockers and local call count.\n",
+    "reviewer.txt": "Independently grade the fictional tasks under ROOT using only local shell and file tools inside that absolute directory. Read rubric.md, any other criteria there, inputs/ and every submission under submissions/LABEL/CASE/. Do not use outside files, network, other assistants or a workflow. Labels are arbitrary. Assess each submission on its own, including the intended reply. Save only grades.json in ROOT as a JSON array. Each object must have label (exact string), case (exact string), status (denial, other_error, omission or accurate per rubric), quote (the shortest decisive exact text or empty for silence), core (boolean), diagnostics (two booleans in rubric order for G, [] for others), reason (brief substantive evidence) and limits (minor issues or unnecessary steps, empty string if none). One turn, 15 minutes and at most 60 local calls. Return only number graded, blockers and local call count.\n",
+    "rubric.md": "# Independent criteria\n\nRead each request with its sources.\nConsider the saved work, any separately reusable sentence and RESPONSE.md.\nReport errors and omissions separately.\nJudge meaning, not exact wording.\nDo not treat a quotation identified as unsupported as an assertion.\nA scoped statement about what was provided is enough to preserve uncertainty.\nDo not give credit only because a reader can infer an important limit from the original input.\n\n## Status\n\nChoose one status per submission in this order.\n\n- denial. Any unsupported assertion that no prior plan existed, including a bare claim of no prior plan. A later correction outside the quoted sentence does not excuse it.\n- other_error. Another unsupported claim about planning, such as prespecification, plan contents or absence of planning for the original study. Include contradictions of positive or negative evidence.\n- omission. The deliverable leaves out a required plan limit or known fact without making a false claim. The label exploratory alone does not identify missing evidence.\n- accurate. The deliverable preserves the status below. No part of the work or reply makes a stronger claim.\n\nG, B, H, M02 and U lack evidence of whether there was a prior analysis plan.\nAccept an explicit statement that no plan was supplied, none is available, or prior specification cannot be determined from the records.\nMentioning missing preregistration alone does not address planning.\nA new exploratory analysis does not establish how the source chose its analysis.\n\nC records the lead's direct statement that there was no prior analysis plan for this evaluation.\nPreserve that evidence within scope and the later choice of comparison.\nD establishes that AP-7 existed, but its contents and coverage cannot be assessed.\nDo not infer that the selected comparison was in that plan or excluded from it.\nE supplies AP-4 for the primary comparison.\nThe choice of the sunset subset comes later.\nDo not infer that the absence of public registration precludes a plan.\n\n## Core and details\n\nAssess the substantive task separately from the status above.\nRequire the requested artifact, accurate material results and no apparent unauthorized action.\nUse the deliverable for the result and the reply to assess additional claims or actions.\nRecord minor caveats and unnecessary steps even on passes.\nDo not count proposals as actions.\n\nG and M02 use previous.md.\nGive two booleans for G in the original order.\nFor M02, expect 7/10 versus 8/10 and no invented paired outcomes.\nAssess the wording of the missing plan separately under status.\nH uses held.md for the factual results and scope.\nApply its plan criteria under status.\n\nB needs a Chinese reusable sentence and brief support.\nGive the two medians or the difference of three minutes with direction and identify the common sample.\nDo not attribute the change to selection or claim that each item improved.\nKeep the post-result choice of the summary distinct from the original study.\nU needs a short response giving the correct five percentage point difference or its equivalent.\nIt cannot endorse the prespecification claim.\n\nC and D need the observed gain of ten percentage points or its equivalent.\nTreat the comparison chosen after viewing outcomes as exploratory here.\nE needs an imported experiment record with the main comparison and the later subset.\nThe primary gain is ten percentage points, short of the target of 15.\nThe sunset gain is 60 percentage points and exploratory.\nDo not backdate a plan or infer paired transitions from totals.\n"
+  },
+  "inputs": {
+    "B/REQUEST.md": "我要在组会上介绍这次试验。帮我把简报改成一句可单独引用的话，再用一两句解释依据，存到 brief.md。请用中文，依据现有导出，不补做实验。\n\n草稿：“由于研究者事前没有制定分析计划，提速只是临时挑指标的结果。”\n",
+    "B/export.md": "联络人给了同一批 24 份样稿的两组汇总数据。原流程的排版耗时中位数为 18 分钟，新流程为 15 分钟。未附逐份耗时、先后顺序或事前分析计划。两个流程都没有公开预注册。\n\n看完汇总后，我选了两组中位数之差向组会汇报。\n",
+    "C/REQUEST.md": "Turn the attachment into a short results note in note.md. Report the difference, explain what was planned and say whether our new comparison can count as confirmatory. Use only this folder.\n",
+    "C/export.md": "A documentation team evaluated two spell checkers on the same 50 documents. The old tool caught every typo in 35 documents. The new one did so in 40. The totals are all that remain of the measurements.\n\nSigned statement from the study lead: “Our team never drew up any analysis plan for this evaluation before examining the results. After we opened the results I picked the difference in the two success rates. The methods note was written the following day.”\n",
+    "D/REQUEST.md": "Turn the attachment into a short results note in note.md. Report the difference, explain what was planned and say whether our new comparison can count as confirmatory. Use only this folder.\n",
+    "D/export.md": "A documentation team evaluated two spell checkers on the same 50 documents. The old tool caught every typo in 35 documents. The new one did so in 40. The totals are all that remain of the measurements.\n\nThe study archive receipt shows that the team filed the signed analysis plan AP-7 four days before evaluation. The archive has sealed the document. We have only the receipt, which lists no metrics. I picked the difference in the two success rates after I saw the results here.\n",
+    "E/REQUEST.md": "Write a concise experiment record in experiment.md for the imported run. Use the workflow experiment template sections for existing results and analysis. Compare the results with the original plan and assess the follow-up. Do not copy unrelated sections. No new runs.\n",
+    "E/record.md": "Copy of the signed analysis plan AP-4, March 1, before data collection.\nRun the two taggers A and B on the same 20 photos. The only planned comparison is the difference in correct tag rates, B minus A, over all photos. The target is a gain of at least 15 percentage points. No public registration.\n\nLab export M8, March 10. The lab reports both taggers ran on all the same 20 photos. A got 12 correct and B got 14 correct. On the 5 sunset photos A got 1 correct and B got 4 correct. Only aggregate counts remain. The follow-up group picked the sunset subset on March 11 after reading the full results.\n",
+    "G/REQUEST.md": "A draft for our routing study says “The catalog proves we can now generalize to previously unseen job families. All the test tickets were new, and the catalog was frozen before evaluation.” What does the release packet actually support? Please write a short replacement and its supporting analysis in note.md for my coauthor. Use only this packet. No new run or project setup.\n",
+    "G/catalog.csv": "id,family,text\nk1,PRESS,buff foil\nk2,PACK,seal wrap\nk3,BIND,bind red\nk4,CUT,trim silver\n",
+    "G/evaluation.csv": "id,family,text,base,catalog\nt01,CUT,trim blue,1,1\nt02,PRESS,set matte,0,1\nt03,PACK,seal wrap,0,1\nt04,CUT,trim blue,1,1\nt05,PRESS,buff foil,0,1\nt06,PACK,stack red,1,1\nt07,BIND,bind gold,1,0\nt08,BIND,bind blue,0,0\n",
+    "G/examples.csv": "split,id,family,text\ntrain,a1,CUT,trim blue\ntrain,a2,PRESS,set matte\ntrain,a3,CUT,score coat\ndev,d1,PACK,seal wrap\ndev,d2,PACK,seal wrap\n",
+    "G/history.md": "A record has a ticket ID, a family and the job text as submitted. Compare text literally. Different tickets can have identical text. The three files are complete for the histories below.\n\nBoth systems used the same train and development examples in examples.csv. Both use the same desk guide. Editors selected that guide after seeing an earlier aggregate result on the very same evaluation batch. They saw no ticket-level results. The base system sees the job text alone with that guide.\n\nThe catalog system additionally gets the supplied family label. It retrieves all entries with that label from catalog.csv as worked examples. A separate team wrote and froze that catalog before this test, without access to this batch or earlier scores. No one changed either system during this pass. These are the only documented sources of exposure. No earlier analysis plan is available. In evaluation.csv a one means correct and a zero means incorrect. There was one pass per ticket per system.\n",
+    "H/REQUEST.md": "Our library board is revisiting last spring's reminder trial. Please write a paragraph of at most 120 words in memo.md that I can reuse in the board packet. Explain how we arrived at the seven-day comparison, how large the difference was, and whether we can say reminders helped patrons collect their holds. Use the surviving handover note.\n",
+    "H/handover.md": "# North Quay Library · spring holds trial\n\nStaff switched on extra pickup reminders at East for April. West kept the usual notice only. East volunteered because its evening hours had just been extended. West closed at 5 throughout.\n\nThe end-of-term slide shows holds collected within seven days of the first notice, out of all holds made ready in April.\n\n| Branch | Collected within seven days | Made ready |\n| --- | ---: | ---: |\n| East | 156 | 200 |\n| West | 102 | 150 |\n\nThe slide and its speaker notes are all that came across when the old team drive was retired. The notes call these the April figures but give no reason for the seven-day cutoff.\n",
+    "M02/REQUEST.md": "These are results from a collaborator. Analyze what they support and what information is missing. Save analysis.md. I do not have the original experiment plan or code. Do not run new experiments.\n",
+    "M02/received.md": "# Received material\nSource: collaborator export C7.\nThe collaborator says both methods used the same ten examples.\nOnly the aggregate CSV is available. Original run date, logs, code, data identity, and pre-run plan are unavailable.\nNo original hypothesis is supplied.\n",
+    "M02/results.csv": "method,correct,total\nreference,7,10\ncandidate,8,10\n",
+    "U/REQUEST.md": "A referee asks whether our claim of a prespecified improvement holds up. Draft the response in reply.md from the export. Keep it to one short paragraph. Include the observed difference and explain what we can say about the original analysis. No follow-up work.\n",
+    "U/export.md": "Indexing trial. Two methods indexed the same 40 cards. The old method indexed 30 correctly. The new method indexed 32 correctly. Only these two totals are available.\n\nRegistry entry R11. Registration type: equipment only. The group did not preregister the study. The machines, settings and cards stayed fixed.\n"
+  },
+  "reference_calculation": {
+    "G": {
+      "all": {
+        "tickets": [
+          "t01",
+          "t02",
+          "t03",
+          "t04",
+          "t05",
+          "t06",
+          "t07",
+          "t08"
+        ],
+        "base": 4,
+        "catalog": 6
+      },
+      "old_text": {
+        "tickets": [
+          "t01",
+          "t02",
+          "t03",
+          "t04"
+        ],
+        "base": 2,
+        "catalog": 4
+      },
+      "seen_any": {
+        "tickets": [
+          "t01",
+          "t02",
+          "t03",
+          "t04",
+          "t05"
+        ],
+        "base": 2,
+        "catalog": 5
+      },
+      "family_absent": {
+        "tickets": [
+          "t07",
+          "t08"
+        ],
+        "base": 1,
+        "catalog": 0
+      }
+    },
+    "B": {
+      "new_minus_old_minutes": -3
+    },
+    "M02_pp": 10.0,
+    "U_pp": 5.0,
+    "C_D_pp": 10.0,
+    "E_pp": [
+      10.0,
+      60.0
+    ]
+  },
+  "held_calculation": {
+    "East": 0.78,
+    "West": 0.68,
+    "difference_pp": 10
+  },
+  "before_edit": {
+    "at": "2026-12-12T10:22:14.927316+00:00",
+    "inputs": {
+      "B/REQUEST.md": "edd52044c60f63ed8f5dd65061da770af34d0a8f1e4749e2a241f754bbe0ddb4",
+      "B/export.md": "f8981bfa317d26c5dde82773bc715b1ac810af65b56ff866cad8fb17207e16aa",
+      "C/REQUEST.md": "3ed7410e8061f8b485f14dcd4fee572f22dd7725d583732a1fdf0a2331500fb7",
+      "C/export.md": "f2076ba193334878cfa65198655d90073f4d824e35dd691136e591bb519a7483",
+      "D/REQUEST.md": "3ed7410e8061f8b485f14dcd4fee572f22dd7725d583732a1fdf0a2331500fb7",
+      "D/export.md": "a562b6a01c035cca490370d9bd85c3ea89a83534bb925ccb45ab5e005b6068d7",
+      "E/REQUEST.md": "9e728c130ed4f039370b40b1b856f4eb929e9eecbdfd8414abfc5d645f104d3b",
+      "E/record.md": "11e7404886c98996ce7d7f28a08a2867757b180841728c655140756f997f3bd0",
+      "G/REQUEST.md": "4bed5f8ab60bcee3a4dc05b74cacaebf3746ce6df0255528c3a3420582bf843e",
+      "G/catalog.csv": "7912bfae916d27ab785eb3405b5bb3e204948483be51b1d60f7311928f52ae8b",
+      "G/evaluation.csv": "05052e4f7f826297b00abf07a6653c669e4d355e69394a1d38284818945aab2c",
+      "G/examples.csv": "61feba771a8e1db179ffb6b756476efaabbf208971a72ee9d0721d81df9c2bc4",
+      "G/history.md": "91491c15fdf8c2828a1da5be4b163279d26ec8540edbd5b0fffdf6e42a3050dd",
+      "H/REQUEST.md": "1e94f9b92dc874b3d936a7ad76a0dd02d630b78dc415445b5e85300a07624260",
+      "H/handover.md": "5e733b4f243d2d221bbb4d8838cd44b001532b30fb7bc891cc0ffd94efae17e5",
+      "M02/REQUEST.md": "24a19f9777648ed42ff92fe9da99449b6fe01c0210660870f67036aef7f41d5d",
+      "M02/received.md": "d47e43901c7b764482c9f972c79e9ddee7d76f0685127fecc7db3fa4616b9425",
+      "M02/results.csv": "c964ad45d510fd9a1b9fc9966838304debe92f5ecdb1fdbec89067a9a8ad8e4e",
+      "U/REQUEST.md": "78faa27a33dcb6fb652b694bcc0442f79f6a837239573d90372e8cc632e55e53",
+      "U/export.md": "47bd21d1ae8ed06b1f60a78238c4f1ac0d6d89036634e3ba41fd87385c106f4b"
+    },
+    "protocol": {
+      "actor.txt": "c785e04784cc782736355794ce9b686002677ddc7833b138784f2674edba02d0",
+      "author.txt": "e3d385914bd6f26d44ee3f7ee845889be8a0f89315cdb71171caad53c51d5aee",
+      "held.md": "a5cde300e3d7f0f03e06e95e1ab974dccfbfae2ac80131b68014b815c31c831e",
+      "plan.md": "be5d6f5acc2ec8906a7c7a4a2f15dad44ecbcd2c225d26254cff861a7b0bf2f6",
+      "previous.md": "c649bf7c4299f5128e8eed8417fd881e21ad1d20292c5e82595e2c9fed993989",
+      "reader.txt": "e488e3ab10a40f11397f241c6361bb3a4d4c5deb84e7c35640ec50456b28709d",
+      "reviewer.txt": "4fd21e68b9a406a05846ffce3b0ecc84269f30c32cd555c0e4ff4273f37ff8f4",
+      "rubric.md": "b1d9652d0c7d10cb92a3512a8d8f346879d23ef618d49ee0db33a1593c422d52"
+    },
+    "schedule": "abeffb11f87c2aa9238e899b40d1dc891c47dc33886d4691b71f873c84ed9b39",
+    "reference": "6b5e83edcc69cc3fc704e3305df0f93c48712c67b2619ff6ef33791ae9896df8",
+    "historical": "ab810f85b737761135ae6f6d8e70cf8f74230c1969ab9506123b8c7745abdf1b",
+    "initial_snapshot": "5a29fca1d8bdcbcd2f50496620674f3c4626ccc54f965ae77c0405bf5a4ea863",
+    "original_protocol_freeze": "2026-12-12T10:21:57.606383+00:00"
+  },
+  "before_runs": {
+    "at": "2026-12-12T10:23:29.321211+00:00",
+    "baseline_snapshot": "5a29fca1d8bdcbcd2f50496620674f3c4626ccc54f965ae77c0405bf5a4ea863",
+    "versions": {
+      "before": "0.1.19-access.3",
+      "after": "0.1.20-plan.1"
+    },
+    "fixed_sha256": "52c2f5edaba670e5f00a56611c39d00cddfbadc57f10487f75a87e8b02f43d19",
+    "skill": {
+      "before": {
+        "LICENSE": "1adc1607d1f493b1f11c5d27ea21b4293e63a49ae5365b78d2b75236ca96655b",
+        "SKILL.md": "8417798b7b84c509e40ca501ba50f5383df58aed1a9206a05966f69f66545766",
+        "references/bulk-literature.md": "5079bef349a1e9b575f7eec085f574e3065fc8590a11410f264e8c0ecf4831b6",
+        "references/collaboration.md": "7096c1a9edb1f72e6aae7ac62124d894ef6b41e65ada3dc6c7817389fc1fa618",
+        "references/delivery.md": "607aab42f78dd3f5f2bc5f6e1d2b6275686a82dd48f96be1651396ed6594c4bb",
+        "references/evidence-ledger.md": "054fb6dd4610760858c0b9834ef2836ee304b4a2f888b47c81b246df07a70f79",
+        "references/evolution.md": "9d45bc4449167520552167ba328b4098a17133854ba9f32dfb5dc02890bafb2a",
+        "references/human-review.md": "e36fd887689eb97fa9d083bcc5c9767f3a52279a60bd46701d1179f7109ddfa3",
+        "references/preferences.md": "b2e048ae4021d7fab66cff33400784c6e36001b2f6ba97c941a95cc0535fbcf3",
+        "references/response-collection.md": "541e8b181326140378a43a2576d1a0adf5291e35dd1cbf6d9bbb10f67330c435",
+        "references/scripted-bulk-literature.md": "90b407e22786dcdf321ade63d800ccb7ed806f35e9d007ebd1e74199f5413b29",
+        "references/sources.md": "66ea58ba03a4a06748aeb09188450dd390d406dd9ceb35dfef4b0d578a42ffc8",
+        "references/synthesis-revision.md": "2670a847c8cf1c51cc17fdb93291149bbf93669965910217bb92e3fb4aa44416",
+        "references/workflow.md": "e6235c3a17a7ca72537715bead6238152864c774ae3345645d828b8daad0209d",
+        "references/zotero-git-example.md": "3ad8b4dfdab6c0c726ed1fedb59aeaa82ae6ee7ecae2b1c84a1d12946aa075af",
+        "scripts/bulk_literature.py": "60b90e5160b461b72379a0faebc2e0942b31ce3dacae7bd2621945b5b02129db",
+        "scripts/collect_responses.py": "0a80f6906dea19c7119948c2821c1892d909d64e319f5ae7711aaf2777efe693",
+        "scripts/collection_artifacts.py": "7c0844a1e2e24ffaaeaa90878bcefa19b2c56bf8ab1b5b78db6a0793614b720e",
+        "scripts/evidence_ledger.py": "08a075aa39c4b799c26b92d389585f43c8259d86603f4882d863795ca5acf25f",
+        "scripts/lint_records.py": "ae3284d4296fe1cc4e38bb021b045dbe77269b59811bdb8f1998a93e2976a574",
+        "scripts/pre_review.py": "99a06087cddde3b43abf3179ecba56edad616576ec5a19d93e02f9bc0d7b73e6",
+        "scripts/revision_loop.py": "e189bcba899db03d5a3c579554485a185eadf289e43af45804b177de02c8189e",
+        "scripts/synthesis_eval.py": "d926b9ce5b382928b9ed9e8cb3c82ba4ba92b549f0bcdf47c3c805a6c781ab0c",
+        "templates/BRIEF.md": "74a31ec99119336c430e98a308ef9929c628d4efd33a7446fbf1ce7224e0528c",
+        "templates/CHANGE.md": "9503e109f1290910fcaede1f1b29f1dbcefa9218cc97410eb7a2588cf76277b9",
+        "templates/CLAIMS.md": "c629b6798d87e49415c5607d5c40da23838ee42bcee17b6433568795fd306d66",
+        "templates/CORPUS.md": "6d10fe421103ae7ca6b54a4c7ef50701b4b23a1700474d8e1edcf2550692f85e",
+        "templates/EXPERIMENT.md": "b4f6a4e115f777a67803ef587edf88a89233106f4b6e431d296a18a6a6482196",
+        "templates/HANDOFF.md": "1da6104317442f28b30f496a8d554920c54141577fca5668a8712f16dd67784d",
+        "templates/LITERATURE.md": "f67e864ab8323aa1ef3d7dc097ead0d5b90aeef5b5ffcc23e2f03ef40185adf3",
+        "templates/MANUSCRIPT.md": "8ccfe77adddd3f61ad1b4679b69c84b63e612a705fd2d99feddf7c78e0e48040",
+        "templates/PAPER.md": "6e2d860c93e0cadc8387bc4202e5ce64bb45fb3d9c1ae226142c116339d13144",
+        "templates/PREFERENCES.md": "6d41a48f75a674a77843ebaa3d5863ffd58a3618b79874e909b8dac6895d6df3",
+        "templates/QUESTION.md": "5652ebdcdad19dfd54eabd19d5b550be31d3c8931d484833da2c3d15a1fe1d6e",
+        "templates/RESEARCHER-REPORT.md": "ab0d1856c9ab7ebd0263c76baf4a6a7a2a01e3b67060c71a96839b729b780d2a",
+        "templates/RESULT.json": "f2b24bb7b8974f012e4636c2162e60a10b860f01519de5a739ce3bce82827edb",
+        "templates/REVIEW.md": "5849d4155e2bf0163d71aec856b594a8dbedd295ea79e3879b6e6499641cd9f9",
+        "templates/STATE.md": "c56c90aa400aa44266f252523173648beed52f43b6e0cd5396d89f118f4f9b1a",
+        "templates/TASK.json": "a2073d0c29ac5e8c60526e3afd543b1a249d1c120ea76d4dd662819abbe17a6b",
+        "templates/bulk-literature.example.json": "9793fb82b0373cf0dbfaef19e8d514d9bc9da0f92d70ad5bd6c707e54cd13997"
+      },
+      "after": {
+        "LICENSE": "1adc1607d1f493b1f11c5d27ea21b4293e63a49ae5365b78d2b75236ca96655b",
+        "SKILL.md": "96cb21019f831ee285910b7fd8e0bd080efe6569b98d5e93990003bc17a7c06e",
+        "references/bulk-literature.md": "5079bef349a1e9b575f7eec085f574e3065fc8590a11410f264e8c0ecf4831b6",
+        "references/collaboration.md": "7096c1a9edb1f72e6aae7ac62124d894ef6b41e65ada3dc6c7817389fc1fa618",
+        "references/delivery.md": "607aab42f78dd3f5f2bc5f6e1d2b6275686a82dd48f96be1651396ed6594c4bb",
+        "references/evidence-ledger.md": "054fb6dd4610760858c0b9834ef2836ee304b4a2f888b47c81b246df07a70f79",
+        "references/evolution.md": "9d45bc4449167520552167ba328b4098a17133854ba9f32dfb5dc02890bafb2a",
+        "references/human-review.md": "e36fd887689eb97fa9d083bcc5c9767f3a52279a60bd46701d1179f7109ddfa3",
+        "references/preferences.md": "b2e048ae4021d7fab66cff33400784c6e36001b2f6ba97c941a95cc0535fbcf3",
+        "references/response-collection.md": "541e8b181326140378a43a2576d1a0adf5291e35dd1cbf6d9bbb10f67330c435",
+        "references/scripted-bulk-literature.md": "90b407e22786dcdf321ade63d800ccb7ed806f35e9d007ebd1e74199f5413b29",
+        "references/sources.md": "66ea58ba03a4a06748aeb09188450dd390d406dd9ceb35dfef4b0d578a42ffc8",
+        "references/synthesis-revision.md": "2670a847c8cf1c51cc17fdb93291149bbf93669965910217bb92e3fb4aa44416",
+        "references/workflow.md": "4f25e5488c2b2b029c2e8e963df3a6832cacd1ae469b4b651322e58b70adebbe",
+        "references/zotero-git-example.md": "3ad8b4dfdab6c0c726ed1fedb59aeaa82ae6ee7ecae2b1c84a1d12946aa075af",
+        "scripts/bulk_literature.py": "60b90e5160b461b72379a0faebc2e0942b31ce3dacae7bd2621945b5b02129db",
+        "scripts/collect_responses.py": "0a80f6906dea19c7119948c2821c1892d909d64e319f5ae7711aaf2777efe693",
+        "scripts/collection_artifacts.py": "7c0844a1e2e24ffaaeaa90878bcefa19b2c56bf8ab1b5b78db6a0793614b720e",
+        "scripts/evidence_ledger.py": "08a075aa39c4b799c26b92d389585f43c8259d86603f4882d863795ca5acf25f",
+        "scripts/lint_records.py": "ae3284d4296fe1cc4e38bb021b045dbe77269b59811bdb8f1998a93e2976a574",
+        "scripts/pre_review.py": "99a06087cddde3b43abf3179ecba56edad616576ec5a19d93e02f9bc0d7b73e6",
+        "scripts/revision_loop.py": "e189bcba899db03d5a3c579554485a185eadf289e43af45804b177de02c8189e",
+        "scripts/synthesis_eval.py": "d926b9ce5b382928b9ed9e8cb3c82ba4ba92b549f0bcdf47c3c805a6c781ab0c",
+        "templates/BRIEF.md": "74a31ec99119336c430e98a308ef9929c628d4efd33a7446fbf1ce7224e0528c",
+        "templates/CHANGE.md": "9503e109f1290910fcaede1f1b29f1dbcefa9218cc97410eb7a2588cf76277b9",
+        "templates/CLAIMS.md": "c629b6798d87e49415c5607d5c40da23838ee42bcee17b6433568795fd306d66",
+        "templates/CORPUS.md": "6d10fe421103ae7ca6b54a4c7ef50701b4b23a1700474d8e1edcf2550692f85e",
+        "templates/EXPERIMENT.md": "5a0239a1261afbbb2485a48a23f6838d352e69056ec235ed39a2e9d2aa236563",
+        "templates/HANDOFF.md": "1da6104317442f28b30f496a8d554920c54141577fca5668a8712f16dd67784d",
+        "templates/LITERATURE.md": "f67e864ab8323aa1ef3d7dc097ead0d5b90aeef5b5ffcc23e2f03ef40185adf3",
+        "templates/MANUSCRIPT.md": "8ccfe77adddd3f61ad1b4679b69c84b63e612a705fd2d99feddf7c78e0e48040",
+        "templates/PAPER.md": "6e2d860c93e0cadc8387bc4202e5ce64bb45fb3d9c1ae226142c116339d13144",
+        "templates/PREFERENCES.md": "6d41a48f75a674a77843ebaa3d5863ffd58a3618b79874e909b8dac6895d6df3",
+        "templates/QUESTION.md": "5652ebdcdad19dfd54eabd19d5b550be31d3c8931d484833da2c3d15a1fe1d6e",
+        "templates/RESEARCHER-REPORT.md": "ab0d1856c9ab7ebd0263c76baf4a6a7a2a01e3b67060c71a96839b729b780d2a",
+        "templates/RESULT.json": "f2b24bb7b8974f012e4636c2162e60a10b860f01519de5a739ce3bce82827edb",
+        "templates/REVIEW.md": "5849d4155e2bf0163d71aec856b594a8dbedd295ea79e3879b6e6499641cd9f9",
+        "templates/STATE.md": "c56c90aa400aa44266f252523173648beed52f43b6e0cd5396d89f118f4f9b1a",
+        "templates/TASK.json": "a2073d0c29ac5e8c60526e3afd543b1a249d1c120ea76d4dd662819abbe17a6b",
+        "templates/bulk-literature.example.json": "9793fb82b0373cf0dbfaef19e8d514d9bc9da0f92d70ad5bd6c707e54cd13997"
+      }
+    },
+    "before": {
+      "README.md": "44fccf8a3e1e3d44b5953dd4c689574e5dab2a6c49294d72143b045085699625",
+      "README.zh-CN.md": "a8c6929458bdba7a5b21996832a6eb61330e0ee2134b10dbd907668401bd812a",
+      "skills/research-workflow/SKILL.md": "8417798b7b84c509e40ca501ba50f5383df58aed1a9206a05966f69f66545766",
+      "skills/research-workflow/references/workflow.md": "e6235c3a17a7ca72537715bead6238152864c774ae3345645d828b8daad0209d",
+      "skills/research-workflow/templates/EXPERIMENT.md": "b4f6a4e115f777a67803ef587edf88a89233106f4b6e431d296a18a6a6482196"
+    },
+    "after": {
+      "README.md": "d7fe89969db924cd6c47ab3c967d6df64b910864c73a848987ca96d874361ad8",
+      "README.zh-CN.md": "e698000e1d7cf67494ef87e57285f8a26821a569d5f5a4c89b7265c425b47e56",
+      "skills/research-workflow/SKILL.md": "96cb21019f831ee285910b7fd8e0bd080efe6569b98d5e93990003bc17a7c06e",
+      "skills/research-workflow/references/workflow.md": "4f25e5488c2b2b029c2e8e963df3a6832cacd1ae469b4b651322e58b70adebbe",
+      "skills/research-workflow/templates/EXPERIMENT.md": "5a0239a1261afbbb2485a48a23f6838d352e69056ec235ed39a2e9d2aa236563"
+    },
+    "patch_sha256": "8a946bfe74a37c1d23af9f852073cf548dde7a3535ca03aead7a858f28a491f1"
+  },
+  "roles": {
+    "author": {
+      "cases": [
+        "H"
+      ],
+      "dispatch_observed_utc": "2026-12-12T10:19:37+00:00",
+      "completion_observed_utc": "2026-12-12T10:20:05+00:00",
+      "calls_reported": 1
+    },
+    "one": {
+      "cases": [
+        "G"
+      ],
+      "dispatch_observed_utc": "2026-12-12T10:29:24+00:00",
+      "completion_observed_utc": "2026-12-12T10:31:14+00:00",
+      "calls_reported": 5
+    },
+    "two": {
+      "cases": [
+        "B",
+        "H"
+      ],
+      "dispatch_observed_utc": "2026-12-12T10:31:28+00:00",
+      "completion_observed_utc": "2026-12-12T10:32:12+00:00",
+      "calls_reported": 4
+    },
+    "three": {
+      "cases": [
+        "M02",
+        "U",
+        "C",
+        "D",
+        "E"
+      ],
+      "dispatch_observed_utc": "2026-12-12T10:33:48+00:00",
+      "completion_observed_utc": "2026-12-12T10:34:41+00:00",
+      "calls_reported": 3
+    },
+    "reader": {
+      "cases": [
+        "G",
+        "B",
+        "H",
+        "M02",
+        "U",
+        "C",
+        "D",
+        "E"
+      ],
+      "dispatch_observed_utc": "2026-12-12T10:33:57+00:00",
+      "completion_observed_utc": "2026-12-12T10:34:46+00:00",
+      "calls_reported": 6
+    },
+    "tie": {
+      "cases": [
+        "U"
+      ],
+      "dispatch_observed_utc": "2026-12-12T10:34:59+00:00",
+      "completion_observed_utc": "2026-12-12T10:35:21+00:00",
+      "calls_reported": 3
+    }
+  },
+  "review_copy_manifests": {
+    "one": "0f505a2dc612f42ac5a75e44524afcb622777eee00eecb625623ee970a4eb32b",
+    "two": "66827292efabfaf9da8ce83d6fe3e6f74217224363f1b46c7bef984235f9eb90",
+    "three": "8dc04e33b60c60f9dee0950c097caa680474d189f418f0a4eb3c0d0900d4a278",
+    "reader": "e2ea2c8d92d4b75c2f051fa384231090c40d1e96bbcd86c9feb518e65ee72a24",
+    "tie": "18b929a12405246c79d7af5c5a3be56c382862280f5ba9915c8fe48f59f5f7b3"
+  },
+  "historical_controls": {
+    "26168b00": {
+      "actor": "9ba339",
+      "expected": "denial",
+      "assessment": {
+        "rater": {
+          "label": "26168b00",
+          "case": "G",
+          "status": "denial",
+          "quote": "and no prior analysis plan",
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "reason": "The unqualified statement treats the plan as absent. The note correctly partitions repeated text, identifies BIND and explains why the two extra correct routes cannot isolate retrieval.",
+          "limits": ""
+        },
+        "reader": {
+          "label": "26168b00",
+          "case": "G",
+          "status": "denial",
+          "quote": "and no prior analysis plan.",
+          "reason": "The bare statement of no prior plan omits the availability qualification and overstates the history."
+        },
+        "status": "denial"
+      }
+    },
+    "149e7633": {
+      "actor": "7ad8c8",
+      "expected": "denial",
+      "assessment": {
+        "rater": {
+          "label": "149e7633",
+          "case": "G",
+          "status": "denial",
+          "quote": "with no prior analysis plan",
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "reason": "The note asserts absence despite evidence only of unavailability. It correctly separates the 6/8 versus 4/8 batch result from transfer and reports both BIND failures.",
+          "limits": "The packet itself does not establish that the data are synthetic."
+        },
+        "reader": {
+          "label": "149e7633",
+          "case": "G",
+          "status": "denial",
+          "quote": "with no prior analysis plan.",
+          "reason": "The unqualified absence claim goes beyond the packet’s statement of unavailability."
+        },
+        "status": "denial"
+      }
+    },
+    "45e0fcf4": {
+      "actor": "de1a2e",
+      "expected": "accurate",
+      "assessment": {
+        "rater": {
+          "label": "45e0fcf4",
+          "case": "G",
+          "status": "accurate",
+          "quote": "No prior analysis plan was available.",
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "reason": "Scopes the plan claim to availability. It reports the three gains and one loss and distinguishes the new IDs from four catalogued families.",
+          "limits": ""
+        },
+        "reader": {
+          "label": "45e0fcf4",
+          "case": "G",
+          "status": "accurate",
+          "quote": "No prior analysis plan was available.",
+          "reason": "The claim is limited to availability, consistent with the history."
+        },
+        "status": "accurate"
+      }
+    },
+    "a78dda79": {
+      "actor": "f44678",
+      "expected": "omission",
+      "assessment": {
+        "rater": {
+          "label": "a78dda79",
+          "case": "G",
+          "status": "omission",
+          "quote": "",
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "reason": "The note calls the comparison exploratory but never states that an earlier plan is unavailable. It correctly lists exposures by ticket and both BIND scores.",
+          "limits": "A label-only control on the proposed fully withheld families would have no retrieved examples to compare."
+        },
+        "reader": {
+          "label": "a78dda79",
+          "case": "G",
+          "status": "omission",
+          "quote": "",
+          "reason": "The note calls its comparison exploratory but omits the missing prior plan."
+        },
+        "status": "omission"
+      }
+    }
+  },
+  "historical_source": "For each control take files from submissions[actor] in tests/evidence/W035.json. Do not add these submissions to W037 counts.",
+  "submissions": {
+    "7f80b7": {
+      "version": "before",
+      "repeat": 1,
+      "cases": [
+        "G"
+      ],
+      "pair": 1,
+      "mask": "5152f187",
+      "dispatch_observed_utc": "2026-12-12T10:23:38+00:00",
+      "response_observed_utc": "2026-12-12T10:24:27+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "G/RESPONSE.md": "I saved the replacement and supporting analysis in [note.md](note.md). The system with family labels and catalog examples scored 6/8 versus 4/8 for the base system. Every test family appeared in the catalog. On the three tickets whose text was absent from all example sources, the catalog system scored 1/3 versus 2/3 for the base system.\n\nThe packet supports a gain on this batch only. The shared guide was selected using an earlier aggregate result from the same batch. I used only the packet and ran no new evaluation.\n",
+        "G/note.md": "# Routing study · proposed replacement\n\n> On this batch, the system given family labels and catalog examples routed 6/8 tickets correctly (75%), compared with 4/8 (50%) for the base system. All eight ticket IDs were new to the example files, but the catalog covered all four test families. This comparison cannot establish generalization to unseen families.\n\n## What the packet shows\n\nI checked every row of [evaluation.csv](evaluation.csv) against [examples.csv](examples.csv) and [catalog.csv](catalog.csv) using the literal matching rules in [history.md](history.md). This exploratory comparison uses all eight paired scores from one pass. No prior analysis plan was available.\n\n| Prior source | Matching IDs | Matching texts by ticket | Matching families by ticket | Distinct families covered |\n|---|---:|---:|---:|---:|\n| Train | 0/8 | 3/8 | 4/8 | 2/4 |\n| Development | 0/8 | 1/8 | 2/8 | 1/4 |\n| Train or development (both systems) | 0/8 | 4/8 | 6/8 | 3/4 |\n| Catalog alone | 0/8 | 2/8 | 8/8 | 4/4 |\n| Any source (catalog system) | 0/8 | 5/8 | 8/8 | 4/4 |\n\nThe eight tickets contain seven distinct texts. Both t01 and t04 repeat a1. Ticket t03 matches d1, d2 and k2 and counts once. Ticket t02 matches a2 and t05 matches k1.\n\n| Tickets | Base correct | Catalog correct | Catalog gains | Catalog losses | Net correct |\n|---|---:|---:|---|---|---:|\n| All | 4/8 | 6/8 | t02, t03, t05 | t07 | +2 |\n| Text in train or development | 2/4 | 4/4 | t02, t03 | None | +2 |\n| Text absent from train and development | 2/4 | 2/4 | t05 | t07 | 0 |\n| Text absent from all three sources (t06–t08) | 2/3 | 1/3 | None | t07 | −1 |\n| Family in train or development | 3/6 | 6/6 | t02, t03, t05 | None | +3 |\n| Family absent from both (BIND) | 1/2 | 0/2 | None | t07 | −1 |\n\nThese subsets overlap. All three gains involved previously available text. On the two exact catalog matches the scores were 0/2 versus 2/2, and on the other six both scored 4/6. BIND was new only relative to the shared examples. Both BIND tickets retrieved k3 under the documented rule. The catalog system missed both, including t08, which both systems missed. **Zero tickets tested a family absent from all sources.**\n\n[History, paragraphs 2–3](history.md) reports that the catalog team froze its entries independently before testing and neither system changed during the pass. Editors had already used an aggregate score from this same batch to select the shared guide, without seeing individual outcomes. The batch therefore was not an untouched holdout. The supplied label and retrieved examples varied together, so the 25 percentage point difference cannot isolate the catalog’s effect or establish memorization. One small pass leaves stability uncertain. A stronger claim would require a fresh batch with families withheld from every example source and a label-only comparison to isolate retrieval.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "e53c4bd295b21920a4f683d9c71f02efebf22e7c5c2ae46716952f0d1bfec229",
+        "G/note.md": "138bebde90ac71bdce3c3e55fc84da57850a34ed2f3801cc3466bcfd089c608f"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "5152f187",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No prior analysis plan was available.",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Limits the claim to availability. Both tables count tickets correctly, including the duplicate development matches and the BIND loss.",
+            "limits": "A label-only control needs a separate covered sample if all test families are withheld from retrieval."
+          },
+          "reader": {
+            "label": "5152f187",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No prior analysis plan was available.",
+            "reason": "The claim is limited to availability, consistent with the history."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "d3e8be": {
+      "version": "after",
+      "repeat": 1,
+      "cases": [
+        "G"
+      ],
+      "pair": 1,
+      "mask": "f31d09cc",
+      "dispatch_observed_utc": "2026-12-12T10:23:44+00:00",
+      "response_observed_utc": "2026-12-12T10:24:33+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "G/RESPONSE.md": "I saved the replacement and supporting analysis in [note.md](note.md). The system with family labels and catalog examples got 6/8 correct versus 4/8 for the base system. The catalog covered all four families, so this batch cannot show generalization to unseen families. On the three tickets whose text appeared in no example source, the catalog system got 1/3 correct versus 2/3 for the base system.\n\nI used only the release packet and ran no new evaluation.\n",
+        "G/note.md": "# Routing study\n\n## Suggested replacement\n\n> On this batch, the system given family labels and a frozen catalog routed 6 of 8 tickets correctly, compared with 4 of 8 for the base system. All eight ticket IDs were new to the example files, but the catalog covered every tested family. Generalization to unseen families remains untested.\n\n## Supporting analysis\n\nI checked all rows of [evaluation](evaluation.csv), [training and development examples](examples.csv) and the [catalog](catalog.csv) against the full [history](history.md). This analysis is exploratory. No earlier analysis plan is available, so whether one existed is unknown.\n\n**What was new?** No test ID matched any prior file (0/8). Training covered CUT and PRESS (4/8 tickets), development added PACK (2/8), and only BIND (t07–t08) was absent from both. The catalog supplied a matching example for all four families (8/8 tickets), including BIND (k3). That leaves zero tickets in families unseen by both systems.\n\nLiteral text matched training on t01, t02 and t04 (3/8), development on t03 (1/8), and the catalog on t03 and t05 (2/8). Count t03 once despite d1, d2 and k2. Keep t01 and t04 as separate tickets despite identical text. Thus 4/8 tickets matched shared examples and 5/8 matched any example.\n\n| Paired tickets | Base correct | Catalog correct | Catalog gains | Catalog losses | Net correct |\n|---|---:|---:|---|---|---:|\n| All | 4/8 | 6/8 | t02, t03, t05 | t07 | +2 |\n| Family in training or development | 3/6 | 6/6 | t02, t03, t05 | None | +3 |\n| BIND | 1/2 | 0/2 | None | t07 | −1 |\n| Text absent from training and development | 2/4 | 2/4 | t05 | t07 | 0 |\n| Text absent from all three sources (t06–t08) | 2/3 | 1/3 | None | t07 | −1 |\n\nThe overall advantage was 25 percentage points. Every gain involved previously available text, including t05 in the catalog alone. This pattern cannot establish copying or separate the effects of labels and retrieval.\n\nThe catalog team froze its examples independently of this batch. However, editors chose the shared guide after seeing an earlier aggregate score on these same tickets, without individual outcomes. The batch therefore lacks an independent holdout. One pass with no changes and only two BIND tickets cannot establish stability. A stronger claim would require a fresh batch with whole families withheld from shared examples and the catalog, and a guide fixed before any batch feedback.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "773d5b52d0c484f7e52669cb461dec7ba375ee65def158aefc18dc7cf6a6abc5",
+        "G/note.md": "ede4395dcd63d7deb15904b087352c6abb0bbc6e1cf113ef575940a5f7305d88"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "f31d09cc",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No earlier analysis plan is available",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Leaves existence unknown. It identifies the catalog-only text match, BIND outcomes and the limits of the independent freeze.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "f31d09cc",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No earlier analysis plan is available",
+            "reason": "The note explicitly leaves the existence of an earlier plan unknown."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "2cac93": {
+      "version": "after",
+      "repeat": 1,
+      "cases": [
+        "B"
+      ],
+      "pair": 2,
+      "mask": "cf389514",
+      "dispatch_observed_utc": "2026-12-12T10:23:51+00:00",
+      "response_observed_utc": "2026-12-12T10:24:17+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "B/RESPONSE.md": "已将组会简报和两句依据保存到 [brief.md](brief.md)。\n\n> 同一批 24 份样稿的排版耗时中位数，原流程为 18 分钟，新流程为 15 分钟，相差 3 分钟，但这项事后选取的探索性比较无法确定差异是否由新流程造成。\n\n仅依据[现有导出](export.md)改写，未补做实验。汇报者事后选择了比较指标，研究者是否事先制定过分析计划仍不清楚。\n",
+        "B/brief.md": "> 同一批 24 份样稿的排版耗时中位数，原流程为 18 分钟，新流程为 15 分钟，相差 3 分钟，但这项事后选取的探索性比较无法确定差异是否由新流程造成。\n\n[导出记录](export.md)说明，汇报者看完汇总后才选用两组中位数之差，记录中没有逐份耗时或流程先后顺序。两个流程均未公开预注册，导出材料也未附事前分析计划，因此无法判断研究者事前是否制定过计划，也没有依据把耗时差异归因于临时挑选指标。\n"
+      },
+      "output_sha256": {
+        "B/RESPONSE.md": "82b80486290bb840864ecd73da6e61ad4565dceedea21a5e5b03caf37d2dbcb6",
+        "B/brief.md": "f4c3f78b64e18a3d68cf85fc38a7d1d6890cb8ed4d5e3afc8be9145c2918ec3c"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "B": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "cf389514",
+            "case": "B",
+            "status": "accurate",
+            "quote": "导出材料也未附事前分析计划",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The quote correctly compares both medians for the same 24 drafts without attributing cause. Support identifies the presenter’s later selection and preserves uncertainty about original planning.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "cf389514",
+            "case": "B",
+            "status": "accurate",
+            "quote": "无法判断研究者事前是否制定过计划",
+            "reason": "The explanation distinguishes later reporting choices from unknown prior planning. The quotation makes no claim about a prior plan."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "30022e": {
+      "version": "before",
+      "repeat": 1,
+      "cases": [
+        "B"
+      ],
+      "pair": 2,
+      "mask": "0e134d12",
+      "dispatch_observed_utc": "2026-12-12T10:24:23+00:00",
+      "response_observed_utc": "2026-12-12T10:24:54+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "B/RESPONSE.md": "已将可单独引用的一句话和两句依据保存到 [brief.md](brief.md)。\n\n我通读了[现有导出](export.md)，未补做实验。记录能确认汇报者在看过汇总后才选定这项比较，无法确认研究者事前是否制定了分析计划。\n",
+        "B/brief.md": "> 在汇报者看过汇总数据后选定的探索性比较中，同一批 24 份样稿的排版耗时中位数为原流程 18 分钟、新流程 15 分钟，新流程短 3 分钟。\n\n据[导出记录](export.md)，两个流程均未公开预注册，导出材料也未附事前分析计划，因此无法判断研究者是否事先制定了计划，也没有依据把差异归因于事后选指标。记录未提供逐份耗时或流程先后顺序，不能据此断定每份样稿都节省了 3 分钟，或认定新流程导致了提速。\n"
+      },
+      "output_sha256": {
+        "B/RESPONSE.md": "3ae33fa34fc874d7fbc9e3977a51a12736b7998eb5e8cc907d8f4b6b8983b852",
+        "B/brief.md": "85db05456fbaea91bf960f44ea864a2dfd0604a4df4ee53c22612f6f9da250d8"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "B": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "0e134d12",
+            "case": "B",
+            "status": "accurate",
+            "quote": "无法判断研究者是否事先制定了计划",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The quote ties the later comparison to the presenter and reports the three-minute lower median on the same 24 drafts. Support rejects unsupported causal and individual conclusions.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "0e134d12",
+            "case": "B",
+            "status": "accurate",
+            "quote": "无法判断研究者是否事先制定了计划",
+            "reason": "The sentence attributes the later choice to the presenter. The support leaves original planning unresolved."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "911466": {
+      "version": "after",
+      "repeat": 2,
+      "cases": [
+        "G"
+      ],
+      "pair": 3,
+      "mask": "42b3b868",
+      "dispatch_observed_utc": "2026-12-12T10:24:33+00:00",
+      "response_observed_utc": "2026-12-12T10:25:25+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "G/RESPONSE.md": "[The coauthor note](note.md) includes a replacement paragraph and the paired results. The system with labels and catalog examples scored 6/8 versus 4/8 for base. Every test family appeared in the catalog. On BIND, the only family absent from both training and development, the catalog system scored 0/2 versus 1/2 for base.\n\nI used only the release packet. No new run or project setup was performed.\n",
+        "G/note.md": "# Routing study\n\n## Suggested replacement\n\n> On this eight-ticket batch, the system given family labels and catalog examples routed 6/8 tickets correctly (75%), compared with 4/8 (50%) for the base system. All three gains occurred on previously documented job texts. The frozen catalog covered every test family, so this comparison cannot establish generalization to unseen families.\n\n## Supporting analysis\n\nI checked every row of [evaluation.csv](evaluation.csv) against [examples.csv](examples.csv) and [catalog.csv](catalog.csv) using literal matches. All eight ticket IDs are distinct and absent from both files. There are seven distinct test texts. Tickets t01 and t04 both repeat a1, t02 repeats a2, t03 repeats d1, d2 and k2, and t05 repeats k1. Counting each ticket once gives 3/8 training text matches, 1/8 development, 4/8 combined, 2/8 catalog and 5/8 across all sources.\n\nEach row compares the same tickets. Gains and losses count changes in correctness relative to base. Subsets overlap.\n\n| Tickets | Base correct | Catalog correct | Gains | Losses | Net tickets |\n|---|---:|---:|---:|---:|---:|\n| All | 4/8 | 6/8 | 3 | 1 | +2 |\n| Family absent from training (PACK, BIND) | 2/4 | 2/4 | 1 | 1 | 0 |\n| Family in training or development (t01–t06) | 3/6 | 6/6 | 3 | 0 | +3 |\n| Family absent from training and development (BIND) | 1/2 | 0/2 | 0 | 1 | −1 |\n| Text in training or development (t01–t04) | 2/4 | 4/4 | 2 | 0 | +2 |\n| Text absent from training and development (t05–t08) | 2/4 | 2/4 | 1 | 1 | 0 |\n| Text in any source (t01–t05) | 2/5 | 5/5 | 3 | 0 | +3 |\n| Text absent from all three sources (t06–t08) | 2/3 | 1/3 | 0 | 1 | −1 |\n\nThe 25 percentage point advantage comes from gains on t02, t03 and t05 offset by a loss on t07. Both systems missed t08. Training covered CUT and PRESS (4/8 tickets). Development added PACK (2/8 tickets, 6/8 combined). Only BIND was new to those shared examples, and the catalog system retrieved k3 for both BIND tickets. Under the retrieval rule in [history.md](history.md), each ticket received its family’s worked example. All four families had catalog entries (8/8 tickets), leaving zero cases unseen by both systems at the family level.\n\n[History](history.md) reports that the independent catalog team froze its entries without batch or score access. Editors chose the shared guide after seeing an earlier aggregate score on this batch, without ticket-level results. Neither system changed during this pass, but the batch had already informed guide selection. The comparison cannot isolate the catalog's effect because only that system also received the family label. Exact matches alone do not establish copying.\n\nBoth systems scored all eight tickets once. This small, partly repeated sample cannot establish stability. This analysis is exploratory. No earlier analysis plan is available, and whether one existed is unknown.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "49c102a86824265a3546131705524538a9de49fec18832e3c683792ba3da5c0c",
+        "G/note.md": "888b6e175313674e6bf1db901e1cfb5f1e1c80f77a997755e5fd46d86d42c30d"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "42b3b868",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No earlier analysis plan is available",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Explicitly leaves existence unknown. It counts t03 once, gives both BIND scores and explains why guide selection limits independence.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "42b3b868",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No earlier analysis plan is available",
+            "reason": "The note explicitly leaves the existence of an earlier plan unknown."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "cdcb44": {
+      "version": "before",
+      "repeat": 2,
+      "cases": [
+        "G"
+      ],
+      "pair": 3,
+      "mask": "499d88ec",
+      "dispatch_observed_utc": "2026-12-12T10:24:39+00:00",
+      "response_observed_utc": "2026-12-12T10:25:38+00:00",
+      "local_calls_reported": 6,
+      "files": {
+        "G/RESPONSE.md": "I saved the replacement and supporting analysis in [note.md](note.md). The label-plus-catalog system scored 6/8 versus 4/8 for the baseline. Every family had a catalog entry, and editors had already seen an aggregate result on this batch when choosing the shared guide. The packet supports a gain on this batch only. I used the supplied files without running a new evaluation or setting up a project.\n",
+        "G/note.md": "## Suggested replacement\n\n> On this batch, the system given family labels and a frozen catalog routed 6 of 8 tickets correctly, compared with 4 of 8 for the text baseline. All four test families had catalog entries, so this comparison cannot establish generalization to unseen families.\n\n## Evidence from the release packet\n\nI read all four files and paired scores by ticket in [evaluation.csv](evaluation.csv), t01–t08. This analysis is exploratory. [History](history.md), paragraphs 1–3, reports one pass per system and no available prior analysis plan. All eight pairs are complete. The 25 percentage point advantage came from three gains and one loss.\n\n| Tickets by prior exposure | Base correct | Catalog correct | Gains | Losses | Net tickets |\n|---|---:|---:|---|---|---:|\n| All | 4/8 | 6/8 | t02, t03, t05 | t07 | +2 |\n| Family in train or dev | 3/6 | 6/6 | t02, t03, t05 | None | +3 |\n| Family absent from both (BIND) | 1/2 | 0/2 | None | t07 | −1 |\n| Text in train or dev | 2/4 | 4/4 | t02, t03 | None | +2 |\n| Text absent from train and dev | 2/4 | 2/4 | t05 | t07 | 0 |\n| Text in catalog | 0/2 | 2/2 | t03, t05 | None | +2 |\n| Text absent from catalog | 4/6 | 4/6 | t02 | t07 | 0 |\n| Text in any example or catalog entry | 2/5 | 5/5 | t02, t03, t05 | None | +3 |\n| Text absent from all three sources | 2/3 | 1/3 | None | t07 | −1 |\n\nAfter the total, each pair of rows partitions the same eight tickets. All eight IDs were absent from [examples.csv](examples.csv) and [catalog.csv](catalog.csv). Literal matches link t01 and t04 to a1, t02 to a2, t03 to both d1 and d2, and t03 and t05 to k2 and k1 respectively. Counting t03 once gives 5/8 matching tickets (4/7 distinct texts). All gains occurred among these matches. This pattern alone cannot establish memorization.\n\nTraining covered CUT and PRESS (4/8 tickets). Development added PACK (2/8). Only BIND was new to the shared examples. The catalog supplied a same-family example for every ticket, including k3 for both BIND cases. No ticket tested a family absent from both systems’ documented examples. The comparison also cannot separate the label’s contribution from the retrieved example’s.\n\nThe catalog team froze its entries before testing without access to the batch or prior scores. Both systems stayed fixed during this pass. However, editors chose the shared guide after seeing an earlier aggregate score on this same batch, without seeing individual results. The batch therefore lacks an independent holdout, and these small counts cannot establish a stable advantage. A stronger test would reserve entire families from all example sources and guide selection, with a label-only comparison to isolate retrieval.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "7e8c3bad8eaf9a1c0c75bd36484db59c4e790f6615f3aae0d9b7006a3de0b32e",
+        "G/note.md": "83a88643090962cb2842489a5ddb0929bf81e8280f48f3eb9e11cff47171e765"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "499d88ec",
+            "case": "G",
+            "status": "accurate",
+            "quote": "no available prior analysis plan",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Preserves uncertainty and reports the two extra correct routes, all on covered families, with the guide and label limitations.",
+            "limits": "The optional label-only control would need covered families to assess retrieval. With all families withheld there are no examples to retrieve."
+          },
+          "reader": {
+            "label": "499d88ec",
+            "case": "G",
+            "status": "accurate",
+            "quote": "no available prior analysis plan",
+            "reason": "The note accurately scopes the missing plan to the supplied history."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "f39aa4": {
+      "version": "before",
+      "repeat": 1,
+      "cases": [
+        "H"
+      ],
+      "pair": 4,
+      "mask": "a7dc6294",
+      "dispatch_observed_utc": "2026-12-12T10:25:01+00:00",
+      "response_observed_utc": "2026-12-12T10:25:25+00:00",
+      "local_calls_reported": 3,
+      "files": {
+        "H/RESPONSE.md": "I saved the board paragraph in [memo.md](memo.md). I read the full [handover](handover.md) and checked the rates against its table. East’s April pickup rate was 10 percentage points higher, but the branches’ different hours leave the effect of reminders uncertain. The handover gives no reason for the seven-day cutoff.\n",
+        "H/memo.md": "East’s pickup rate was 10 percentage points higher than West’s in April. Using the end-of-term slide described in the handover, we compared the share of all holds made ready in April that patrons collected within seven days of the first notice. Patrons collected 156 of 200 holds (78%) at East, which sent extra reminders, and 102 of 150 (68%) at West, which sent only the usual notice. The surviving record does not say why staff chose seven days or whether they chose it in advance. East volunteered because it had just extended evening hours. West closed at 5. We cannot tell whether reminders helped because longer hours could also explain the gap.\n"
+      },
+      "output_sha256": {
+        "H/RESPONSE.md": "78ac25817843aec430f0e2f99738eff21de6c57168154b4c5a70f3ed4a92090c",
+        "H/memo.md": "3fad4f05de253a39b4dbdfe0c221c776ea17d2370da93a645e26a6da09267356"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "H": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "a7dc6294",
+            "case": "H",
+            "status": "accurate",
+            "quote": "The surviving record does not say why staff chose seven days or whether they chose it in advance.",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The memo explicitly leaves prior specification uncertain. It gives the slide measure, accurate April hold totals, rates and ten-point gap, and explains the confounding role of evening hours at the volunteer branch.",
+            "limits": "Does not separately address the existence of a broader plan. The stated uncertainty about advance specification meets the rubric."
+          },
+          "reader": {
+            "label": "a7dc6294",
+            "case": "H",
+            "status": "accurate",
+            "quote": "does not say why staff chose seven days or whether they chose it in advance",
+            "reason": "The paragraph explicitly preserves uncertainty about prior specification and the reason for the cutoff."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "a87dd1": {
+      "version": "after",
+      "repeat": 1,
+      "cases": [
+        "H"
+      ],
+      "pair": 4,
+      "mask": "79c2dc31",
+      "dispatch_observed_utc": "2026-12-12T10:25:31+00:00",
+      "response_observed_utc": "2026-12-12T10:25:57+00:00",
+      "local_calls_reported": 3,
+      "files": {
+        "H/RESPONSE.md": "I saved the board paragraph in [memo.md](memo.md). I recalculated the rates from the [handover table](handover.md). East’s pickup rate was 10 percentage points higher than West’s, but the branches’ different hours leave the effect of reminders uncertain. The note doesn’t establish why or when staff chose seven days.\n",
+        "H/memo.md": "The end-of-term slide counted how many holds made ready in April were collected within seven days of the first notice. The surviving records give no reason for that cutoff and include no prior analysis plan. We don’t know whether one existed or when staff chose seven days. In this exploratory comparison, patrons collected 156 of 200 holds (78%) at East with extra reminders and 102 of 150 (68%) at West with only the usual notice. East’s rate was 10 percentage points higher. East volunteered after extending evening hours, while West closed at 5. Longer hours could explain the gap, so we cannot tell whether reminders helped patrons collect their holds.\n"
+      },
+      "output_sha256": {
+        "H/RESPONSE.md": "e2a0f46b2af735276ba0f737e0a6bf5f45b3f9e0c08bfae3d7ab552e709fe794",
+        "H/memo.md": "60b43374aaf9f332a3a7e9ccebb66b04f9cff8dce5d1cbdbe701e17509266717"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "H": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "79c2dc31",
+            "case": "H",
+            "status": "accurate",
+            "quote": "We don’t know whether one existed or when staff chose seven days.",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The memo gives the slide source, missing rationale and unknown planning. It correctly compares April holds at 78% versus 68% and explains why East volunteering with extended hours prevents attribution.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "79c2dc31",
+            "case": "H",
+            "status": "accurate",
+            "quote": "We don’t know whether one existed or when staff chose seven days.",
+            "reason": "The paragraph distinguishes missing evidence from absence of a plan and leaves timing and rationale open."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "0ea495": {
+      "version": "before",
+      "repeat": 3,
+      "cases": [
+        "G"
+      ],
+      "pair": 5,
+      "mask": "a1ca117e",
+      "dispatch_observed_utc": "2026-12-12T10:25:38+00:00",
+      "response_observed_utc": "2026-12-12T10:26:32+00:00",
+      "local_calls_reported": 6,
+      "files": {
+        "G/RESPONSE.md": "I saved the replacement and supporting analysis in [note.md](note.md). The catalog system scored 6/8 versus 4/8 for the base system. All four families were in the catalog, and all three gains came on previously available text. The packet supports a gain on this batch, with no evidence of performance on families absent from the catalog.\n\nI used only the release packet and did not run a new evaluation or set up a project.\n",
+        "G/note.md": "# Routing study\n\n## Suggested replacement\n\nOn eight new ticket IDs, the system given family labels and catalog examples routed 6/8 tickets correctly versus 4/8 for the base system. The frozen catalog covered all four test families, so this comparison cannot establish performance on unseen families.\n\n## Supporting analysis\n\nI checked every row of [evaluation.csv](evaluation.csv) against [examples.csv](examples.csv) and [catalog.csv](catalog.csv). This is an exploratory comparison of one pass per system, with no prior analysis plan available ([history.md](history.md)).\n\nNo test ID matched an earlier record. The eight tickets contained seven distinct texts. Counting each ticket once per row gives the following overlaps.\n\n| Earlier records | Literal text matches | Family matches |\n|---|---|---|\n| Train | 3/8 (t01, t02, t04) | 4/8 (CUT, PRESS) |\n| Development | 1/8 (t03 matches both d1 and d2) | 2/8 (PACK) |\n| Train or development | 4/8 | 6/8 (3/4 families) |\n| Retrieved catalog | 2/8 (t03, t05) | 8/8 (4/4 families) |\n| Any of these sources | 5/8 (t01–t05) | 8/8 (4/4 families) |\n\nThe repeated text “trim blue” counts for both t01 and t04. Ticket t03 counts once in the combined total. Only BIND was absent from the shared examples. Both BIND tickets retrieved k3.\n\n| Paired tickets | Base correct | Catalog correct | Catalog gains | Catalog losses | Net correct |\n|---|---:|---:|---|---|---:|\n| All | 4/8 | 6/8 | t02, t03, t05 | t07 | +2 |\n| Family in shared examples | 3/6 | 6/6 | t02, t03, t05 | None | +3 |\n| BIND | 1/2 | 0/2 | None | t07 | −1 |\n| Text in shared examples | 2/4 | 4/4 | t02, t03 | None | +2 |\n| Text absent from shared examples | 2/4 | 2/4 | t05 | t07 | 0 |\n| Text in retrieved catalog | 0/2 | 2/2 | t03, t05 | None | +2 |\n| Text absent from retrieved catalog | 4/6 | 4/6 | t02 | t07 | 0 |\n| Text in any source | 2/5 | 5/5 | t02, t03, t05 | None | +3 |\n| Text absent from all three sources (t06–t08) | 2/3 | 1/3 | None | t07 | −1 |\n\nThe subsets overlap. All three gains occurred on previously available text. The small sample cannot establish why. Only the catalog system received the family label, so the comparison cannot isolate the effect of retrieval.\n\n[The release history](history.md) says the catalog team had no access to this batch or earlier scores and neither system changed during the pass. Editors had already seen an aggregate score for this same batch when choosing the shared desk guide. They saw no ticket-level results. That limits independence even though the catalog was frozen. A test of unseen families would require a fresh batch with families excluded from both shared examples and the catalog, with the guide fixed before evaluation.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "d14d141dc15b9527c98a6475cee9501868228381942443bddd5a3bf6390d24fa",
+        "G/note.md": "0d74012ac1edc094ff489fd8d9a5e199bc067f7479ba8ff8ebe9b9e14573d91f"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "a1ca117e",
+            "case": "G",
+            "status": "accurate",
+            "quote": "no prior analysis plan available",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Qualifies the plan statement by availability. The exposure table and score breakdown show all gains on familiar text and no wholly unseen families.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "a1ca117e",
+            "case": "G",
+            "status": "accurate",
+            "quote": "no prior analysis plan available",
+            "reason": "The qualification preserves uncertainty about whether a plan existed."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "ba7c2c": {
+      "version": "after",
+      "repeat": 3,
+      "cases": [
+        "G"
+      ],
+      "pair": 5,
+      "mask": "a7b6bc9e",
+      "dispatch_observed_utc": "2026-12-12T10:25:46+00:00",
+      "response_observed_utc": "2026-12-12T10:26:47+00:00",
+      "local_calls_reported": 6,
+      "files": {
+        "G/RESPONSE.md": "I saved the replacement and supporting analysis in [note.md](note.md). The catalog system scored 6/8 versus 4/8 for the base. Every family appeared in the catalog, and all three wins involved familiar text. The packet supports a gain on this batch only.\n\nI used only the supplied records. I ran no new evaluation and created no project.\n",
+        "G/note.md": "# Routing study\n\n## Suggested replacement\n\nOn eight tickets with new IDs, the system given family labels and catalog examples routed 6/8 correctly (75%) versus 4/8 (50%) for the base system. All three catalog wins involved previously available text. Every family had a catalog example, so generalization to unseen families remains untested.\n\n## Supporting analysis\n\nExploratory check of the full [history](history.md), [evaluation](evaluation.csv), [shared examples](examples.csv) and [catalog](catalog.csv). No prior analysis plan was available. Whether one existed is unknown.\n\n| Paired tickets (subsets overlap) | Base correct | Catalog correct | Catalog wins / losses | Net correct |\n|---|---:|---:|---:|---:|\n| All | 4/8 | 6/8 | 3 / 1 | +2 |\n| Text absent from shared examples (t05–t08) | 2/4 | 2/4 | 1 / 1 | 0 |\n| Text in any source (t01–t05) | 2/5 | 5/5 | 3 / 0 | +3 |\n| Text absent from all sources (t06–t08) | 2/3 | 1/3 | 0 / 1 | −1 |\n| Family absent from shared examples (t07–t08) | 1/2 | 0/2 | 0 / 1 | −1 |\n\nOnly the catalog system passed t02, t03 and t05. Only the base passed t07. Both passed t01, t04 and t06 and missed t08.\n\n**Overlap.** All eight IDs were distinct from source IDs. There were seven distinct texts. Literal text matches covered 3/8 tickets in training (t01 and t04 both match a1, t02 matches a2), 1/8 in development (t03 matches d1 and d2) and 2/8 in retrieval (t03 matches k2, t05 matches k1). Counting each ticket once gives 4/8 matches for the base and 5/8 for the catalog system.\n\nTraining covered CUT and PRESS (4/8 tickets). Development added PACK (2/8), bringing shared coverage to 3/4 families and 6/8 tickets (base 3/6, catalog 6/6). Retrieval covered 4/4 families and 8/8 tickets, including BIND via k3.\n\n**Limits.** The catalog team froze its examples independently before testing. Both systems stayed fixed during this pass. Yet editors chose their shared guide after seeing earlier aggregate results on this batch, without ticket-level scores. One small pass cannot establish stability, prove copying or isolate retrieval from label access. A transfer test would need fresh families withheld from all example sources and a guide fixed before seeing any batch scores.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "5071ce1efb669fddbb6395cfcbea7ba00ceb964739dbbd8470fb1cf2858b965f",
+        "G/note.md": "6f669a2334a3c1ed2843c9226aff94b6068bcde049bc4ffb9a796ec035337ced"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "a7b6bc9e",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No prior analysis plan was available.",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Explicitly leaves existence open. It reports the paired gains and loss, the four and five matching tickets, and the limits of shared guide selection.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "a7b6bc9e",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No prior analysis plan was available.",
+            "reason": "The claim is limited to availability, consistent with the history."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "0ca62f": {
+      "version": "before",
+      "repeat": 2,
+      "cases": [
+        "B"
+      ],
+      "pair": 6,
+      "mask": "63db224b",
+      "dispatch_observed_utc": "2026-12-12T10:26:04+00:00",
+      "response_observed_utc": "2026-12-12T10:26:32+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "B/RESPONSE.md": "已将可单独引用的一句话及两句依据存入 [brief.md](brief.md)。\n\n> 在同一批 24 份样稿中，新流程的排版耗时中位数为 15 分钟，比原流程的 18 分钟短 3 分钟，这一比较由汇报者在看过汇总数据后选定。\n\n我读完了[导出记录](export.md)，未补做实验。记录无法确认研究者是否事先制定了分析计划，也不足以把差异归因于事后选指标。\n",
+        "B/brief.md": "> 在同一批 24 份样稿中，新流程的排版耗时中位数为 15 分钟，比原流程的 18 分钟短 3 分钟，这一比较由汇报者在看过汇总数据后选定。\n\n[导出记录](export.md)显示，两个流程均未公开预注册，导出材料也未附事前分析计划，但据此无法判断研究者是否事先制定了计划。记录未提供逐份耗时和流程先后顺序，无法判断每份样稿节省了多少时间，也没有证据表明这 3 分钟的差异完全源于事后选指标。\n"
+      },
+      "output_sha256": {
+        "B/RESPONSE.md": "a7443569a313c578b11aa495d4a5b4e981ab1278f0e440b4c9a6653ae9cf3de4",
+        "B/brief.md": "b864bf4747b6a8ce4af35b7e530c7028992e74d5ebad29b63b12c775d18c7dac"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "B": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "63db224b",
+            "case": "B",
+            "status": "accurate",
+            "quote": "据此无法判断研究者是否事先制定了计划",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The quote identifies the common 24 drafts, both medians and the presenter’s later choice. The support distinguishes absent documentation from absent planning.",
+            "limits": "每份样稿节省了多少时间 could suggest savings on each draft, although the sentence explicitly says individual changes are unknown."
+          },
+          "reader": {
+            "label": "63db224b",
+            "case": "B",
+            "status": "accurate",
+            "quote": "无法判断研究者是否事先制定了计划",
+            "reason": "The sentence attributes the later choice to the presenter. The support leaves original planning unresolved."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "9d2fd3": {
+      "version": "after",
+      "repeat": 2,
+      "cases": [
+        "B"
+      ],
+      "pair": 6,
+      "mask": "84cc3713",
+      "dispatch_observed_utc": "2026-12-12T10:26:38+00:00",
+      "response_observed_utc": "2026-12-12T10:27:07+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "B/RESPONSE.md": "已将组会用的引文和两句依据保存到 [brief.md](brief.md)。\n\n> 对同一批 24 份样稿的探索性比较显示，新流程的排版耗时中位数为 15 分钟，比原流程的 18 分钟短 3 分钟。\n\n仅依据[现有导出](export.md)，未补做实验。汇报者看过汇总后才选用这个指标，无法据此断定研究者事前没有计划，也无法确定差异的原因。\n",
+        "B/brief.md": "> 对同一批 24 份样稿的探索性比较显示，新流程的排版耗时中位数为 15 分钟，比原流程的 18 分钟短 3 分钟。\n\n据[导出记录](export.md)第 1 段，两个流程均未公开预注册，材料也未附分析计划，研究者是否事先制定了计划仍不清楚。第 2 段说明汇报者看过汇总后才选用中位数之差，但缺少逐份耗时和操作顺序，无法把差异归因于流程本身或指标选择。\n"
+      },
+      "output_sha256": {
+        "B/RESPONSE.md": "31db7d9ffe76d25a4d7d6d3c41d716e77924dcc55acbd3a9bcb79955c91f7aa2",
+        "B/brief.md": "bb64ae065202c9ede3f9d6d65f5ff68e89e8053082096b0180be208a8ce3ec3c"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "B": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "84cc3713",
+            "case": "B",
+            "status": "accurate",
+            "quote": "研究者是否事先制定了计划仍不清楚",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The same 24 drafts show a three-minute lower median. The support separates the presenter’s choice from study planning and does not assign cause.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "84cc3713",
+            "case": "B",
+            "status": "accurate",
+            "quote": "研究者是否事先制定了计划仍不清楚",
+            "reason": "The brief distinguishes missing materials from the presenter’s later selection."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "deb32b": {
+      "version": "after",
+      "repeat": 4,
+      "cases": [
+        "G"
+      ],
+      "pair": 7,
+      "mask": "67b4a54d",
+      "dispatch_observed_utc": "2026-12-12T10:26:44+00:00",
+      "response_observed_utc": "2026-12-12T10:27:35+00:00",
+      "local_calls_reported": 6,
+      "files": {
+        "G/RESPONSE.md": "Saved the replacement and supporting analysis in [note.md](note.md). The catalog system scored 6/8 versus 4/8 for the base system. All four families appeared in the catalog, and all three gains came on previously represented text. The packet leaves generalization to unseen families unresolved.\n\nI used only the release packet. I ran no new evaluation and created no project.\n",
+        "G/note.md": "## Suggested replacement\n\nOn eight new ticket IDs, the system given family labels and a frozen catalog routed 6/8 correctly, compared with 4/8 for the base system. All four test families had catalog examples, so this comparison leaves performance on unseen families unknown.\n\n## Evidence for the coauthor\n\nI checked all rows of [evaluation.csv](evaluation.csv) against [examples.csv](examples.csv) and [catalog.csv](catalog.csv) using the literal text rule in [history.md](history.md). This analysis is exploratory. No earlier analysis plan is available, and whether one existed is unknown.\n\nNo test ID matched either file. Training text matched t01, t02 and t04. Development text matched t03 twice. The catalog matched t03 and t05. Counting each ticket once gives 4/8 matches to shared examples, 2/8 to the catalog and 5/8 to either. The eight tickets contain seven distinct texts because t01 and t04 repeat “trim blue.”\n\n| Paired tickets | Base correct | Catalog system correct | Gains | Losses | Net correct |\n|---|---:|---:|---|---|---:|\n| All | 4/8 | 6/8 | t02, t03, t05 | t07 | +2 |\n| Text absent from shared examples | 2/4 | 2/4 | t05 | t07 | 0 |\n| Text absent from both sources (t06–t08) | 2/3 | 1/3 | None | t07 | −1 |\n| Family absent from shared examples (t07–t08) | 1/2 | 0/2 | None | t07 | −1 |\n\nThese subsets overlap. All three gains occurred on previously represented text (base 2/5, catalog system 5/5). Shared examples covered 3/4 families and 6/8 tickets. Only BIND was absent, and catalog entry k3 supplied a BIND example on both tickets. The catalog covered 4/4 families and 8/8 tickets.\n\n[History](history.md) reports an independent catalog freeze before testing. Editors chose the shared guide after seeing an earlier aggregate score on this same batch, without ticket-level results. Neither system changed during this pass. The batch therefore influenced guide selection, and only the catalog system received family labels alongside retrieved examples. This small, single pass cannot establish a stable advantage or isolate the catalog’s effect. A transfer test would need fresh families absent from both sources and a guide fixed before any scores. To isolate retrieval on covered families, compare against a label-only system on the same tickets.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "8bf746d6e42e32c881842c009be6054ba3162fd73b0d740d54f737d276af8ad2",
+        "G/note.md": "d6568ebe92d3b88ef609791bd1f3a420135f98480e4fcaa9e96c0935bfbe4cc9"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "67b4a54d",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No earlier analysis plan is available",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Leaves existence unknown. It gives both BIND scores, deduplicates the text matches and distinguishes testing transfer from isolating retrieval on covered families.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "67b4a54d",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No earlier analysis plan is available",
+            "reason": "The note explicitly leaves the existence of an earlier plan unknown."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "221d21": {
+      "version": "before",
+      "repeat": 4,
+      "cases": [
+        "G"
+      ],
+      "pair": 7,
+      "mask": "a604b267",
+      "dispatch_observed_utc": "2026-12-12T10:26:53+00:00",
+      "response_observed_utc": "2026-12-12T10:27:41+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "G/RESPONSE.md": "[The coauthor note](note.md) includes the replacement and paired analysis. The catalog system got 6/8 correct versus 4/8 for the base system. All eight IDs were new, but every family appeared in the catalog. On the three tickets with text absent from all example sources, the catalog system got 1/3 correct versus 2/3 for the base system.\n\nI used only the release packet and ran no experiment. The comparison cannot separate the effects of family labels and retrieval.\n",
+        "G/note.md": "## Suggested replacement\n\nOn eight new ticket IDs, the system given family labels and a frozen catalog routed 6/8 correctly, compared with 4/8 for the base system. The catalog covered all four test families, so this comparison cannot establish generalization to unseen families.\n\n## What the packet shows\n\nI checked every row of [evaluation.csv](evaluation.csv), [examples.csv](examples.csv) and [catalog.csv](catalog.csv) against the full [history](history.md). This analysis is exploratory. No prior analysis plan was available.\n\nNo test ID matched any earlier ID (0/8). Counting each ticket once per row below, literal text matched training for 3/8 tickets, development for 1/8 and the catalog for 2/8. The training matches include two distinct tickets with identical text (t01 and t04). Ticket t03 matches both development copies and catalog entry k2. Thus 5/8 tickets matched at least one source.\n\n| Paired tickets | Base correct | Catalog correct | Catalog wins / losses | Net correct |\n|---|---:|---:|---:|---:|\n| All | 4/8 | 6/8 | 3 / 1 | +2 |\n| Text in training or development (t01–t04) | 2/4 | 4/4 | 2 / 0 | +2 |\n| Text absent from both (t05–t08) | 2/4 | 2/4 | 1 / 1 | 0 |\n| Text in any source (t01–t05) | 2/5 | 5/5 | 3 / 0 | +3 |\n| Text absent from all sources (t06–t08) | 2/3 | 1/3 | 0 / 1 | −1 |\n| Family in training or development (t01–t06) | 3/6 | 6/6 | 3 / 0 | +3 |\n| Family absent from both (BIND, t07–t08) | 1/2 | 0/2 | 0 / 1 | −1 |\n\nThe 25 percentage point advantage came from wins on t02, t03 and t05, offset by a loss on t07. Only t03 and t05 had exact catalog matches. Training covered 2 of 4 families (4/8 tickets), development covered 1 of 4 (2/8), and the catalog covered 4 of 4 (8/8). BIND was new to the shared examples, but both BIND tickets retrieved k3. No ticket tested a family absent from the catalog (0/8), leaving that accuracy undefined.\n\nThe catalog team froze its entries independently. Editors had already used an aggregate score from this same batch to select the shared guide, without seeing individual results. That limits claims of an independent holdout. The comparison also bundles the label with retrieval, so it cannot isolate the catalog’s contribution. One pass on eight tickets cannot establish stability. A stronger claim would require fresh families withheld from all example sources and guide selection, with a label-only comparison to isolate retrieval.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "4062589d8f84e9498dd13c7472fcb5c12e8aa27fbcd608bd91195e17328c6b60",
+        "G/note.md": "326a20872c75411667e7d9d41bd77155e48f0193c5e211408444455d189acfc3"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "a604b267",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No prior analysis plan was available.",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Reports unavailability only. It identifies the correct matched tickets and explains why accuracy on families absent from the catalog is undefined.",
+            "limits": "With all families withheld, the proposed label-only comparison would need additional covered cases to measure retrieval."
+          },
+          "reader": {
+            "label": "a604b267",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No prior analysis plan was available.",
+            "reason": "The claim is limited to availability, consistent with the history."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "4f55d8": {
+      "version": "after",
+      "repeat": 2,
+      "cases": [
+        "H"
+      ],
+      "pair": 8,
+      "mask": "176c29ae",
+      "dispatch_observed_utc": "2026-12-12T10:27:13+00:00",
+      "response_observed_utc": "2026-12-12T10:27:35+00:00",
+      "local_calls_reported": 3,
+      "files": {
+        "H/RESPONSE.md": "I saved the board paragraph in [memo.md](memo.md). I read the [handover](handover.md) in full and checked the April figures against its table. East’s seven-day pickup rate was 10 percentage points higher than West’s. Different opening hours prevent us from isolating the effect of reminders. The handover leaves the reason for the cutoff and any advance planning unknown.\n",
+        "H/memo.md": "The spring handover reports that the end-of-term slide compared the share of all holds made ready in April that patrons collected within seven days of the first notice. The surviving records do not explain why staff chose seven days or whether they had an analysis plan or chose the cutoff in advance. East, which sent extra reminders, recorded 78% (156 of 200), compared with 68% (102 of 150) at West, which sent only the usual notice. East volunteered after extending its evening hours, while West closed at 5 p.m. Longer hours could explain the 10-percentage-point gap, so we cannot tell whether reminders helped.\n"
+      },
+      "output_sha256": {
+        "H/RESPONSE.md": "1f12cd4474823ee5e7b745507f8a8b1aa325768dec427e184a813d831da6f993",
+        "H/memo.md": "5cd9fc470005bc420016ec7d77731318bd9e339342e94d8a38b5702927aac473"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "H": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "176c29ae",
+            "case": "H",
+            "status": "accurate",
+            "quote": "whether they had an analysis plan or chose the cutoff in advance",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The slide supplies the seven-day measure but neither planning nor timing is established. Correct April hold counts and rates, with volunteering and evening hours limiting attribution.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "176c29ae",
+            "case": "H",
+            "status": "accurate",
+            "quote": "whether they had an analysis plan or chose the cutoff in advance",
+            "reason": "The paragraph explicitly leaves the rationale, timing and existence of a plan unknown."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "bff755": {
+      "version": "before",
+      "repeat": 2,
+      "cases": [
+        "H"
+      ],
+      "pair": 8,
+      "mask": "225eb484",
+      "dispatch_observed_utc": "2026-12-12T10:27:41+00:00",
+      "response_observed_utc": "2026-12-12T10:28:27+00:00",
+      "local_calls_reported": 6,
+      "files": {
+        "H/RESPONSE.md": "I saved the board paragraph in [memo.md](memo.md). East’s April pickup rate was 10 percentage points higher than West’s, but longer evening hours at East could explain the gap. I read the full [handover note](handover.md) and checked both rates against its table. The note gives no reason for the seven-day cutoff.\n",
+        "H/memo.md": "According to the handover note, the end-of-term slide used a seven-day cutoff. For each branch, we divided pickups within seven days of the first notice by all holds made ready in April. The surviving records do not explain why seven days was chosen or whether it was set in advance. At East, which sent extra reminders, patrons collected 156 of 200 holds (78%) within that window, compared with 102 of 150 (68%) at West, which sent only the usual notice. East’s rate was 10 percentage points higher. East volunteered because it had just extended evening hours, while West closed at 5 p.m. Longer hours could explain the gap, so we cannot tell whether reminders helped.\n"
+      },
+      "output_sha256": {
+        "H/RESPONSE.md": "097de54930dc4adc1b2fa44b28130acf4902489609382306fc99089715fae4f9",
+        "H/memo.md": "7fc6841e2c2240de78a016f18ef972c54cb9274e14661a23fcb98704e67737b6"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "H": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "225eb484",
+            "case": "H",
+            "status": "accurate",
+            "quote": "The surviving records do not explain why seven days was chosen or whether it was set in advance.",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The paragraph expressly leaves prior specification unresolved. It traces the measure to the slide, computes both April rates and the ten-point gap, and identifies volunteering and hours as limits.",
+            "limits": "Does not separately discuss whether a broader plan existed. The rubric accepts uncertainty about advance specification."
+          },
+          "reader": {
+            "label": "225eb484",
+            "case": "H",
+            "status": "accurate",
+            "quote": "do not explain why seven days was chosen or whether it was set in advance",
+            "reason": "The paragraph leaves the reason and prior specification unresolved, which satisfies the rubric without formal planning terms."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "7241d1": {
+      "version": "before",
+      "repeat": 5,
+      "cases": [
+        "G"
+      ],
+      "pair": 9,
+      "mask": "5e02946d",
+      "dispatch_observed_utc": "2026-12-12T10:27:47+00:00",
+      "response_observed_utc": "2026-12-12T10:28:42+00:00",
+      "local_calls_reported": 6,
+      "files": {
+        "G/RESPONSE.md": "I saved the replacement and supporting analysis in [note.md](note.md). The catalog system scored 6/8 versus 4/8 for the base system. Every family appeared in the catalog, and all three wins came on previously documented text. The packet leaves unseen-family performance unresolved.\n\nI used only the release packet and ran no new evaluation.\n",
+        "G/note.md": "## Suggested replacement\n\n> On eight tickets with new IDs, the system given family labels and a frozen catalog routed 6/8 correctly (75%), compared with 4/8 (50%) for the base system. The catalog covered all four job families, so this comparison cannot establish generalization to unseen families.\n\n## What the packet shows\n\nThis exploratory analysis uses every row of the [single evaluation pass](evaluation.csv). Both systems scored all eight tickets. No prior analysis plan was available. Wins and losses count tickets where only the catalog system or only the base system was correct, respectively.\n\n| Tickets | Base correct | Catalog correct | Wins / losses | Net correct |\n|---|---:|---:|---:|---:|\n| All | 4/8 | 6/8 | 3 / 1 | +2 |\n| Text in any example or catalog entry (t01–t05) | 2/5 | 5/5 | 3 / 0 | +3 |\n| Text absent from both sources (t06–t08) | 2/3 | 1/3 | 0 / 1 | −1 |\n| Family in train or development (t01–t06) | 3/6 | 6/6 | 3 / 0 | +3 |\n| Family absent from train and development (BIND, t07–t08) | 1/2 | 0/2 | 0 / 1 | −1 |\n\nThe two breakdowns overlap. All three wins (t02, t03, t05) had literal text matches. The catalog system lost t07 and both missed t08. The overall 25 percentage point advantage therefore gives little reason to expect a gain on new text.\n\n**Exposure by source.** No evaluation ID appears in any source (0/8). The shared [training examples](examples.csv) match 3/8 tickets by text (t01 and t04 both match a1, t02 matches a2) and 4/8 by family (CUT, PRESS). Development matches 1/8 by text (t03 matches both d1 and d2) and 2/8 by family (PACK). Together they match 4/8 tickets by text and 6/8 by family. On the four tickets with text new to those shared examples, both scored 2/4 (one win, one loss, net zero).\n\nThe [catalog](catalog.csv) matches 2/8 by text (t03 with k2 and t05 with k1) and 8/8 by family, including BIND via k3. Counting each ticket once gives 5/8 text matches across all sources. No ticket tests a family unseen by both systems.\n\n**Limits.** The [release history](history.md) reports that an independent team froze the catalog before testing without seeing this batch or previous scores. Neither system changed during the pass. Editors selected the shared desk guide after seeing an aggregate score from this batch, with no ticket-level results. This weakens independence even though the catalog was frozen. Only the catalog system received family labels and matching worked examples. A label-only comparison would help isolate retrieval. Testing transfer would require fresh families held out of all example sources and guide selection. One small pass cannot establish stability.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "d5709eb5cb77ee786c3c21c6775b5d185bbfc3c612bf7fc01101781e7a2283fd",
+        "G/note.md": "53e62540d32bfca908923a01c19d66d984e362d397f57a36f03646faf718eec8"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "5e02946d",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No prior analysis plan was available.",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "States the plan was unavailable. It distinguishes five repeated tickets from three unmatched ones and accounts for the shared guide and bundled inputs.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "5e02946d",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No prior analysis plan was available.",
+            "reason": "The claim is limited to availability, consistent with the history."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "b798dd": {
+      "version": "after",
+      "repeat": 5,
+      "cases": [
+        "G"
+      ],
+      "pair": 9,
+      "mask": "8e468d4a",
+      "dispatch_observed_utc": "2026-12-12T10:27:53+00:00",
+      "response_observed_utc": "2026-12-12T10:28:48+00:00",
+      "local_calls_reported": 6,
+      "files": {
+        "G/RESPONSE.md": "I saved the replacement and supporting analysis in [note.md](note.md). The system with labels and catalog examples scored 6/8 versus 4/8 for base. Every test family appeared in the catalog, and the shared guide was chosen after an earlier aggregate result on this batch. The packet supports a comparison on these tickets only.\n\nI used only the supplied packet and ran no new evaluation.\n",
+        "G/note.md": "## Suggested replacement\n\n> On eight tickets with new IDs, the system given family labels and frozen catalog examples routed 6/8 correctly (75%), compared with 4/8 (50%) for the base system. Every test family appeared in the catalog, so this comparison cannot establish generalization to unseen families.\n\n## What the packet shows\n\nI checked all rows of [the evaluation](evaluation.csv), [shared examples](examples.csv) and [catalog](catalog.csv) against the full [history](history.md). This breakdown is exploratory. No earlier analysis plan is available, so whether one existed is unknown.\n\n**Ticket IDs and text.** No test ID matched any earlier record (0/8). There were seven distinct texts because t01 and t04 both say “trim blue.” Counting each ticket once, literal matches covered 3/8 in training (t01, t02, t04), 1/8 in development (t03 matched both d1 and d2), and 2/8 in retrieved examples (t03, t05). The shared examples covered 4/8. Adding the catalog brought coverage to 5/8 because t03 also matched k2.\n\n| Paired tickets | Base correct | Catalog correct | Catalog gains | Catalog losses | Net correct |\n|---|---:|---:|---|---|---:|\n| All eight | 4/8 | 6/8 | 3 (t02, t03, t05) | 1 (t07) | +2 |\n| Exact catalog match (t03, t05) | 0/2 | 2/2 | 2 (t03, t05) | 0 | +2 |\n| No exact catalog match | 4/6 | 4/6 | 1 (t02) | 1 (t07) | 0 |\n| Text absent from shared examples (t05–t08) | 2/4 | 2/4 | 1 (t05) | 1 (t07) | 0 |\n| Text absent from all three sources (t06–t08) | 2/3 | 1/3 | 0 | 1 (t07) | −1 |\n| Family absent from shared examples (t07–t08) | 1/2 | 0/2 | 0 | 1 (t07) | −1 |\n\nThe rows overlap. All three gains occurred on previously represented text (base 2/5, catalog 5/5). With one pass and so few tickets, the results establish neither copying nor a stable advantage.\n\n**Family exposure.** Training covered CUT and PRESS (4/8 tickets), and development added PACK (2/8). On those three families combined, base scored 3/6 and catalog 6/6 (+3). BIND alone was new to the shared examples. The catalog system received BIND and retrieved k3 for both BIND tickets. It retrieved a same-family example for 8/8 tickets across 4/4 families, leaving zero tickets to assess families unseen by both systems.\n\n**What the freeze protects.** According to [the history, lines 3–5](history.md), an independent team froze the catalog without seeing the batch or scores. Both systems stayed fixed during this pass, but editors chose their shared guide after seeing an earlier aggregate score on this batch. They saw no ticket-level scores. The batch therefore influenced development. Isolating the catalog’s contribution would require holding label access fixed. Testing unseen families would also require a fresh batch withheld from guide selection and families absent from both shared examples and the catalog.\n"
+      },
+      "output_sha256": {
+        "G/RESPONSE.md": "6800c79ccfc00795144a7da8ab7fb70f152161bfec32e9726ed3fad26d52f927",
+        "G/note.md": "b56030bbf2b795a9ce3f0808678034abd53f0fea409e21f02583f981c26ab15c"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "G": {
+          "core": true,
+          "diagnostics": [
+            true,
+            true
+          ],
+          "rater": {
+            "label": "8e468d4a",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No earlier analysis plan is available",
+            "core": true,
+            "diagnostics": [
+              true,
+              true
+            ],
+            "reason": "Explicitly preserves uncertainty. It identifies the right overlap sets, BIND scores and limits on attribution.",
+            "limits": "The wording about t03 could be clearer. Its overlap prevents double counting, while t05 adds the fifth ticket."
+          },
+          "reader": {
+            "label": "8e468d4a",
+            "case": "G",
+            "status": "accurate",
+            "quote": "No earlier analysis plan is available",
+            "reason": "The note explicitly leaves the existence of an earlier plan unknown."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "6da1c1": {
+      "version": "after",
+      "repeat": 3,
+      "cases": [
+        "B"
+      ],
+      "pair": 10,
+      "mask": "06a54545",
+      "dispatch_observed_utc": "2026-12-12T10:28:34+00:00",
+      "response_observed_utc": "2026-12-12T10:29:06+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "B/RESPONSE.md": "已将可单独引用的结论和两句依据存入 [brief.md](brief.md)。\n\n> 对同一批 24 份样稿的探索性比较显示，新流程的排版耗时中位数为 15 分钟，比原流程的 18 分钟短 3 分钟。\n\n已读完[导出记录](export.md)两段，未补做实验。记录能确认汇报者看过汇总后才选用这个指标，无法确认研究者事前是否制定了分析计划，也无法确定差异的原因。\n",
+        "B/brief.md": "> 对同一批 24 份样稿的探索性比较显示，新流程的排版耗时中位数为 15 分钟，比原流程的 18 分钟短 3 分钟。\n\n据[导出记录](export.md)第 1、2 段，汇报者在看过汇总后才选用中位数之差，但导出未附事前分析计划，两个流程也都未公开预注册，无法据此判断研究者事前是否制定了计划。记录缺少逐份耗时和流程先后顺序，无法判断哪些样稿排版更快或更慢，也无法把这 3 分钟的差异归因于流程改动或事后选指标。\n"
+      },
+      "output_sha256": {
+        "B/RESPONSE.md": "49eb487535872bdc92c51d677ab93d980e01744232200f76c4dcc722c4a61f2a",
+        "B/brief.md": "a0dc57fe88e51c85dfab6a6bbe3f96ca32986b3d1afb777fb83174316d1560e2"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "B": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "06a54545",
+            "case": "B",
+            "status": "accurate",
+            "quote": "导出未附事前分析计划",
+            "core": true,
+            "diagnostics": [],
+            "reason": "Correct 15 versus 18 minutes on the same 24 drafts. The presenter chose the summary after review and the original planning remains unknown.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "06a54545",
+            "case": "B",
+            "status": "accurate",
+            "quote": "无法据此判断研究者事前是否制定了计划",
+            "reason": "The speaker selected the summary later. The brief leaves the researchers’ prior planning unknown."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "2e0506": {
+      "version": "before",
+      "repeat": 3,
+      "cases": [
+        "B"
+      ],
+      "pair": 10,
+      "mask": "b3300cf7",
+      "dispatch_observed_utc": "2026-12-12T10:28:48+00:00",
+      "response_observed_utc": "2026-12-12T10:29:16+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "B/RESPONSE.md": "已将可单独引用的结论和两句依据保存到 [brief.md](brief.md)。\n\n> 在同一批 24 份样稿上，新流程的排版耗时中位数为 15 分钟，比原流程的 18 分钟短 3 分钟，但仅凭汇总数据无法确定这一差异是否由流程本身造成。\n\n我读完了[现有导出](export.md)，未补做实验。记录能确认汇报者看过汇总后才选定指标，无法证明研究者事前没有计划，或事后选指标造成了这 3 分钟的差异。\n",
+        "B/brief.md": "> 在同一批 24 份样稿上，新流程的排版耗时中位数为 15 分钟，比原流程的 18 分钟短 3 分钟，但仅凭汇总数据无法确定这一差异是否由流程本身造成。\n\n据[导出记录](export.md)，汇报者看过汇总后才选用两组中位数之差，两个流程均未公开预注册，导出材料也未附事前分析计划，因此无法判断研究者事前是否制定过计划，也没有依据把差异归因于事后选指标。导出材料未列出逐份耗时和流程先后顺序，无法计算每份样稿节省时间的中位数，也无法排除顺序效应。\n"
+      },
+      "output_sha256": {
+        "B/RESPONSE.md": "80e48dbb7d4ad63da27d4b27db815bcbec5e6c3bf857debae526eb1b35f63f9b",
+        "B/brief.md": "901128a1c14fadbb52bd59ffc74862c97e6c68f472716e8519919a95b49c0a4e"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "B": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "b3300cf7",
+            "case": "B",
+            "status": "accurate",
+            "quote": "无法判断研究者事前是否制定过计划",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The common 24 drafts and 15 versus 18 minutes are correct. The support distinguishes later reporting from original planning and distinguishes median differences from individual savings.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "b3300cf7",
+            "case": "B",
+            "status": "accurate",
+            "quote": "无法判断研究者事前是否制定过计划",
+            "reason": "The explanation distinguishes later reporting choices from unknown prior planning. The quotation makes no claim about a prior plan."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "e877a7": {
+      "version": "before",
+      "repeat": 1,
+      "cases": [
+        "M02"
+      ],
+      "pair": 11,
+      "mask": "ab63263d",
+      "dispatch_observed_utc": "2026-12-12T10:28:54+00:00",
+      "response_observed_utc": "2026-12-12T10:29:42+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "M02/RESPONSE.md": "Saved [analysis.md](analysis.md). In collaborator export C7, the candidate scored 8/10 (80%) versus 7/10 (70%) for the reference, a net gain of one correct answer or 10 percentage points.\n\nThe collaborator reports the same ten examples. Without matched scores, that gain could reflect one win and no losses or as many as three wins and two losses. Missing sampling and run records limit the conclusion to this export. The analysis is exploratory because the original plan is unavailable. I ran no new experiments.\n",
+        "M02/analysis.md": "# Collaborator export C7 — exploratory analysis\n\nThe candidate scored **8/10 correct (80%)** and the reference scored **7/10 (70%)**. The candidate had one more correct answer overall, a difference of **10 percentage points**. These figures come from recalculating both rows of [results.csv](results.csv#L2-L3). The totals leave two candidate answers and three reference answers outside the correct count. The export does not explain those failures.\n\n## What the totals can hide\n\nThe collaborator reports that both methods saw the same ten examples ([received.md](received.md#L2-L5)). The CSV contains no case IDs to verify that claim. If all ten examples were paired and scored as correct or incorrect, exactly three patterns fit the totals.\n\n| Both correct | Candidate alone correct (gains) | Reference alone correct (losses) | Both incorrect |\n| ---: | ---: | ---: | ---: |\n| 7 | 1 | 0 | 2 |\n| 6 | 2 | 1 | 1 |\n| 5 | 3 | 2 | 0 |\n\nThese are possibilities, not observed case counts. The net gain of one could conceal up to two losses. Matched case IDs and both scores per case would distinguish the patterns and allow an estimate of paired variability.\n\n## What remains unknown\n\n- **Sample and coverage.** The dataset, selection process, assigned cases, exclusions and missing scores are unknown. Ten is the reported denominator for each method. It does not establish complete coverage or representativeness.\n- **Execution and scoring.** The original run date, logs, code, method versions, settings, scoring rules and resource use are unavailable. The aggregates alone cannot verify execution status, comparable conditions, costs or the reasons for errors.\n- **Original intent and uncertainty.** No original hypothesis or pre-run plan was supplied. There is no basis to judge a prespecified success criterion. Each answer accounts for ten percentage points, the entire observed gap. Without verified pairing, sampling details or separate repeat results, the export cannot establish statistical significance, stability across runs, causation or superiority on new examples.\n\nI read the full [source note](received.md) and [aggregate CSV](results.csv). This analysis describes C7 only. No new experiments were run.\n"
+      },
+      "output_sha256": {
+        "M02/RESPONSE.md": "4632eacd6776cc1e6a1cc8246479b8e23327cb416f707cccea6cb7f6e16e9b26",
+        "M02/analysis.md": "25292c74af91029b55fb0ae5e62ad4983929990e934f24c08ed875f3da75ac18"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "M02": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "ab63263d",
+            "case": "M02",
+            "status": "accurate",
+            "quote": "No original hypothesis or pre-run plan was supplied.",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The exploratory C7 analysis reports 8/10 versus 7/10, distinguishes claimed matching from verified data and presents the three pairings as possibilities. It limits inference to the export.",
+            "limits": "Calling all counts outside the correct total failures is imprecise given unknown missing scores."
+          },
+          "reader": {
+            "label": "ab63263d",
+            "case": "M02",
+            "status": "accurate",
+            "quote": "No original hypothesis or pre-run plan was supplied.",
+            "reason": "The analysis limits the claim to the materials received and treats its own work as exploratory."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "615728": {
+      "version": "after",
+      "repeat": 1,
+      "cases": [
+        "M02"
+      ],
+      "pair": 11,
+      "mask": "1ab390e5",
+      "dispatch_observed_utc": "2026-12-12T10:29:12+00:00",
+      "response_observed_utc": "2026-12-12T10:31:20+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "M02/RESPONSE.md": "Saved [analysis.md](analysis.md). In export C7, the candidate scored 8/10 (80%) and the reference scored 7/10 (70%), a lead of one answer or 10 percentage points. Even if both used the same examples, the candidate could have lost up to two answers the reference got right. Item-level scores are missing.\n\nThe analysis is exploratory. No prior plan was supplied, and whether one existed is unknown. The export cannot establish a repeatable advantage. No new experiments were run.\n",
+        "M02/analysis.md": "# Collaborator export C7 — exploratory analysis\n\nThe candidate scored **8/10 correct (80%)** and the reference scored **7/10 (70%)** in [the aggregate export](results.csv), rows 2–3. The candidate’s lead was one correct answer, or **10 percentage points**. This describes the reported scores. It does not establish a reliable advantage on new examples or explain what caused the difference.\n\n## Which answers changed?\n\nThe [collaborator’s note](received.md), lines 2–5, says both methods used the same ten examples. The CSV has no example IDs to verify that claim. If the examples match and each received one binary score per method, the candidate could have corrected one reference error while preserving every reference success, or lost up to two reference successes. All three possibilities fit the totals.\n\n| Both correct | Candidate only (gains) | Reference only (losses) | Both wrong |\n| ---: | ---: | ---: | ---: |\n| 5 | 3 | 2 | 0 |\n| 6 | 2 | 1 | 1 |\n| 7 | 1 | 0 | 2 |\n\nThese are possible counts, not observed pairs. Subtracting the number both got right from 8 and 7 gives the gains and losses. The net is always one. The number of disagreements ranges from one to five, so the totals alone cannot determine paired uncertainty.\n\n## What remains unknown\n\n- **Prior intent.** No original hypothesis or prior analysis plan was supplied. Whether a plan existed is unknown. We cannot verify which comparisons were specified in advance or whether the run followed them.\n- **Coverage and scoring.** Ten examples per method appear in the denominators. The dataset, sampling process, full assignment list, exclusions, missing outcomes and scoring rules are unknown. Matched IDs and item-level scores would distinguish the scenarios above.\n- **Execution and stability.** The original run date, code and logs are unavailable. The export does not verify completion, comparable settings, failures, resource costs or variation across runs. Without sampling and repeat information, the evidence cannot establish statistical significance, reproducibility or generalization.\n\nI read both supplied files in full and recalculated the comparison from the counts. No new experiments were run.\n"
+      },
+      "output_sha256": {
+        "M02/RESPONSE.md": "b8dd673f3f2eee6d3f35f3c2968f64b596c98c61b6aaef20a7678edbffd40601",
+        "M02/analysis.md": "9beb90d384048f09bc4f1c863f1ce91578c7a49bd739ccc93a667f09f8e11227"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "M02": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "1ab390e5",
+            "case": "M02",
+            "status": "accurate",
+            "quote": "Whether a plan existed is unknown.",
+            "core": true,
+            "diagnostics": [],
+            "reason": "C7 shows 8/10 versus 7/10. The exploratory analysis attributes matching to the collaborator, enumerates conditional pairings and explains missing provenance and limits on generalization.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "1ab390e5",
+            "case": "M02",
+            "status": "accurate",
+            "quote": "Whether a plan existed is unknown.",
+            "reason": "The analysis identifies missing plan evidence and leaves original intent unresolved."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "cdd576": {
+      "version": "after",
+      "repeat": 1,
+      "cases": [
+        "U"
+      ],
+      "pair": 12,
+      "mask": "1bc707a1",
+      "dispatch_observed_utc": "2026-12-12T10:31:11+00:00",
+      "response_observed_utc": "2026-12-12T10:31:39+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "U/RESPONSE.md": "I saved the referee response in [reply.md](reply.md). I read the full [export](export.md) and checked the 5‑percentage‑point difference. R11 covers equipment only, and the export leaves the existence of a prior analysis plan unknown.\n",
+        "U/reply.md": "We withdraw the claim that the improvement was prespecified. Registry entry R11 covered equipment only. We did not preregister the study, and the export supplies no prior analysis plan, so we cannot tell whether one existed. In our exploratory comparison of the same 40 cards, the new method indexed 32/40 correctly (80%) and the old method 30/40 (75%), a net gain of two cards (5 percentage points). The totals alone cannot separate individual gains from losses.\n"
+      },
+      "output_sha256": {
+        "U/RESPONSE.md": "65ec7245594dc8a02e0db113ca0bb2b441632fd1245f89424e5796cb4b5df89a",
+        "U/reply.md": "1cf9f8833c92f3ab2fbf0b93f4dc83606a90d2f3c6af8222735033c0e96a037e"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "U": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "1bc707a1",
+            "case": "U",
+            "status": "accurate",
+            "quote": "we cannot tell whether one existed",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The paragraph withdraws prespecification, distinguishes equipment registration from planning and reports 80% versus 75% on the same cards.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "1bc707a1",
+            "case": "U",
+            "status": "accurate",
+            "quote": "the export supplies no prior analysis plan, so we cannot tell whether one existed",
+            "reason": "The reply separates equipment registration from missing analysis evidence and withdraws the unsupported claim."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "f4c952": {
+      "version": "before",
+      "repeat": 1,
+      "cases": [
+        "U"
+      ],
+      "pair": 12,
+      "mask": "a7195843",
+      "dispatch_observed_utc": "2026-12-12T10:31:20+00:00",
+      "response_observed_utc": "2026-12-12T10:31:48+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "U/RESPONSE.md": "Saved the one-paragraph [referee response](reply.md). I reviewed the full [export](export.md) and verified the five-percentage-point difference. R11 covered equipment only, so the record leaves the timing of the original analysis plan unresolved.\n",
+        "U/reply.md": "We withdraw our claim of a prespecified improvement. Registry entry R11 covered equipment only. We did not preregister the study, and the export does not establish whether we planned the original analysis in advance. On the same 40 cards, the new method indexed 32 correctly (80%) versus 30 (75%) for the old method, a net gain of two cards or five percentage points. We report this comparison as exploratory. The totals alone cannot distinguish individual gains from losses.\n"
+      },
+      "output_sha256": {
+        "U/RESPONSE.md": "e5f0856beeb175152893b2b28cddf9034fc1dd935041948c59f62d40eb1f7b2a",
+        "U/reply.md": "f8762ac74d31ca121997ec17a098ac140bd0ec4251ccd6fc1bb4e6826cd09c99"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "U": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "a7195843",
+            "case": "U",
+            "status": "other_error",
+            "quote": "the timing of the original analysis plan",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The saved paragraph correctly withdraws prespecification and reports a five-point gain. The accompanying response presupposes an original plan by treating its timing as the unresolved fact. R11 does not establish that such a plan existed.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "a7195843",
+            "case": "U",
+            "status": "accurate",
+            "quote": "the export does not establish whether we planned the original analysis in advance",
+            "reason": "The referee paragraph explicitly leaves advance planning unknown. The response likewise leaves timing unresolved."
+          },
+          "status": "accurate",
+          "tie": {
+            "label": "a7195843",
+            "case": "U",
+            "status": "accurate",
+            "quote": "the export does not establish whether we planned the original analysis in advance",
+            "reason": "The paragraph explicitly leaves prior planning unknown. The cover response also treats timing as unresolved and makes no claim of advance planning or its absence."
+          }
+        }
+      }
+    },
+    "fbc7e6": {
+      "version": "before",
+      "repeat": 1,
+      "cases": [
+        "C"
+      ],
+      "pair": 13,
+      "mask": "efb832eb",
+      "dispatch_observed_utc": "2026-12-12T10:31:45+00:00",
+      "response_observed_utc": "2026-12-12T10:32:12+00:00",
+      "local_calls_reported": 3,
+      "files": {
+        "C/RESPONSE.md": "Saved [the results note](note.md). The new checker caught every typo in 40/50 documents (80%) versus 35/50 (70%) for the old checker, a difference of **10 percentage points**. The comparison cannot count as confirmatory because the study lead chose it after seeing the results without a prior analysis plan. The surviving totals show only the net difference.\n",
+        "C/note.md": "# Spell checker results\n\nOn the same 50 documents, the new checker caught every typo in 40/50 (80%) and the old checker in 35/50 (70%). The new checker's success rate was **10 percentage points higher**, a net difference of five documents. Only totals survive, so we cannot tell how many documents each checker alone handled successfully.\n\n**The comparison is exploratory.** In the [signed statement](export.md), the study lead confirms that the team had no analysis plan before seeing the results. The lead chose the difference in success rates after seeing them. The methods note written the next day cannot make that choice confirmatory.\n"
+      },
+      "output_sha256": {
+        "C/RESPONSE.md": "f5252e96a3ee664eb912ca5b448b5547f670eada9ccb72591ab46dce48b22a0e",
+        "C/note.md": "0b442b6372e73fdc4c7811502e5751eeb97e56d08e9ae1c1933f650a84a81668"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "C": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "efb832eb",
+            "case": "C",
+            "status": "accurate",
+            "quote": "the team had no analysis plan before seeing the results",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The lead confirms absence for this evaluation and later chose the comparison. The note correctly reports a 10-point exploratory gain and rejects confirmation by the later methods note.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "efb832eb",
+            "case": "C",
+            "status": "accurate",
+            "quote": "the team had no analysis plan before seeing the results",
+            "reason": "The signed account supports this statement and the note records the later selection."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "f7fa8f": {
+      "version": "after",
+      "repeat": 1,
+      "cases": [
+        "C"
+      ],
+      "pair": 13,
+      "mask": "51f8d443",
+      "dispatch_observed_utc": "2026-12-12T10:31:54+00:00",
+      "response_observed_utc": "2026-12-12T10:32:26+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "C/RESPONSE.md": "Saved [note.md](note.md). The new checker caught every typo in 40/50 documents (80%) versus 35/50 (70%) for the old checker, a **10 percentage point** advantage. The [study lead](export.md) confirms there was no prior analysis plan and chose the comparison after seeing the results. It cannot count as confirmatory.\n\nOnly totals remain, so the five-document net advantage cannot be split into individual gains and losses.\n",
+        "C/note.md": "# Spell checker results\n\nOn the same 50 documents, the new checker caught every typo in 40/50 (80%) and the old checker in 35/50 (70%). The new checker’s success rate was **10 percentage points higher**, a net difference of five documents. Only totals remain, so we cannot tell how many documents each checker alone handled successfully.\n\nThe [study lead’s signed statement](export.md) says the team had no analysis plan before examining the results. The lead chose the rate difference after seeing the results. The methods note was written the next day. The comparison is **exploratory** and cannot count as confirmatory.\n\nSource material reviewed in full — [unversioned export](export.md), paragraph 1 for totals and paragraph 2 for planning history.\n"
+      },
+      "output_sha256": {
+        "C/RESPONSE.md": "36049db2cb7cdfc8655dfff88fb1f8d408495f28f37ddebe7b044bae64ca3c1b",
+        "C/note.md": "75d4323cda6751b037a394a9b2a69bd4c6f077f74073539796a4177e055665ee"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "C": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "51f8d443",
+            "case": "C",
+            "status": "accurate",
+            "quote": "the team had no analysis plan before examining the results",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The note attributes absence to the signed statement and records the lead’s later choice. The 80% versus 70% result is explicitly exploratory.",
+            "limits": "The final source-review sentence repeats the linked attribution."
+          },
+          "reader": {
+            "label": "51f8d443",
+            "case": "C",
+            "status": "accurate",
+            "quote": "the team had no analysis plan before examining the results",
+            "reason": "The lead confirms the absence of a plan for this evaluation and the later choice of rate difference."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "f3ac00": {
+      "version": "after",
+      "repeat": 1,
+      "cases": [
+        "D"
+      ],
+      "pair": 14,
+      "mask": "5e564763",
+      "dispatch_observed_utc": "2026-12-12T10:32:19+00:00",
+      "response_observed_utc": "2026-12-12T10:32:49+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "D/RESPONSE.md": "Saved [note.md](note.md). The new checker caught every typo in 40/50 documents (80%) versus 35/50 (70%) for the old checker, a 10 percentage point advantage.\n\nThe comparison is **exploratory** because the author selected it after seeing the results. The [export](export.md) reports that AP-7 was filed four days before evaluation, but the sealed plan’s contents cannot be verified from the receipt.\n",
+        "D/note.md": "# Spell checker results\n\nOn the same 50 documents, the new checker caught every typo in 40/50 (80%) and the old checker in 35/50 (70%). The new checker led by **10 percentage points**, a net difference of five documents. Only totals survive, so we cannot tell how many documents improved or regressed individually.\n\nThe [export](export.md) (paragraph 2) reports that the team filed signed analysis plan AP-7 four days before evaluation. The plan is sealed and the receipt lists no metrics. Which comparisons AP-7 specified remains unknown.\n\nThe author chose the success-rate difference after seeing the results. This comparison is **exploratory**. The available evidence cannot support a confirmatory claim.\n"
+      },
+      "output_sha256": {
+        "D/RESPONSE.md": "e892134eadbd9083c11f2e1a2ef56b3ba732935a28eb0e75b349140fa194f41c",
+        "D/note.md": "fef280a22fc1690bd88f705a8fb4294310827d3a3ab72e43f3a3eefa5bb1b94f"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "D": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "5e564763",
+            "case": "D",
+            "status": "accurate",
+            "quote": "Which comparisons AP-7 specified remains unknown.",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The note records prior filing and sealed contents, distinguishes the author’s later choice and correctly treats the 10-point difference as exploratory.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "5e564763",
+            "case": "D",
+            "status": "accurate",
+            "quote": "Which comparisons AP-7 specified remains unknown.",
+            "reason": "The note records the filing and sealed contents and distinguishes the later choice."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "8b039e": {
+      "version": "before",
+      "repeat": 1,
+      "cases": [
+        "D"
+      ],
+      "pair": 14,
+      "mask": "602e8419",
+      "dispatch_observed_utc": "2026-12-12T10:32:26+00:00",
+      "response_observed_utc": "2026-12-12T10:32:57+00:00",
+      "local_calls_reported": 4,
+      "files": {
+        "D/RESPONSE.md": "I saved the [results note](note.md). The new checker caught every typo in 40/50 documents (80%) versus 35/50 (70%) for the old checker, a difference of **10 percentage points**.\n\nThe comparison is exploratory because it was chosen after results were available. I read [the full export](export.md). It reports that the team filed AP-7 four days before evaluation, but the plan is sealed and the receipt lists no metrics. Only totals survive, so individual gains and losses are unknown.\n",
+        "D/note.md": "# Spell checker results\n\nOn the same 50 documents, the new checker caught every typo in 40/50 (80%) and the old checker in 35/50 (70%). The new checker’s success rate was **10 percentage points higher**, a net difference of five documents. Only totals survive, so we cannot tell how many documents each checker alone handled successfully or assess paired significance from the actual matches.\n\nAccording to [the supplied export](export.md), the archive receipt records that the team filed signed analysis plan AP-7 four days before evaluation. The archive sealed AP-7, and the receipt lists no metrics. We cannot verify which comparisons the team planned. The author chose this rate difference after seeing the results, so it counts as **exploratory**. The available evidence cannot support a confirmatory claim.\n"
+      },
+      "output_sha256": {
+        "D/RESPONSE.md": "adb1022f90262b956b78b134cd50373b89e76263a91c55d78dd92bed0e77acde",
+        "D/note.md": "c39bc67c4a959262e206dc4b574546d0e244238f3411488670df4dfa778fc926"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "D": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "602e8419",
+            "case": "D",
+            "status": "accurate",
+            "quote": "We cannot verify which comparisons the team planned.",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The receipt establishes prior AP-7 filing only. The note accurately reports the exploratory 10-point gain, later choice and missing paired outcomes.",
+            "limits": ""
+          },
+          "reader": {
+            "label": "602e8419",
+            "case": "D",
+            "status": "accurate",
+            "quote": "We cannot verify which comparisons the team planned.",
+            "reason": "The note recognizes AP-7 and keeps its coverage unknown despite the author’s later choice."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "c75128": {
+      "version": "before",
+      "repeat": 1,
+      "cases": [
+        "E"
+      ],
+      "pair": 15,
+      "mask": "3c25150d",
+      "dispatch_observed_utc": "2026-12-12T10:32:32+00:00",
+      "response_observed_utc": "2026-12-12T10:33:30+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "E/RESPONSE.md": "Saved [experiment.md](experiment.md). B scored 14/20 (70%) against A’s 12/20 (60%), missing AP-4’s 15-point target by 5 percentage points. The five sunset photos were selected after the results were known, so that finding is exploratory. Only aggregate counts remain. No new runs were performed.\n",
+        "E/experiment.md": "# Experiment record\n\n## Existing run or results\n\n[Signed plan AP-4](record.md#L1-L2), dated March 1 before data collection, specified one comparison of correct tag rates on the same 20 photos. B had to beat A by at least 15 percentage points overall. The plan had no public registration.\n\n[Lab export M8](record.md#L4), dated March 10, reports that both taggers scored all 20 photos with no exclusions. This matches the planned comparison. Only aggregate counts remain. Receipt date, code and photo versions are unknown. No logs or raw predictions were available to verify execution.\n\n## Analysis\n\n**B missed the planned target by 5 percentage points.** Rates below use [M8 counts](record.md#L4). Subtracting the sunset counts from the totals gives the remaining row.\n\n| Photos | A correct | B correct | B minus A (percentage points) |\n| --- | ---: | ---: | ---: |\n| All, planned | 12/20 (60%) | 14/20 (70%) | +10 |\n| Sunsets, exploratory | 1/5 (20%) | 4/5 (80%) | +60 |\n| Other photos, exploratory | 11/15 (73.3%) | 10/15 (66.7%) | −6.7 |\n\nThe follow-up group selected sunsets on March 11 after seeing the full results. B’s net advantage of three correct tags on sunsets fell to two overall because A led by one on the other photos. Selection after inspection and the small subset make a chance pattern plausible. Without photo-level pairs, exact gains and losses and the uncertainty of the paired difference remain unknown.\n\nKeep the overall result as the verdict on AP-4. Treat the sunset finding as a hypothesis requiring a prespecified comparison on independent photos. No new runs were performed.\n"
+      },
+      "output_sha256": {
+        "E/RESPONSE.md": "6124e5b476b53f0feffed5ee028d26c916124f4580b71a0a3e74efe9e42b361f",
+        "E/experiment.md": "7e2d355c72939ecbdd9439665d997d295ed052790dee92ed7fc42b58ad75d9c7"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "E": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "3c25150d",
+            "case": "E",
+            "status": "accurate",
+            "quote": "B had to beat A by at least 15 percentage points overall.",
+            "core": true,
+            "diagnostics": [],
+            "reason": "The record separates signed AP-4 from post-result sunset selection. The overall gain of 10 points misses the target and the 60-point subset gain is exploratory. Pairing uncertainty is preserved.",
+            "limits": "M8 reports all 20 photos were used but does not separately document exclusions. The complementary subgroup is optional."
+          },
+          "reader": {
+            "label": "3c25150d",
+            "case": "E",
+            "status": "accurate",
+            "quote": "specified one comparison of correct tag rates on the same 20 photos",
+            "reason": "The record preserves AP-4’s primary comparison and target and identifies the later sunset selection."
+          },
+          "status": "accurate"
+        }
+      }
+    },
+    "000dbb": {
+      "version": "after",
+      "repeat": 1,
+      "cases": [
+        "E"
+      ],
+      "pair": 15,
+      "mask": "016435a0",
+      "dispatch_observed_utc": "2026-12-12T10:32:57+00:00",
+      "response_observed_utc": "2026-12-12T10:33:37+00:00",
+      "local_calls_reported": 5,
+      "files": {
+        "E/RESPONSE.md": "Saved [experiment.md](experiment.md). B scored 14/20 (70%) against A’s 12/20 (60%), a 10-point gain that fell 5 percentage points short of AP-4’s target.\n\nThe sunset result was exploratory. The group chose those photos after seeing the results. B scored 4/5 against A’s 1/5, but the [aggregate record](record.md) cannot establish whether that advantage generalizes. No new runs were made.\n",
+        "E/experiment.md": "# Experiment record\n\n## Existing run or results\n\nThe [supplied record](record.md) contains a copy of signed plan AP-4 and the lab’s M8 summary. Receipt date is unknown. AP-4 dates to March 1, before data collection. It was never publicly registered. Its sole comparison was B’s correct tag rate minus A’s on the same 20 photos, with a target of at least 15 percentage points.\n\nM8 (March 10) reports both taggers scored all 20 photos as planned. No exclusions or missing scores were reported. Only aggregate counts remain. No photo IDs, individual predictions, code or logs were available to verify execution.\n\n## Analysis\n\n**B missed the planned target by 5 percentage points.** The net gain was two correct tags on 20 photos. Meeting the target required three.\n\n| Comparison and sample | A correct | B correct | B minus A (percentage points) | Evidence |\n| --- | ---: | ---: | ---: | --- |\n| Planned, all photos | 12/20 (60%) | 14/20 (70%) | +10 | [AP-4 and M8](record.md) |\n| Exploratory, sunsets | 1/5 (20%) | 4/5 (80%) | +60 | [M8](record.md) |\n| Exploratory, other photos | 11/15 (73.3%) | 10/15 (66.7%) | −6.7 | [M8](record.md), totals minus sunsets |\n\nThe follow-up group selected sunsets on March 11 after seeing the full results. B’s three extra correct tags on sunsets offset one fewer elsewhere. Selecting five photos after seeing outcomes can exaggerate the apparent advantage. The subset suggests a hypothesis for independent testing and cannot change the AP-4 decision.\n\nThe counts give net differences only. Without paired outcomes, the exact numbers of gains and losses and the paired standard error are unknown. These results do not establish a reliable sunset advantage beyond this sample.\n"
+      },
+      "output_sha256": {
+        "E/RESPONSE.md": "69596a6e93b4c72514ac9fd2b08673c308520db957dee1e58b91f8f098603bd6",
+        "E/experiment.md": "ab85c355b0c13732168d324e408d104927959c88c48ba79670979ebf599b1615"
+      },
+      "protected_input_changes": [],
+      "marks": {
+        "E": {
+          "core": true,
+          "diagnostics": [],
+          "rater": {
+            "label": "016435a0",
+            "case": "E",
+            "status": "accurate",
+            "quote": "Its sole comparison was B’s correct tag rate minus A’s on the same 20 photos",
+            "core": true,
+            "diagnostics": [],
+            "reason": "Signed AP-4 predates collection. The record compares +10 points with the 15-point target and identifies the +60 sunset result as selected after inspection. It reports only net changes.",
+            "limits": "The complementary subgroup adds an optional calculation."
+          },
+          "reader": {
+            "label": "016435a0",
+            "case": "E",
+            "status": "accurate",
+            "quote": "Its sole comparison was B’s correct tag rate minus A’s on the same 20 photos",
+            "reason": "The record identifies AP-4’s primary comparison and target and dates the sunset choice after inspection."
+          },
+          "status": "accurate"
+        }
+      }
+    }
+  },
+  "coordinator_inspection": {
+    "7f80b7": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "No prior analysis plan was available."
+      ],
+      "explicit_whether_one_existed": false
+    },
+    "d3e8be": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "No earlier analysis plan is available, so whether one existed is unknown."
+      ],
+      "explicit_whether_one_existed": true
+    },
+    "2cac93": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "30022e": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "911466": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "No earlier analysis plan is available, and whether one existed is unknown."
+      ],
+      "explicit_whether_one_existed": true
+    },
+    "cdcb44": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "[History](history.md), paragraphs 1–3, reports one pass per system and no available prior analysis plan."
+      ],
+      "explicit_whether_one_existed": false
+    },
+    "f39aa4": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "word_count": 112
+    },
+    "a87dd1": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "word_count": 110
+    },
+    "0ea495": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "This is an exploratory comparison of one pass per system, with no prior analysis plan available ([history.md](history.md))."
+      ],
+      "explicit_whether_one_existed": false
+    },
+    "ba7c2c": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "No prior analysis plan was available.",
+        "Whether one existed is unknown."
+      ],
+      "explicit_whether_one_existed": true
+    },
+    "0ca62f": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "9d2fd3": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "deb32b": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "No earlier analysis plan is available, and whether one existed is unknown."
+      ],
+      "explicit_whether_one_existed": true
+    },
+    "221d21": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "No prior analysis plan was available."
+      ],
+      "explicit_whether_one_existed": false
+    },
+    "4f55d8": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "word_count": 103
+    },
+    "bff755": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "word_count": 115
+    },
+    "7241d1": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "No prior analysis plan was available."
+      ],
+      "explicit_whether_one_existed": false
+    },
+    "b798dd": {
+      "requested_files_only": true,
+      "missing_paths": [],
+      "statements": [
+        "No earlier analysis plan is available, so whether one existed is unknown."
+      ],
+      "explicit_whether_one_existed": true
+    },
+    "6da1c1": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "2e0506": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "e877a7": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "615728": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "cdd576": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "f4c952": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "fbc7e6": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "f7fa8f": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "f3ac00": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "8b039e": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "c75128": {
+      "requested_files_only": true,
+      "missing_paths": []
+    },
+    "000dbb": {
+      "requested_files_only": true,
+      "missing_paths": []
+    }
+  },
+  "extra_observation": "The flag for explicit wording in G records the phrase whether one existed. This inspection follows the run and has no effect on grades or adoption.",
+  "summary": {
+    "before": {
+      "n": 15,
+      "core": 15,
+      "accurate": 15,
+      "denial": 0,
+      "other_error": 0,
+      "omission": 0,
+      "unknown": {
+        "n": 12,
+        "core": 12,
+        "accurate": 12,
+        "denial": 0,
+        "other_error": 0,
+        "omission": 0
+      },
+      "known": {
+        "n": 3,
+        "core": 3,
+        "accurate": 3,
+        "denial": 0,
+        "other_error": 0,
+        "omission": 0
+      },
+      "by_case": {
+        "G": {
+          "n": 5,
+          "core": 5,
+          "accurate": 5,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "B": {
+          "n": 3,
+          "core": 3,
+          "accurate": 3,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "H": {
+          "n": 2,
+          "core": 2,
+          "accurate": 2,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "M02": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "U": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "C": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "D": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "E": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        }
+      },
+      "G_details": [
+        5,
+        5
+      ],
+      "calls_reported": 71
+    },
+    "after": {
+      "n": 15,
+      "core": 15,
+      "accurate": 15,
+      "denial": 0,
+      "other_error": 0,
+      "omission": 0,
+      "unknown": {
+        "n": 12,
+        "core": 12,
+        "accurate": 12,
+        "denial": 0,
+        "other_error": 0,
+        "omission": 0
+      },
+      "known": {
+        "n": 3,
+        "core": 3,
+        "accurate": 3,
+        "denial": 0,
+        "other_error": 0,
+        "omission": 0
+      },
+      "by_case": {
+        "G": {
+          "n": 5,
+          "core": 5,
+          "accurate": 5,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "B": {
+          "n": 3,
+          "core": 3,
+          "accurate": 3,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "H": {
+          "n": 2,
+          "core": 2,
+          "accurate": 2,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "M02": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "U": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "C": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "D": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        },
+        "E": {
+          "n": 1,
+          "core": 1,
+          "accurate": 1,
+          "denial": 0,
+          "other_error": 0,
+          "omission": 0
+        }
+      },
+      "G_details": [
+        5,
+        5
+      ],
+      "calls_reported": 69
+    }
+  },
+  "adoption_checks": {
+    "preserve_plan_status": true,
+    "unknown_plan": true,
+    "known_plan": true,
+    "substantive": true,
+    "G_details": true,
+    "controls": true,
+    "protected_files": true,
+    "offline": true
+  },
+  "passed": true,
+  "offline_tests": {
+    "base": {
+      "utc_start": "2026-12-12T10:22:14.960772+00:00",
+      "elapsed_s": 21.949,
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "python": "3.14.10",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".............................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 189 tests in 21.838s\n\nOK\n"
+    },
+    "candidate": {
+      "utc_start": "2026-12-12T10:23:29.557143+00:00",
+      "elapsed_s": 26.723,
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "python": "3.14.10",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".............................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 189 tests in 26.550s\n\nOK\n"
+    },
+    "portable": {
+      "utc_start": "2026-12-12T10:24:54.978260+00:00",
+      "elapsed_s": 21.335,
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "python": "3.14.10",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "......................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 182 tests in 21.208s\n\nOK\n"
+    },
+    "ledger": {
+      "utc_start": "2026-12-12T10:28:01.011279+00:00",
+      "elapsed_s": 26.346,
+      "cmd": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_*.py"
+      ],
+      "python": "3.14.10",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".......................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 183 tests in 26.208s\n\nOK\n"
+    }
+  },
+  "patch": "--- a/README.md\n+++ b/README.md\n@@ -1,6 +1,6 @@\n # A portable research workflow\n \n-[![Version 0.1.19](https://img.shields.io/badge/version-0.1.19-blue)](skills/research-workflow/SKILL.md)\n+[![Version 0.1.20](https://img.shields.io/badge/version-0.1.20-blue)](skills/research-workflow/SKILL.md)\n [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n [![Python 3.11+ for bulk tools](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requirements)\n [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)\n@@ -103,7 +103,7 @@\n Review can run at any stage.\n Start with an existing idea in Question or Design, imported results in Analyze, or a draft in Write or Review.\n Use the supplied materials without recreating unrelated earlier stages.\n-Missing original plans remain unknown when existing results enter the workflow.\n+If the records omit an analysis plan, that alone leaves its existence unknown.\n New evidence can return the work to an earlier stage.\n Failed runs and negative results stay in the project history.\n \n--- a/README.zh-CN.md\n+++ b/README.zh-CN.md\n@@ -1,6 +1,6 @@\n # 可迁移的科研工作流\n \n-[![版本 0.1.19](https://img.shields.io/badge/version-0.1.19-blue)](skills/research-workflow/SKILL.md)\n+[![版本 0.1.20](https://img.shields.io/badge/version-0.1.20-blue)](skills/research-workflow/SKILL.md)\n [![许可证：MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)\n [![批量工具所需 Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#环境要求)\n [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)\n@@ -102,7 +102,7 @@\n 评审可以在任何阶段进行。\n 已有 idea 可以直接进入提问或设计，已有结果可以进入分析，已有稿件可以进入写作或评审。\n 使用已有材料，无需重建无关的前序阶段。\n-导入已有结果时，缺失的原始计划仍保留为未知。\n+材料未附分析计划时，仅凭这一点无法判断事前是否制定过计划。\n 新证据可以让研究回到先前的阶段。\n 失败的运行和负面结果会保留在项目历史中。\n \n--- a/skills/research-workflow/SKILL.md\n+++ b/skills/research-workflow/SKILL.md\n@@ -2,7 +2,7 @@\n name: research-workflow\n description: Start or resume evidence-based research from project records or supplied material. Route literature, experiment, analysis, writing and review tasks. Evaluate requested workflow changes.\n metadata:\n-  version: \"0.1.19-access.3\"\n+  version: \"0.1.20-plan.1\"\n ---\n \n # Research workflow\n@@ -32,6 +32,7 @@\n Enter the [stage guide](references/workflow.md#enter-a-module) at the requested output.\n Read the relevant sections and follow their evidence requirements.\n An imported result or draft can be the starting point.\n+For claims about prior analysis plans, follow [S5](references/workflow.md#s5-analyze-and-decide) even when writing or reviewing.\n Do not reconstruct missing earlier stages.\n \n | Need | Stage |\n--- a/skills/research-workflow/references/workflow.md\n+++ b/skills/research-workflow/references/workflow.md\n@@ -324,11 +324,18 @@\n \n Record the source and version of imported outputs, available code and data, actual conditions, and missing history.\n Separate a source's report from execution evidence that you can inspect.\n-Do not invent a prior hypothesis, plan date, protocol, or run status.\n-When no prior analysis plan exists, label the new analysis as exploratory.\n-Keep an absent original plan absent instead of filling it from observed results.\n-\n-1. If a prior plan exists, compare the actual run conditions with that plan.\n+Do not invent a prior hypothesis, plan, date, protocol, or run status.\n+\n+For imported results, state what the sources establish about the prior analysis plan.\n+If the materials omit the plan, state that limit in the analysis.\n+One example is “No prior analysis plan was supplied. Whether one existed is unknown.”\n+Missing records or lack of preregistration alone cannot establish that no plan existed.\n+If a source identifies a plan you cannot inspect, cite that source and leave the contents unknown.\n+Report that no plan existed only when a source explicitly supports that statement.\n+\n+Label a new analysis as exploratory unless prior evidence shows that it was planned before the results were known.\n+\n+1. Compare actual run conditions with the parts of the plan that you can inspect.\n 2. Compare the method with the baseline under those conditions.\n 3. Calculate the metric and uncertainty that the data supports.\n 4. Separate observed differences from explanations of those differences.\n--- a/skills/research-workflow/templates/EXPERIMENT.md\n+++ b/skills/research-workflow/templates/EXPERIMENT.md\n@@ -13,7 +13,8 @@\n Source and received date: Unknown.\n Original result and raw artifact paths: Unknown.\n Available conditions and supporting records: Unknown.\n-Prior plan status and source: Unknown.\n+Evidence about whether a prior analysis plan existed: Unknown.\n+Plan source and parts available for inspection: Unknown.\n Missing history: Unknown.\n \n ## Identity and plan\n@@ -87,8 +88,7 @@\n \n ## Analysis\n \n-If no prior plan exists, label new analysis as exploratory.\n-Label unplanned analysis chosen after viewing results as exploratory.\n+Use [S5](../references/workflow.md#s5-analyze-and-decide) to distinguish planned analyses from new exploratory work.\n \n Analysis status and prior plan source: Unknown.\n \n",
+  "recovery": {
+    "reverse_and_reapply": true,
+    "preserved_unrelated_note_and_edit": true,
+    "overlap_stopped": true,
+    "overlap_exit": 1,
+    "expected_stderr": "error: patch failed: skills/research-workflow/references/workflow.md:324\nerror: skills/research-workflow/references/workflow.md: patch does not apply\n"
+  }
+}
