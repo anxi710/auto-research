@@ -231,10 +231,17 @@ Do not reset the user's work to recover an experiment.
 Preserve the failed run before changing the implementation.
 If a metric is missing or non-finite, mark the attempt as invalid.
 
-If a run continues after the session, record its host, job ID, and status command.
+Before submitting a job, save the attempt ID, target and protocol version in the experiment record.
+As soon as the scheduler accepts the job, save the host, job ID and status command.
+Record the remaining budget and how many more runs the plan permits.
 Record the exact cancellation command when the execution system provides one.
-If a session restarts, inspect that job before launching another run.
-If the job cannot be inspected, mark its state as unknown.
+Save these details before the first status query or any other work.
+Update the run record and existing project state when the status, budget or next permitted action changes.
+
+If submission or billing remains uncertain, mark the affected status or balance as unknown.
+Use the saved attempt details to resolve an uncertain submission before retrying.
+On resumption, inspect the existing job before launching another run.
+If you cannot inspect the job, mark its state as unknown.
 Do not treat an unknown job as stopped.
 
 Complete this stage when the planned run ends with traceable outputs or a recorded failure.
@@ -264,9 +271,16 @@ Keep an absent original plan absent instead of filling it from observed results.
 2. Compare the method with the baseline under those conditions.
 3. Calculate the metric and uncertainty that the data supports.
 4. Separate observed differences from explanations of those differences.
-5. Examine failures, contradictory results, and resource costs.
-6. State what the evidence supports, opposes, or leaves unresolved.
-7. Propose the next action and record its reason for human review.
+5. Look for counterexamples to the main conclusion in the available evidence.
+6. Examine failures, contradictory results, and resource costs.
+7. State what the evidence supports, opposes, or leaves unresolved.
+8. Propose the next action and record its reason for human review.
+
+For each key comparison, identify the sample, missing or excluded observations and the denominator of each rate.
+For each relevant sample, report the results and net difference across methods on the same observations.
+For paired outcomes, distinguish individual gains from losses that offset them.
+For a claim about recovering earlier gains, state how many recur on the same items.
+Do not infer item overlap from totals alone.
 
 Do not infer causation from a performance difference alone.
 Do not claim statistical significance without the required analysis.

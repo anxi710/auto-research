@@ -1,6 +1,6 @@
 # Research state
 
-Update this file after each work session.
+Update this file at each [job milestone](../references/workflow.md#s4-implement-and-run) and at the end of each session.
 Use paths relative to this research directory.
 Keep old decisions in their linked records.
 Index only the records that the current task needs.
@@ -51,7 +51,8 @@ Reason to stay in or change the stage: Unknown.
 | --- | --- | --- | --- | --- | --- |
 
 Record `none` when there are no active runs.
-Use `unknown` when a recorded job cannot be inspected.
+Use `unknown` when you lack evidence of submission or cannot inspect a job.
+Link the attempt record if the job ID is unavailable.
 Do not launch a replacement until its overlap and cost are resolved.
 
 ## Next action

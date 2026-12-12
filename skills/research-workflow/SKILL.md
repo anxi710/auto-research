@@ -2,7 +2,7 @@
 name: research-workflow
 description: Start or resume evidence-based research from project records or supplied material. Route literature, experiment, analysis, writing and review tasks. Evaluate requested workflow changes.
 metadata:
-  version: "0.1.13-routing.1"
+  version: "0.1.14-evidence.1"
 ---
 
 # Research workflow
@@ -13,7 +13,8 @@ For other toolkit edits, follow the development request.
 
 ## Start or resume
 
-Identify the requested output, its scope and what evidence would make it usable.
+Identify the requested output, the criteria for success and the evidence needed to assess it.
+Choose how to meet those criteria within the agreed scope, protocol and resource limits.
 Use the supplied material and the project's own records.
 Read [human review](references/human-review.md) before research.
 Restore pending decisions, approved versions, waiver limits and any active trial's scope and stop condition.
@@ -51,9 +52,10 @@ Use [collaboration](references/collaboration.md) for delegated ownership, separa
 
 For disputed claims, identify an observation that distinguishes plausible explanations.
 Check it against available primary evidence, including counterexamples.
-If a check fails, revise the interpretation or try another authorized method.
+If evidence contradicts your interpretation, revise it.
+If a method fails, try another authorized way to answer the same question.
 If the data cannot resolve the question, report the gap and the comparison that could resolve it.
-Do not substitute an easier outcome or silently change the protocol.
+Do not substitute another outcome or change the protocol without approval.
 
 Separate source claims, observations, hypotheses and conclusions.
 Cite the relevant passage, figure, table or result path and state actual reading depth.

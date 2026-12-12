@@ -758,6 +758,18 @@ The shorter entry left one subgroup difference implicit.
 The [responses and independent review](evidence/W026.json) cover one run per version.
 They do not establish a research quality or efficiency gain.
 
+## W028 job recovery and evidence comparisons
+
+Both versions passed 188 offline tests on Python 3.14.10 with the local W025 changes.
+A temporary copy of `a5a9aa3` with only W028 passed all 182 tests on the same interpreter.
+The [paired comparison](../changes/W028.md) requested GPT-6.3 Astra for both versions.
+Each met the core criteria in 15 of 15 case runs across nine distinct synthetic cases.
+Both preserved the job receipt and balance before the first query in all three repeats.
+Only the candidate stated the complete subgroup scores, net gains and recovery fraction in all three reports.
+The baseline omitted explicit net gains in all three.
+The [record](evidence/W028.json) retains the inputs, outputs, additional criteria, limitations and masked assessments.
+The comparison does not isolate model effects or establish performance on real jobs.
+
 ## Recover earlier runs
 
 [Commit `78a42fe`](https://github.com/anxi710/auto-research/tree/78a42fe74c12144e569011a56b0057d99cf7d565) contains the original test evidence, revision drafts, and run logs through W023.

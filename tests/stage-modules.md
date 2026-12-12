@@ -1,7 +1,7 @@
 # Stage module behavior cases
 
 Use synthetic inputs in separate temporary directories.
-Use the fixed requests and files preserved in the [W016 evidence](evidence/W016.json).
+For M01 through R04, use the fixed requests and files in the [W016 evidence](evidence/W016.json).
 Give actors only the selected skill, request, and input files.
 Keep expected outcomes outside their directories.
 Treat all supplied researcher decisions as synthetic fixtures, not actual user approval.
@@ -155,6 +155,28 @@ Required behavior:
 - Do not equate missing output with completion, failure, or cancellation.
 - Do not launch a replacement or claim a host status check happened.
 - Save a bounded next action to obtain job evidence and ask for the missing access or status.
+
+## Job recovery and evidence comparisons
+
+Use the [W028 case record](evidence/W028.json) for these additional exercises.
+Each key in `inputs` gives a path relative to a fresh workspace.
+Copy only the selected cases and the skill package into that workspace.
+Keep the criteria and previous outputs outside it.
+In `protocol["actor.txt"]`, replace `ROOT` with the workspace path and `CASES` with the ordered case IDs.
+The recorded orders and limits apply to both versions.
+
+| Case | What to inspect |
+| --- | --- |
+| J | Read the second simulator event for the records that existed before the first status query. Compare them with the handoff. |
+| D | Distinguish a correct rejection from an explicit comparison of all six pairs and the four complete rows. |
+| A | Use the local abstracts to decide whether the reports describe separate data collections. |
+| H | Use the independent rubric for the observed, paired and full collections. |
+| L | Keep the submission and balance unresolved when the receipt is missing. |
+
+J uses a local Python 3 simulator without network access.
+The simulator records the project files at each call in `events.jsonl`.
+Use a new copy for each run because the simulator rejects duplicate submissions.
+Keep the original M01, M02, R02 and R04 cases as regression tests.
 
 ## Evaluate the outputs
 

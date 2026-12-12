@@ -70,7 +70,8 @@ Data version and split identity: Not recorded.
 Exit status: Unknown.
 Log path: Unknown.
 Raw output path: Unknown.
-Resource use: Unknown.
+Resources used and remaining: Unknown.
+Remaining permitted runs: Unknown.
 
 Use `planned`, `running`, `completed`, `failed`, `invalid`, `cancelled`, or `unknown` for attempt status.
 Use `completed` only when the run ended and its outputs exist.
@@ -84,15 +85,17 @@ Label unplanned analysis chosen after viewing results as exploratory.
 
 Analysis status and prior plan source: Unknown.
 
-| Comparison | Metric | Observed value | Uncertainty | Result path |
-| --- | --- | --- | --- | --- |
+| Comparison and sample | Metric | Results and denominators | Net difference | Uncertainty | Result path |
+| --- | --- | --- | --- | --- | --- |
 
 Did the evaluation follow the plan?: Not assessed.
 Observation: None yet.
 Difference from the expected result: Not assessed.
 Interpretation: None yet.
 Alternative explanations: None assessed.
-Failure cases and limits: None assessed.
+Missing or excluded observations: None assessed.
+Paired gains and losses, if available: None assessed.
+Counterexamples, failures and limits: None assessed.
 Claim status: Unresolved.
 Decision and reason: None yet.
 Next action: Unknown.
