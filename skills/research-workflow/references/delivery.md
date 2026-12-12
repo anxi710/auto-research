@@ -25,7 +25,7 @@ Make the researcher view the default reading entry.
 Use Markdown as the standard format unless the user explicitly requests another format.
 Keep its summary, full account, and evidence links readable at the delivery location.
 Missing LaTeX sources, a PDF, compilation, or PDF layout inspection do not make a Markdown delivery incomplete.
-Lead with the answer, its confidence limits, and the decision needed.
+Lead with the answer and its limits.
 For a substantial synthesis, include a concise summary and a self-contained review.
 The review should explain the question, closest work, methods, comparisons, and unresolved evidence.
 Separate source reports, observed results, interpretations, and unrun proposals.
@@ -38,7 +38,8 @@ Use the optional [researcher report template](../templates/RESEARCHER-REPORT.md)
 Remove sections that the task does not need.
 Keep a manuscript's required venue structure when it takes precedence.
 
-Provide a short review entry with concrete questions:
+When the researcher needs to decide, include a short review entry.
+Use the relevant questions below.
 
 - Which conclusion, interpretation, or next action needs the researcher's decision?
 - Which exact output version is being presented?
@@ -65,7 +66,7 @@ Follow the existing [collaboration format](collaboration.md) for fixed artifacts
 Keep human decisions in their existing authoritative location.
 Do not add competing approval fields to a ledger or summary.
 
-Record the exact revisions or SHA256 digests for the presented files.
+Record the exact revision or SHA256 digest of each file presented for review.
 When preparing a new result, list each submitted view and editable source in its artifacts.
 Keep an already sealed result and its artifacts unchanged.
 Save a new attempt or separate delivery record that links the original when adding later views.

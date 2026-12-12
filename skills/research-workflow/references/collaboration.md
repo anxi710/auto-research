@@ -1,7 +1,9 @@
 # Coordinate research tasks
 
-Use this procedure when delegated work needs saved ownership, separate outputs, or an independent review.
-Keep a small standalone task in one context when that meets the request.
+Keep dependent steps for one output together, even across several files or skills.
+Delegate only within existing authority and budget.
+Use another assistant only for independent review or tasks that can proceed separately with clear owners and outputs.
+Resume existing assignments from their saved records.
 Use the existing [stages](workflow.md) to decide what evidence the research needs.
 This procedure adds records, not a scheduler or tool permissions.
 Apply the [human review procedure](human-review.md) to every delegated output and AI assessment.
@@ -12,8 +14,13 @@ Technical task acceptance does not authorize dependent research without human ap
 The coordinator assigns work and maintains shared research records.
 A worker produces the output for one assigned task.
 A reviewer inspects that output against the task requirements.
-Use a separate review context for important results when one is available.
-If the same assistant performs both roles, record that limit.
+
+For independent review, use a separate reviewer in a fresh context.
+Supply the fixed output, evidence and criteria.
+Omit the preferred conclusion.
+If no independent reviewer is available, report the unmet requirement.
+Label any assessment by the author as self-review.
+Keep work that requires independent review on hold.
 
 1. Select only tasks that need separate ownership or review.
 2. Record the execution mode and its reason in `STATE.md` when state exists.
@@ -22,7 +29,7 @@ If the same assistant performs both roles, record that limit.
 5. Assign one reviewer to each review record.
 
 If workers share writable files without workspace isolation, run their tasks in sequence.
-If subagents are unavailable, perform the roles in sequence.
+If separate assistants are unavailable, perform only roles that do not require independence.
 The coordinator records technical task acceptance after inspecting the review evidence.
 The coordinator can delegate that decision to one named reviewer in the task's acceptance conditions.
 The decision owner alone writes the final review record.

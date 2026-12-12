@@ -14,9 +14,19 @@ Routine file operations do not need separate review.
 
 Work within the current request, known permissions, and approved resource limits.
 Prepare the requested output and the evidence needed to inspect it.
-Technical inspection can prepare its review before the human decision.
+When preparing one output, you can inspect the evidence without asking at each step.
+This includes recalculating agreed metrics, diagnosing errors and comparing sources.
+Report discrepancies.
+Preserve the original evidence.
+A separate analysis, review report or draft still needs its own review before dependent use.
 Do not use an unapproved output to advance dependent research without a matching waiver.
 This rule applies within a stage as well as between stages.
+
+For a standalone answer with no follow-up or review request, finish with the answer, evidence and limits.
+Omit unsolicited approval notices, next steps and file digests.
+Delivery grants no permission for later use.
+
+If an output needs a human decision, follow these steps.
 
 1. Identify each output by path and exact revision or SHA256 digest.
 2. Present its evidence, limits, unresolved questions, and alternatives.
@@ -30,7 +40,7 @@ Keep the presented versions available while review is pending.
 Save later revisions separately.
 Do not treat one approved output as approval of later outputs.
 
-Ask for missing context, available evidence, and every unresolved research choice.
+Ask for missing context, evidence and unresolved choices that affect the work.
 Present alternatives when the evidence does not select one.
 Do not invent a budget, research goal, or factual answer.
 The researcher can choose a test, narrow the scope, or stop the work.
@@ -40,10 +50,8 @@ Keep empirical uncertainty visible until evidence resolves it.
 ## Record the human decision
 
 Use the Human decision section of [REVIEW.md](../templates/REVIEW.md) or an equivalent existing record.
-For a standalone task, keep this information in the requested output or response.
-Do not create a project or a separate review file only to deliver a standalone answer.
-The requested answer can finish without approval when no dependent work follows.
-Delivery does not mark the answer as human-approved.
+For a standalone task that needs a decision, use the requested output or response.
+Do not create a project or separate review file only to deliver the answer.
 
 Record these facts together:
 

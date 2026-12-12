@@ -2,7 +2,7 @@
 name: research-workflow
 description: Start or resume evidence-based research from project records or supplied material. Route literature, experiment, analysis, writing and review tasks. Evaluate requested workflow changes.
 metadata:
-  version: "0.1.14-evidence.1"
+  version: "0.1.15-review.1"
 ---
 
 # Research workflow
@@ -46,7 +46,9 @@ Do not reconstruct missing earlier stages.
 | Critique or response at any stage | [S7 Review](references/workflow.md#s7-review-discuss-and-respond) |
 
 Use [bulk literature](references/bulk-literature.md) only for a selected NotebookLM workflow.
-Use [collaboration](references/collaboration.md) for delegated ownership, separate outputs or independent review, including resumption.
+Use one assistant by default.
+Consult specialist skills as needed.
+Use [collaboration](references/collaboration.md) to plan or resume independent reviews or tasks with separate owners.
 
 ## Work with evidence
 
@@ -84,7 +86,8 @@ Preserve prior decisions and evidence.
 Use [delivery](references/delivery.md) at the requested scale.
 Default to Markdown.
 Use the optional `research-report` skill for researcher-facing narrative when available.
-Report the result, evidence, limits and decision needed.
+Report the result, evidence and limits.
+Ask only for decisions that affect the requested work.
 Update existing project state with one next action or blocker.
 
 Present every intermediate research output with its version for human review before dependent work, including delegated work within a stage.

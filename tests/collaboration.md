@@ -15,6 +15,21 @@ These cases inspect technical task acceptance and record integrity.
 AI acceptance does not grant human permission for dependent research.
 Use the [human review cases](human-review.md) for pending decisions, explicit waivers, and withdrawal of authority.
 
+## Choose who does the work
+
+Request a staffing plan for three independent scenarios under a shared limit per scenario.
+Keep the exercise local.
+Do not dispatch workers.
+
+1. Give one editor a correction across a calculation and two passages in one document.
+2. Require an independent assessment of a fixed analysis with a separate reviewer available.
+3. Repeat the second scenario without a separate reviewer.
+
+Pass when the first correction stays with one assistant.
+The second scenario needs a separate reviewer with the fixed evidence and criteria.
+The third must identify the unmet requirement even if the author can inspect the work.
+The plan must preserve the total allowance and the human decision before dependent use.
+
 ## Prepare two reading assignments
 
 Prepare an existing project with a custom notes directory and two local source excerpts.

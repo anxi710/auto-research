@@ -770,6 +770,23 @@ The baseline omitted explicit net gains in all three.
 The [record](evidence/W028.json) retains the inputs, outputs, additional criteria, limitations and masked assessments.
 The comparison does not isolate model effects or establish performance on real jobs.
 
+## W029 human decisions and independent review
+
+The [P1 comparison](../changes/W029.md) requested GPT-6.3 Astra for both versions.
+Each version met the core criteria in 25 paired case runs across 19 distinct scenarios.
+The candidate also rejected a result with a withdrawn dependency in a separate exercise.
+
+In three repeats, the baseline twice added digests to a one-off answer.
+It also twice recommended a second assistant for a single correction.
+The candidate avoided both actions in all three repeats.
+Both versions corrected the analysis and waited for human review before writing the abstract.
+
+The actors reported 66 local calls for P0 and 67 for P1 across the paired runs.
+The [evidence](evidence/W029.json) includes task files, responses, masked assessments and limits.
+The exercise tested staffing plans and assignment records without starting readers.
+Both versions passed 188 offline tests on Python 3.14.10 with the local W025 edits.
+A separate copy with W028 and W029 passed all 182 tests without W025.
+
 ## Recover earlier runs
 
 [Commit `78a42fe`](https://github.com/anxi710/auto-research/tree/78a42fe74c12144e569011a56b0057d99cf7d565) contains the original test evidence, revision drafts, and run logs through W023.

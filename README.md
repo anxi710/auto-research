@@ -1,6 +1,6 @@
 # A portable research workflow
 
-[![Version 0.1.14](https://img.shields.io/badge/version-0.1.14-blue)](skills/research-workflow/SKILL.md)
+[![Version 0.1.15](https://img.shields.io/badge/version-0.1.15-blue)](skills/research-workflow/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python 3.11+ for bulk tools](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requirements)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -74,6 +74,9 @@ The researcher reviews each intermediate research output before dependent work c
 The [human review procedure](skills/research-workflow/references/human-review.md) covers exact versions, unresolved choices, and explicit waivers with limited scope.
 AI assessment and completed execution do not replace human approval.
 An approved next action proceeds without repeated permission requests.
+The assistant can recalculate agreed metrics and diagnose errors within the approved scope.
+One assistant uses specialist skills as needed.
+[Collaboration](skills/research-workflow/references/collaboration.md) covers independent reviews and tasks with separate owners.
 
 The [stage guide](skills/research-workflow/references/workflow.md#enter-a-module) defines modules that can be used separately.
 Each module states its inputs, outputs, human decisions, completion evidence, and next choices.

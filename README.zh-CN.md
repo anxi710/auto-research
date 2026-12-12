@@ -1,6 +1,6 @@
 # 可迁移的科研工作流
 
-[![版本 0.1.14](https://img.shields.io/badge/version-0.1.14-blue)](skills/research-workflow/SKILL.md)
+[![版本 0.1.15](https://img.shields.io/badge/version-0.1.15-blue)](skills/research-workflow/SKILL.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![批量工具所需 Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#环境要求)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -74,6 +74,9 @@ Python 和工具徽章仅适用于可选的批量文献分析流程。
 [人工审核流程](skills/research-workflow/references/human-review.md)规定产出版本、待决事项和显式限定范围的审核豁免。
 AI 审查通过或执行完成均不等于人工批准。
 对已经批准的版本和下一步操作，不重复请求相同授权。
+助手可以在授权范围内复算约定指标并排查错误。
+默认由一个助手按需使用专业技能。
+需要独立审查或分工明确的任务时，再按[协作流程](skills/research-workflow/references/collaboration.md)安排。
 
 [阶段指南](skills/research-workflow/references/workflow.md#enter-a-module)定义了可以独立使用的模块。
 每个模块说明输入、输出、人工决定、完成依据和下一步选项。
