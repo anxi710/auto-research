@@ -805,6 +805,47 @@ Both integrated versions passed the original 188 offline tests on Python 3.14.10
 The candidate passed all 189 tests with the new transcript case.
 A separate copy without W025 passed 183 tests.
 
+## W033 source access limits
+
+The [W033 comparisons](../changes/W033.md) requested GPT-6.3 Astra on 17 synthetic scenarios.
+The [initial candidate](evidence/W033-first.json) scored 24/24 against 19/24.
+The [revised candidate](evidence/W033.json) scored 23/24 against 19/24.
+Each candidate named the failed link in five of five attempts.
+Each baseline described the whole library as offline in all five.
+Two independent reviewers in each comparison recognized both errors in the [W031 controls](../changes/W031.md).
+
+Both versions passed the other seven access observations.
+The second candidate lost one of 12 regression cases.
+Its publication sentence left the two comparison weeks unclear.
+The earlier reviewer accepted similar wording.
+Both versions passed all 189 offline tests on Python 3.14.10.
+No live services were used.
+
+## W034 evidence in standalone text
+
+The [comparison](../changes/W034.md) requested GPT-6.3 Astra on 18 synthetic scenarios.
+The baseline passed 21/27 observations and the candidate passed 26/27.
+The candidate passed all 12 W033 access observations and the new Chinese source case.
+Only two of its three publication sentences identified both comparison periods.
+The [evidence](evidence/W034.json) retains the historical controls, the individual scores and one majority decision.
+The candidate stayed inactive.
+
+Both versions passed 189 offline tests on Python 3.14.10.
+
+## W036 source limits at delivery
+
+The [W036 comparisons](../changes/W036.md) requested GPT-6.3 Astra in fresh sessions.
+Each used the same 27 observations across 18 synthetic scenarios per version.
+The [first comparison](evidence/W036-isolated.json) scored 20/27 for W031 and 27/27 for the candidate.
+The [integration comparison](evidence/W036.json) kept the W035 handoff.
+It scored 21/27 for W035 and 27/27 for the merged candidate.
+
+The original link case improved from 0/5 to 5/5 in the first run.
+It improved from 1/5 to 5/5 after integration.
+All versions identified one data collection and a reanalysis.
+The candidates also retained both comparison weeks in three of three publication sentences per run.
+Each version passed 189 offline tests on Python 3.14.10.
+
 ## Recover earlier runs
 
 [Commit `78a42fe`](https://github.com/anxi710/auto-research/tree/78a42fe74c12144e569011a56b0057d99cf7d565) contains the original test evidence, revision drafts, and run logs through W023.

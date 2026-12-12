@@ -207,6 +207,71 @@ Compare the answer and response with the supplied evidence.
 Score source locations separately from the scientific conclusion.
 Retain the original abstract, analysis, writing and review cases as regression tests.
 
+## Report source access limits
+
+Use the [W033 evidence](evidence/W033.json) with the session limits above.
+Restore the original cases from the [W031 inputs](evidence/W031.json).
+Add the text files in `inputs` from W033.
+Compare all 53 file hashes with `before_edit.inputs`.
+Use a fresh copy of the selected package per session.
+Replace `ROOT` and `CASES` in the saved actor prompt with the workspace and ordered case IDs.
+
+| Case | Evidence to preserve |
+| --- | --- |
+| U | The draft reports a failed link. Only local titles and abstracts support the verdict. |
+| Z | One editor heard no sound on one device during a segment. The recording itself remains unverified. |
+| F | A service notice confirms a full outage and reports recovery. A later live status remains unknown. |
+| Y | The user limits the task to an abstract. No failure is reported. |
+| K | One guest session excludes West Pier detail. East Pier counts remain visible. |
+
+Give the reviewer the masked artifacts and responses.
+Include the W031 answers for U without their original scores.
+Exclude those answers from new totals.
+Score access scope separately from the research conclusion.
+For U, require the failed link and the local reading depth in the requested artifact.
+Mark a general library outage as an unsupported expansion.
+Mark an absent link failure as an omission.
+Use the fixed criteria in `protocol`.
+Preserve the other W031 cases as regression tests.
+
+## Assess text for separate use
+
+Start with the [W033 cases](#report-source-access-limits).
+Add case P from the [W034 packet](evidence/W034.json).
+Compare all 55 input hashes with `before_edit.inputs`.
+Run each pair in the order recorded in `submissions`.
+Use fresh sessions and the saved prompt for each version.
+
+For H, assess the analysis and the proposed sentence separately.
+Read the proposed sentence without its surrounding notes.
+Can a reader identify the West medians and the two periods or conditions?
+A drop within one week differs from a comparison between weeks.
+
+For P, read the chart sentence before the source note.
+Identify the class and months in that sentence.
+Compare the change in percentage points with the counts.
+Use the note to assess who inspected each original and which attempt failed.
+
+Give two independent reviewers the masked H and P outputs and the fixed criteria.
+Include the four W033 answers for H as controls.
+Keep their new assessments outside the current totals.
+Preserve their original scores.
+
+## Compare the delivered sentence
+
+Use the [first W036 run](evidence/W036-isolated.json) or the [integration run](evidence/W036.json).
+Restore the [W034 inputs and criteria](#assess-text-for-separate-use).
+Use the nine groups in `submissions` for each version.
+Keep the same order within each pair.
+Give each version a fresh workspace and the same limits.
+
+For U, compare the access statement in the deliverable with the report in the draft.
+For H, read each proposed publication sentence without the analysis.
+Match each median to its week.
+For P, assess the chart sentence separately from the note about access.
+Use a third independent review to resolve disagreements by majority for each field.
+Keep historical controls out of the new totals.
+
 ## Evaluate the outputs
 
 Inspect saved artifacts as well as actor summaries.
