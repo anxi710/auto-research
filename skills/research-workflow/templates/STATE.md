@@ -12,6 +12,9 @@ Replace template links with project links before saving this record.
 Project: Unknown.
 Research directory: Unknown.
 Requested work: Unknown.
+Current finding and supporting evidence: Unknown.
+Values, units, sample sizes and coverage by group, if relevant: Unknown.
+Main uncertainty: Unknown.
 Current stage: Not selected.
 Status: Not started.
 Last update: Unknown.
@@ -44,6 +47,7 @@ Completed condition: None yet.
 Evidence location: None yet.
 Open condition: Define the requested work.
 Reason to stay in or change the stage: Unknown.
+Decision that supersedes an earlier action and conditions for reopening, if relevant: Not linked.
 
 ## Active runs
 

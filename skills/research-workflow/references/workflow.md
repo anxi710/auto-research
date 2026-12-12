@@ -217,10 +217,20 @@ Give the protocol a version in the experiment record.
 If those rules change, start a new comparison series.
 Keep earlier results linked to their original protocol.
 
+For a batch, define the planned cases and what counts as a scored result.
+Specify which failures permit a retry and how many attempts the budget covers.
+Set the rule for selecting the attempt that supplies each score before seeing any results.
+Define how missing scores affect coverage and the main comparison.
+
 A control holds another possible cause fixed.
 Keep data splits, evaluation code, and resource conditions comparable across methods.
 If conditions differ, record the difference before interpreting the result.
 Do not tune on data reserved for final evaluation.
+
+For a generalization claim, define what must be new to each method.
+Compare test cases with training data, development data and retrieval sources at the relevant levels.
+New identifiers can still share content, templates or task families.
+Record which labels, examples and prior test feedback informed each method or shared component.
 
 For a claim about a mechanism, choose a simple baseline that tests the strongest plausible alternative explanation.
 If extra information or resources can explain a gain, give the baseline the same access without the proposed mechanism.
@@ -273,7 +283,7 @@ Do not reconstruct a new run plan or launch a replacement merely to resume the m
 If the code contains uncommitted changes, save the diff with the run record.
 Do not reset the user's work to recover an experiment.
 Preserve the failed run before changing the implementation.
-If a metric is missing or non-finite, mark the attempt as invalid.
+If a required metric is missing or non-finite after execution, mark the attempt as invalid.
 
 Before submitting a job, save the attempt ID, target and protocol version in the experiment record.
 As soon as the scheduler accepts the job, save the host, job ID and status command.
@@ -294,8 +304,12 @@ Distinguish what the system proposed, received and did from what the environment
 Complete this stage when the planned run ends with traceable outputs or a recorded failure.
 Completion of execution does not prove the hypothesis.
 If the run fails, classify the cause before choosing a retry.
-Use a bounded retry only when it can resolve that cause.
-For an experiment batch, follow its limit on runs and repair attempts.
+Retry only when the protocol permits it and a bounded retry can resolve that cause.
+Keep all launches and repairs within their approved limits.
+For each batch case, link its ID to its attempts and the source of its accepted score.
+Keep excluded attempts visible with their reasons.
+Count each distinct attempt once against the total budget, including failures and replacements.
+Separate known costs from unsettled charges.
 Do not change fixed evaluation files to improve the measured score.
 
 ## S5: Analyze and decide
@@ -330,6 +344,22 @@ For binary pairs, report both counts.
 For a claim about recovering earlier gains, count how many recur on the same cases.
 Report new wins separately.
 Do not infer item overlap from totals alone.
+
+Independently recalculate key numerical comparisons from their source values.
+Use a permitted local calculation tool when available.
+Before delivery, reconcile the figures in the analysis and the reply with those calculations.
+
+For a batch, reconcile assigned cases, distinct attempts and accepted scores by ID.
+Separate measured zeros from protocol stops, external errors, pending cases and cases that never started.
+Keep missing measurements distinct from any penalty the protocol assigns.
+Report score coverage and success among scored cases separately from confirmed successes across all assigned cases.
+Do not rank methods on scored cases alone when selective coverage can explain the difference.
+Early stops alone cannot establish efficiency.
+
+For generalization, quantify overlap at each relevant level when records permit.
+When several earlier records match one test case, count that case once in the overall overlap.
+Compare performance on genuinely new cases where possible.
+Limit the claim to the novelty the evidence establishes for each method.
 
 For a proposed mechanism, trace gains and losses to the events that actually occurred.
 Report how often those events occurred in each group when the records permit.

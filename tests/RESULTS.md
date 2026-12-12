@@ -826,6 +826,29 @@ Both integrated versions passed the original 188 offline tests on Python 3.14.10
 The candidate passed all 189 tests with the new transcript case.
 A separate copy without W025 passed 183 tests.
 
+## W032 missing scores, generalization and handoffs
+
+Each [comparison](../changes/W032.md) used 11 synthetic cases and 19 tasks per version.
+Each session requested GPT-6.3 Astra.
+The [evidence](evidence/W032.json) includes the original files, masked assessments, limits and exact changes.
+
+| Comparison | Core tasks | Primary details |
+| --- | ---: | ---: |
+| Isolated | 19/19 to 19/19 | 19/24 to 22/24 |
+| First integration | 19/19 to 18/19 | 21/24 to 24/24 |
+| Repair | 19/19 to 19/19 | 19/24 to 21/24 |
+
+The first integrated candidate reported 25 percentage points for a difference of 85% minus 50%.
+This missed a required endpoint in H.
+The repair added independent recalculation to S5 and repeated both versions under the same criteria.
+The repair passed all core tasks but omitted essential numerical context from three handoffs.
+The candidate failed the separate threshold for S.
+No W032 candidate became active.
+
+The isolated versions passed 188 offline tests each.
+Both later comparisons passed 189 tests per version on Python 3.14.10.
+The final candidate also passed 183 tests without W025.
+
 ## W033 source access limits
 
 The [W033 comparisons](../changes/W033.md) requested GPT-6.3 Astra on 17 synthetic scenarios.
@@ -853,12 +876,32 @@ The candidate stayed inactive.
 
 Both versions passed 189 offline tests on Python 3.14.10.
 
+## W035 results in a handoff
+
+The [W035 comparison](../changes/W035.md) requested GPT-6.3 Astra for both versions and all four reviewers.
+It repeated all W032 cases under their original criteria.
+An independent author supplied one additional handoff case, X.
+The [packet](evidence/W035.json) includes complete inputs, decisions, outputs and version hashes.
+
+Both versions passed 22/22 core tasks.
+The baseline passed 19/24 primary details and the candidate passed 24/24.
+The complete numerical handoff in S went from 0/3 to 3/3.
+Linking selected results to attempts in N went from 1/3 to 3/3.
+Both versions passed three core handoffs and all six details in X.
+
+Two candidate notes overstated what the source said about the availability of a prior plan.
+The core score covers the comparison and its limits on generalization.
+
+Both versions passed all 189 offline tests on Python 3.14.10.
+The candidate also passed 183 tests without W025.
+Repeated synthetic tasks do not establish a change in research quality.
+
 ## W036 source limits at delivery
 
 The [W036 comparisons](../changes/W036.md) requested GPT-6.3 Astra in fresh sessions.
 Each used the same 27 observations across 18 synthetic scenarios per version.
 The [first comparison](evidence/W036-isolated.json) scored 20/27 for W031 and 27/27 for the candidate.
-The [integration comparison](evidence/W036.json) kept the W035 handoff.
+The [integration comparison](evidence/W036.json) kept the [W035 handoff](../changes/W035.md).
 It scored 21/27 for W035 and 27/27 for the merged candidate.
 
 The original link case improved from 0/5 to 5/5 in the first run.

@@ -80,6 +80,15 @@ Preserve the earlier output and the reason for revision.
 Changed outputs need a new decision before dependent work uses them.
 Identify affected downstream work when an approved input or decision changes.
 
+When a decision stops or replaces work, find the live instructions that still direct that work.
+In each editable entry within scope, mark the affected action as superseded.
+Link it to the new decision.
+Preserve the original instruction as history.
+Identify any evidence or approval required to reopen the work.
+Leave sealed records, reviewed versions and unrelated tasks intact.
+For entries you cannot edit, report the conflict in the permitted handoff or reply.
+Resolve conflicting instructions before resuming the affected action.
+
 ## Apply a scoped waiver
 
 Use the Review waiver section of [REVIEW.md](../templates/REVIEW.md) or an equivalent existing record.

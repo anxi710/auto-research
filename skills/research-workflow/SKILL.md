@@ -95,7 +95,13 @@ Default to Markdown.
 Use the optional `research-report` skill for researcher-facing narrative when available.
 Report the result, evidence and limits.
 Ask only for decisions that affect the requested work.
-Update existing project state with one next action or blocker.
+In existing project state, write a handoff that a colleague can use without opening attachments.
+State the current finding and the main uncertainty.
+For quantitative results, give the values, units and sample sizes for each group.
+For rates, include the numerator and denominator.
+If observations are missing, distinguish measured cases from all assigned cases.
+Link the supporting evidence.
+Leave one permitted next action or blocker.
 
 If a sentence must stand alone, read it without the surrounding explanation.
 For a comparison over time, name both periods in that sentence.

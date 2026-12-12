@@ -64,13 +64,19 @@ Start from the stage that the task needs.
 
 For a new project, the assistant creates `research/STATE.md` and `research/BRIEF.md` in the target repository.
 For an existing project, it uses the current decision, relevant evidence and known job status.
+The handoff identifies the current finding, main uncertainty and next permitted action or blocker.
+It includes the measured values and sample sizes for quantitative results.
+When a decision changes, the assistant marks outdated directions in the records it can edit.
 The assistant can change its approach within the agreed scope, protocol and budget.
 It saves job details and the remaining budget before the first status query.
+
 It keeps the steps that a prototype needs to test the hypothesis.
 It proposes a simple baseline that tests a competing explanation.
 For a decision, it compares choices from the point where they diverge.
 It reports which observations count and looks for counterexamples to key claims.
 It traces gains and losses to recorded events when the claim depends on those events.
+For a batch, it separates missing scores from measured failures and counts the cost of retries.
+For a generalization claim, it examines what each method saw before evaluation.
 You can ask it to finish independent work while a decision is pending.
 For a standalone task, it creates only the requested output.
 

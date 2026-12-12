@@ -34,6 +34,7 @@ Plan changes after viewing results: None recorded.
 | --- | --- |
 | Data and version | Unknown. |
 | Split and contamination controls | Unknown. |
+| Required novelty and prior exposure by method, if relevant | Unknown. |
 | Baseline, explanation it tests and reproduction status | Unknown. |
 | Steps essential to the hypothesis | Unknown. |
 | Provisional choices and evidence for revision | Unknown. |
@@ -48,6 +49,8 @@ Plan changes after viewing results: None recorded.
 | Uncertainty analysis | Unknown. |
 | Time, compute, and spending limits | Unknown. |
 | Maximum runs and repair attempts | Unknown. |
+| Planned cases and scoring requirements for a batch | Unknown. |
+| Retry conditions and rule for selecting a score | Unknown. |
 | Early stop conditions | Unknown. |
 | Allowed implementation changes | Unknown. |
 | Small behavior test | Unknown. |
@@ -61,6 +64,7 @@ Meaning of support, opposition, or an inconclusive result: Unknown.
 ## Attempt record
 
 Attempt ID: Unknown.
+Case IDs and links to score sources, if relevant: Unknown.
 Status: Unknown.
 Evidence for attempt status: Not recorded.
 Start and end times: Unknown.
@@ -97,6 +101,9 @@ Difference from the expected result: Not assessed.
 Interpretation: None yet.
 Alternative explanations: None assessed.
 Missing or excluded observations: None assessed.
+Batch coverage, reasons for missing scores and confirmed deliveries: None assessed.
+Cost across distinct attempts and unknown charges: None assessed.
+Observed overlap and limits on generalization: None assessed.
 Paired gains, losses and overlap with earlier gains, if available: None assessed.
 Evidence of the proposed mechanism in gains and losses, if relevant: None assessed.
 Assumptions or choices to keep or revise: None assessed.
