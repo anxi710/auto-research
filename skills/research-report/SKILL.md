@@ -2,7 +2,7 @@
 name: research-report
 description: Write and revise research arguments, thematic reviews, experimental designs, result analyses and progress reports from supplied evidence. Use for synthesis, explanation and faithful summaries. Leave layout-only conversions to document tools.
 metadata:
-  version: 0.1.3
+  version: 0.1.4
 ---
 
 # Research Report
@@ -11,9 +11,9 @@ metadata:
 
 Identify the reader, purpose, editing scope and destination from the request and supplied material.
 Use Markdown unless the user requests another format.
-For routine edits, revise the text directly and preserve its scientific meaning and evidence links.
-Ask only for missing information that changes the argument or permitted action.
-New research, data analysis or evidence collection needs its own authority.
+For research revisions, use the request and standing project permissions to consult sources, recalculate results and revise claims.
+Ask only for missing information or permission that affects the task. Continue independent work.
+For language-only edits, preserve the scientific meaning and evidence links. For read-only requests, reply without changing files.
 
 Use [argument design](references/argument-design.md) when organizing a report.
 Use [reader review](references/reader-review.md) for a detailed review of comprehension, evidence or decisions.

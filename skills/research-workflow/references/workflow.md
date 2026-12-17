@@ -196,9 +196,9 @@ Distinguish what the system proposed, received and did from what the environment
 
 Complete this stage when the planned run ends with traceable outputs or a recorded failure.
 Completion of execution does not prove the hypothesis.
-If the run fails, classify the cause before choosing a retry.
-Retry only when the protocol permits it and a bounded retry can resolve that cause.
-Keep all launches and repairs within their approved limits.
+Preserve the failed attempt and identify the cause before retrying.
+For low-cost local exploration, fix the problem and retest affected cases within the existing budget. Reuse cached outputs when possible.
+For formal scoring or jobs with explicit retry limits, retry only as the protocol permits and keep its scoring rules.
 For each batch case, link its ID to its attempts and the source of its accepted score.
 Keep excluded attempts visible with their reasons.
 Count each distinct attempt once against the total budget, including failures and replacements.
@@ -289,8 +289,8 @@ Use [MANUSCRIPT.md](../templates/MANUSCRIPT.md) when the project needs a manuscr
 
 Preserve the supplied draft version and the requested editing scope.
 Use available evidence links without requiring separate literature, question, or claims files.
-A language edit can finish with evidence gaps marked.
-Do not expand that edit into evidence collection, new experiments, or submission without the corresponding authority.
+For a research revision, use existing authority to consult sources, recalculate results and correct the argument.
+For a language-only edit, preserve the scientific meaning and flag evidence gaps.
 When the request includes a full draft, proceed from the outline through the supported sections.
 
 1. Identify the audience, target format, and intended contribution.

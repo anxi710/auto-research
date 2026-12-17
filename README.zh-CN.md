@@ -1,6 +1,6 @@
 # 可迁移的科研工作流
 
-[![版本 0.1.22](https://img.shields.io/badge/version-0.1.22-blue)](skills/research-workflow/SKILL.md)
+[![版本 0.1.23](https://img.shields.io/badge/version-0.1.23-blue)](skills/research-workflow/SKILL.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![批量工具所需 Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#环境要求)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -75,8 +75,9 @@ Python 和工具徽章仅适用于可选的批量文献分析流程。
 使用[音视频资料](skills/research-workflow/references/workflow.md#use-recorded-sources)时，助手会标明相关时间段或原文位置。
 助手会区分直接观察、字幕、转述和研究主张。
 
-在任务和预算范围内，助手可自主验证想法、调整探索方法并使用中间成果。
-必要时可编写代码和笔记、临时配置依赖，并在本地进行低成本、可逆的验证。
+在研究目标和预算内，助手可根据证据暂停原路线并验证替代方案。
+本地探索可包括写代码和笔记、临时配置依赖、用已有模型小规模试跑、修复和复测。
+某项资源用尽时，助手继续推进不依赖该资源的工作。
 独立工作可[并行委派](skills/research-workflow/references/collaboration.md)，核对证据后直接使用结果。
 
 立项、正式采纳、研究目标变更、已冻结协议调整和预算变更由你决定。

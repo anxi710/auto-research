@@ -1,6 +1,6 @@
 # A portable research workflow
 
-[![Version 0.1.22](https://img.shields.io/badge/version-0.1.22-blue)](skills/research-workflow/SKILL.md)
+[![Version 0.1.23](https://img.shields.io/badge/version-0.1.23-blue)](skills/research-workflow/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python 3.11+ for bulk tools](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requirements)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -77,8 +77,9 @@ For a standalone task, it creates only the requested output.
 For [recorded sources](skills/research-workflow/references/workflow.md#use-recorded-sources), it cites the relevant intervals or passages.
 It distinguishes direct observations from captions, notes and claims about the study.
 
-Within your task and budget, the assistant can test ideas, revise exploratory methods and use intermediate results.
-It can write code and notes, set up temporary dependencies and run low-cost, reversible local checks.
+Within your goal and budget, the assistant can pause a weak approach and test alternatives.
+Local exploration can include code, notes, temporary dependencies, small runs with available models, repairs and retests.
+If one resource runs out, the assistant continues work that uses other available resources.
 It can [delegate independent work](skills/research-workflow/references/collaboration.md) in parallel and use the results after checking the evidence.
 
 You decide which projects to start, which proposals to adopt and when to change the research goal, a fixed protocol or the budget.

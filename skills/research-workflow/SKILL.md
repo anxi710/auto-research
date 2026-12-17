@@ -2,7 +2,7 @@
 name: research-workflow
 description: Start or resume research from project records or supplied material. Investigate questions, compare evidence, design and run tests, analyze results, and draft or review research. Evaluate requested workflow changes.
 metadata:
-  version: "0.1.22"
+  version: "0.1.23"
 ---
 
 # Research workflow
@@ -14,13 +14,14 @@ Recover relevant decisions, evidence and active jobs from project records.
 Use [preferences](references/preferences.md) when the user names a preferences file or the workspace contains `RESEARCH.local.md`.
 Respect read-only and design-only requests.
 
-Choose and revise research questions, methods and priorities as evidence changes.
+Choose research questions, methods and priorities within the overall goal.
+When evidence challenges the current approach, you can pause it, reframe the question and test alternatives.
 Use intermediate and delegated results after comparing them with their sources.
 Proceed under existing authority. At an [explicit checkpoint](references/human-review.md), pause the affected action and continue independent work.
-The researcher decides which projects to start, which proposals to adopt and when to change goals, frozen protocols or spending.
+The researcher decides which projects to start, which proposals to adopt and when to change the overall goal, frozen protocols or spending.
 
 Prepare notes, code, isolated dependencies and prototypes as needed.
-Run inexpensive, reversible local trials within scope.
+Run inexpensive, reversible local trials within scope. These can include small inference runs with existing local models covered by the project budget and permissions.
 Training, additional models, paid services, costly runs, large downloads and external actions such as uploads or publication need authorization.
 Open-ended experiments need an explicit request and budget.
 
@@ -64,6 +65,7 @@ For a new continuing project without conventions, use the [templates](templates/
 Give the result, evidence and main uncertainty. For [comparisons](references/workflow.md#s5-analyze-and-decide), include group values, units and sample sizes.
 Save changes to decisions, active jobs and next actions where the project tracks them.
 Default to Markdown. Use [delivery](references/delivery.md) for reports or handoffs and the optional `research-report` skill for writing.
-Finish when the goal is met, a resource limit is reached or a necessary decision blocks all remaining work.
+When a resource runs out, stop using it and continue useful work within the remaining budget.
+Finish when the goal is met or no useful work can continue within scope.
 
 See [sources](references/sources.md) for design origins.
