@@ -1,6 +1,7 @@
 # Literature record
 
-Record what you searched and what you inspected.
+For a focused lookup, cite the passage and reading depth in the existing text.
+Use this record for a search or synthesis.
 A paper record stores details from a close reading.
 Link an existing note when it meets the task's needs.
 Use `papers/<id>.md` for new task-specific records when needed.

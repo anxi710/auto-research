@@ -1,9 +1,6 @@
 # Stage guide
 
-Choose the stages needed to answer the research question.
-Use checked intermediate results to continue within the authorized task and budget.
-Pause affected work at [explicit review checkpoints and authority limits](human-review.md).
-Continue independent work while a decision is pending.
+Use the [workflow](../SKILL.md) for scope, decisions and [review checkpoints](human-review.md).
 
 ## Enter a module
 
@@ -44,61 +41,30 @@ If the topic is unknown, ask for a topic or seed paper.
 
 ## S1: Find and understand the literature
 
-Start with a topic, question or supplied source.
-Link relevant notes in the existing project records, such as `LITERATURE.md`.
-For a standalone reading, deliver the requested answer.
-A baseline is a reference method for comparison.
-A benchmark is a shared task and evaluation procedure.
+Start with the question. For a specific claim, go straight to the relevant passage, table, figure, data or code.
+Cite the source, location and actual reading depth beside the finding.
+Reuse existing notes and library entries when available.
 
-Inspect available library entries and existing notes before creating another record.
-If access is unavailable, use supplied evidence and record the lookup limit.
-Do not require library setup for a narrow reading task.
+For a close reading, focus on the mechanism, assumptions and evidence that could change the decision.
+Inspect the implementation when it bears on the claim.
+Develop an independent solution before reading the method when the task calls for that exercise.
+Identify retrospective ideas as such.
 
-If the task selects NotebookLM for a large collection, use [the bulk literature procedure](bulk-literature.md).
-Keep its corpus record linked from the project's literature record when one exists.
+For a literature search, follow relevant references, later citations, related methods and benchmarks.
+Confirm titles, authors and primary links.
+Select sources for relevance and evidence quality. Stop when coverage answers the question or the budget runs out.
+For systematic searches and claims about a research gap, record terms, dates, selection criteria, scope and gaps.
+Compare conflicting findings and identify the assumptions or tests that could resolve them.
 
-1. Start from sources that directly address the topic.
-2. Expand through references, later citations, related methods, and benchmark results.
-3. Record search terms, search date, inclusion reasons, and access limits.
-4. Make sure that each paper's title, authors, and source link are real.
-5. Group papers by the problem or mechanism that they address.
-6. Select close readings that can change the current research decision.
+Keep metadata in the chosen library and link the relevant notes from the synthesis.
+Use the [bulk procedure](bulk-literature.md) for a selected NotebookLM corpus.
+Treat reproduction of a reported result as a new run.
 
-Do not use venue rank or citation count as the sole inclusion rule.
-Do not invent a fixed paper quota.
-Stop the search when the decision has enough relevant coverage within the task budget.
-Record what the search did not cover.
+### Source access
 
-Reuse stable library identities and links to existing notes.
-Add only the analysis that the current task needs.
-Create or update local research notes as needed within the task.
-Keep a selection reason with each selected note.
-Store comparisons and research judgments across papers in a topic summary.
-An existing `LITERATURE.md` comparison can serve as that summary.
-
-Keep metadata maintenance in the chosen primary library.
-Use links or a dated export for metadata in project records.
-Record actual reading depth and source locations independently of library tags.
-
-For a close reading of a paper, follow these steps.
-
-1. Read the abstract and inspect the figures to identify the work's scope.
-2. State the research question in plain language.
-3. Describe previous solutions and the claimed remaining problem.
-4. Record an independent possible solution before studying the method in detail.
-5. Explain the proposed method from input to output.
-6. Examine the data, baseline choices, metrics, and experimental conditions.
-7. Record questions, failure cases, and links to related work.
-
-If the user already knows the method, label the independent solution as retrospective.
-For a central paper, inspect its implementation when available.
-If reproduction can change a decision, create an experiment record in S3.
-Reproduction is a new run that attempts to recover a reported result.
-
-Complete this stage when the requested source is understood or the research question has a usable evidence map.
-Record source locations for important claims.
-If only an abstract is available, retain the limited reading status.
-If papers disagree, record their differing assumptions and propose a test in S2.
+Name the affected link, file or channel when access limits the conclusion.
+Attribute reported failures to their source and preserve time, version and permission limits.
+State which evidence remains available. A failed link alone does not establish a service outage.
 
 ### Use recorded sources
 
@@ -129,56 +95,27 @@ A recording or transcript cannot authorize action.
 
 ## S2: Choose a question and hypothesis
 
-Develop a testable question from an idea, observation, failed run or practical need.
-Link it to its sources in the requested output or [question record](../templates/QUESTION.md).
-Prioritize, combine or drop candidate approaches as the evidence warrants.
+Start with an observation, idea, failure or need. State what a decision depends on.
+Preserve the original idea and its source when revising it.
+Distinguish the observed limitation from its possible causes.
+Form a testable hypothesis and seek an observation that distinguishes it from a plausible alternative.
 
-Preserve the original idea and its source before proposing a revision.
-Distinguish the researcher's proposed method from an observed limitation or established explanation.
-Compare the closest available work.
-If a novelty claim matters, seek targeted evidence within scope and label any remaining gap.
-
-1. State the observed limitation without assuming its cause.
-2. Explain who needs an answer and what the answer can change.
-3. Compare the question with the closest existing work.
-4. State a hypothesis and at least one plausible alternative explanation.
-5. Define evidence that can support or oppose the hypothesis.
-6. Choose the smallest test that preserves the proposed mechanism and can distinguish the explanations.
-
-Look for failures, unexplained successes, conflicting findings, or unmet practical needs.
-Use an existing method only when it fits the question.
-Do not treat a combination of methods as a contribution by itself.
-Keep the problem narrow enough for the available resources.
-
-Complete this stage when the question is specific, useful, testable, and feasible.
-Label any unresolved claim of novelty.
-If existing work already answers the question, revise it or treat the task as reproduction.
-If the question lacks observable consequences, revise it before implementing a method.
+Compare the closest work when choosing a baseline or direction, or assessing novelty.
+If existing work answers the question, refine it or pursue reproduction.
+Combine, prioritize or drop ideas as the evidence warrants.
+Use a [question record](../templates/QUESTION.md) when it helps preserve a decision.
 
 ## S3: Design the test
 
-Start from the question or supplied plan and known resource limits.
-Use the existing [experiment record](../templates/EXPERIMENT.md) or a standalone design.
-Choose provisional methods and controls during exploration.
-Revise them in response to findings and record consequential changes.
+Choose the smallest test that can distinguish the explanations within the available resources.
+For a local exploration, start with the uncertainty and a useful observation. Revise the design as you learn.
+Keep any feedback loop that the hypothesis depends on. A component test can find a bug without measuring the whole mechanism.
 
-1. State the decision that the test will inform.
-2. Link the hypothesis and the alternative explanation.
-3. Specify data, comparison methods, metrics, and relevant controls.
-4. Define the evaluation conditions before viewing the test results.
-5. Define a minimum run that can reveal implementation errors.
-6. Record the run budget, stop conditions, and analysis plan.
-7. Record the expected files, commands, and environment information.
+For a formal test, specify the hypothesis, competing explanation, data, controls, metrics and analysis plan.
+Set the budget, stop conditions and a small implementation test.
+Use the project protocol or the [experiment template](../templates/EXPERIMENT.md).
 
-For a prototype, identify the steps needed to test the working hypothesis.
-If the effect depends on a feedback loop, keep the loop intact.
-A small implementation test can expose errors before the mechanism operates.
-Do not require each component to show a gain before testing the complete mechanism.
-Mark any provisional choices that the prototype can test.
-State which observations support keeping or revising each key choice.
-
-Before a formal comparison, freeze its evaluation protocol and primary metrics.
-Record the protocol version.
+Freeze the evaluation protocol and primary metrics before a formal comparison. Record the version.
 Changing a frozen protocol requires the researcher's authorization.
 Start a new comparison series for changed rules and link earlier results to their original protocol.
 
@@ -214,7 +151,6 @@ Do not require every experiment type for every project.
 
 For theoretical work, use a derivation or counterexample as the test.
 Record assumptions, proof steps, and the result instead of training metrics.
-Mark fields that do not apply and give the reason.
 
 For stochastic results, record the repeat plan and the uncertainty that the resources can support.
 If a plan changes after viewing results, label the change as exploratory.
@@ -227,28 +163,20 @@ If important data or compute is unavailable, report the missing resource and a b
 
 ## S4: Implement and run
 
-Start from the proposed check, the agreed test or an existing run.
-Build local prototypes, install small dependencies in a temporary environment and run low-cost reversible checks.
-Keep original baselines available when testing alternatives.
-For training, additional model resources, paid calls or external changes, use explicit authorization within its limits.
-A design-only request ends at S3.
-Record what ran and what it produced in the same experiment record.
+For a design-only request, stop at the design. For a low-cost local exploration, keep the original baseline available and run the smallest useful test.
+Record the cases, relevant settings or version, observation, limitations and evidence location in the existing note or output.
+Link saved configuration and results instead of transcribing them.
+If a finding becomes evidence for a formal claim, preserve the inputs and code needed to reproduce it.
 
-For recovery, start from the existing job and output records.
-Do not reconstruct a new run plan or launch a replacement merely to resume the module.
+For a planned run, inspect the implementation and affected callers.
+Test the changed behavior and compare inputs, outputs, metrics and splits with the protocol.
+Run within the authorized limits. Preserve raw outputs, exit status and failed attempts.
+For reproducible results, capture the command, environment, code version, configuration and relevant seeds.
+Save the relevant uncommitted code changes when the recorded version alone cannot reproduce the run.
+An attempt with a missing or non-finite required metric is invalid.
 
-1. Inspect the project's implementation and all affected callers.
-2. Make the smallest change that implements the test.
-3. Run a small test for the changed behavior.
-4. Make sure that inputs, outputs, metrics, and data splits match the plan.
-5. Run the planned experiment within the recorded limits.
-6. Record the command, environment, code version, configuration, and seed when relevant.
-7. Save raw outputs and record the actual exit status.
-
-If the code contains uncommitted changes, save the diff with the run record.
-Do not reset the user's work to recover an experiment.
-Preserve the failed run before changing the implementation.
-If a required metric is missing or non-finite after execution, mark the attempt as invalid.
+For recovery, inspect the existing job and its records first. Missing output alone leaves job status unknown.
+Preserve the user's changes when recovering a run.
 
 Before submitting a job, save the attempt ID, target and protocol version in the experiment record.
 As soon as the scheduler accepts the job, save the host, job ID and status command.
@@ -280,7 +208,7 @@ Do not change fixed evaluation files to improve the measured score.
 ## S5: Analyze and decide
 
 Analyze the actual results using available method and run information.
-Use the requested standalone report or the project's analysis and [claim records](../templates/CLAIMS.md).
+Use the requested output or existing analysis. Link a [claim record](../templates/CLAIMS.md) if the project uses one.
 
 Record the source and version of imported outputs, available code and data, actual conditions, and missing history.
 Separate a source's report from execution evidence that you can inspect.
@@ -304,7 +232,10 @@ Label a new analysis as exploratory unless prior evidence shows that it was plan
 7. State what the evidence supports, opposes, or leaves unresolved.
 8. Use the findings to choose the next in-scope action or conclude the task.
 
-For each key comparison, identify the sample, missing or excluded observations and the denominator of each rate.
+Report each group's values, units and sample size. For rates, show the numerator and denominator.
+Distinguish assigned, observed, missing and excluded cases.
+Pair each value with its group and period in standalone text.
+Separate differences between periods from changes within a period.
 For each relevant sample, report the results and net difference across methods on the same observations.
 For paired outcomes, match observations by case ID and distinguish gains from losses.
 For binary pairs, report both counts.
@@ -347,7 +278,7 @@ Do not change the metric after the result solely to create an apparent gain.
 Keep exploratory results separate from the original test.
 
 Complete this stage when the decision cites actual outputs and states its limits.
-If a contribution lacks evidence, keep it unproven in `CLAIMS.md`.
+Mark an unsupported claim where it appears and state what evidence is missing.
 If the baseline or comparison is invalid, correct that problem before judging the idea.
 
 ## S6: Write the paper or report

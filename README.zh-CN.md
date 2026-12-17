@@ -1,6 +1,6 @@
 # 可迁移的科研工作流
 
-[![版本 0.1.21](https://img.shields.io/badge/version-0.1.21-blue)](skills/research-workflow/SKILL.md)
+[![版本 0.1.22](https://img.shields.io/badge/version-0.1.22-blue)](skills/research-workflow/SKILL.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![批量工具所需 Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#环境要求)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -58,6 +58,7 @@ Python 和工具徽章仅适用于可选的批量文献分析流程。
 
 对于新项目，助手会在目标仓库中创建 `research/STATE.md` 和 `research/BRIEF.md`。
 接续已有项目时，助手沿用现有记录，核对当前决定、相关证据与作业状态。
+每项发现写在最相关的文档里，其他地方按需引用。本地探索可简记观察和局限，链接已有设置与结果。
 交接时，助手会写明当前结论、主要不确定性，以及下一项获准的行动或阻塞原因。
 涉及定量结果时，交接记录会列出实测值和样本量。
 决定变更后，助手会在获准编辑的相关入口标明哪些旧指令已失效。

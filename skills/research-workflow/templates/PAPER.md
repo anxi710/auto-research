@@ -25,8 +25,6 @@ Research question: Unknown.
 Reason the problem matters: Unknown.
 Closest previous methods: Unknown.
 Claimed gap and its source location: Unknown.
-Independent possible solution: Not attempted.
-Was that solution recorded before reading the method?: Unknown.
 
 ## Method and evidence
 

@@ -1,6 +1,6 @@
 # A portable research workflow
 
-[![Version 0.1.21](https://img.shields.io/badge/version-0.1.21-blue)](skills/research-workflow/SKILL.md)
+[![Version 0.1.22](https://img.shields.io/badge/version-0.1.22-blue)](skills/research-workflow/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python 3.11+ for bulk tools](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requirements)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -58,6 +58,8 @@ Start from the stage that the task needs.
 
 For a new project, the assistant creates `research/STATE.md` and `research/BRIEF.md` in the target repository.
 For an existing project, it uses the current decision, relevant evidence and known job status.
+It records each finding in the relevant document and links to it as needed.
+A local trial can use a brief note with links to the settings and results.
 The handoff identifies the current finding, main uncertainty and next permitted action or blocker.
 It includes the measured values and sample sizes for quantitative results.
 When a decision changes, the assistant marks outdated directions in the records it can edit.

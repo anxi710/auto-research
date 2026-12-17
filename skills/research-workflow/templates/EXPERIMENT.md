@@ -1,6 +1,7 @@
 # Experiment record
 
-For a new run, fill the plan before the measured run.
+For a local exploration, use the [short record](../references/workflow.md#s4-implement-and-run) in the existing note.
+For formal experiments, link saved settings and fill the relevant plan sections before the measured run.
 For imported results, record the available history.
 Do not invent a prior plan.
 Record plan changes with their date and reason.

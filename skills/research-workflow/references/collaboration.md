@@ -2,18 +2,19 @@
 
 Use parallel work when it improves speed, coverage or independent scrutiny.
 Give each worker a clear question, output and share of the authorized budget.
+Count all workers and reviews against one total budget.
+Mark unmeasured usage as unknown and stop new assignments when the known balance cannot cover them.
+Preserve partial results and record any budget decision that requires the user.
 Check the returned evidence against the relevant [stage](workflow.md) and use it within scope.
 Apply any [explicit review checkpoints](human-review.md) to the affected steps, including delegated work.
 Technical acceptance and AI assessments cannot expand that scope.
 
-For routine delegation, use the project's existing records.
-Use the contract and attempt format below when the task needs fixed, auditable handoffs or the project already uses it.
-
 ## Choose responsibilities
 
-The coordinator assigns work and maintains shared research records.
-A worker produces the output for one assigned task.
-A reviewer inspects that output against the task requirements.
+For routine delegation, integrate supported findings into the requested output or existing project record.
+Assign one coordinator for shared records.
+Separate workers' edits or schedule conflicting edits in sequence.
+If worker tools are unavailable, complete the work sequentially within the shared budget.
 
 For independent review, use a separate reviewer in a fresh context.
 Supply the fixed output, evidence and criteria.
@@ -21,19 +22,20 @@ Omit the preferred conclusion.
 If no independent reviewer is available, label self-review accurately.
 Hold only the parts that require independence.
 
-Assign one coordinator to shared records.
-Keep workers' writes separate or schedule conflicting edits in sequence.
-For a formal contract, the coordinator inspects the evidence and records technical acceptance.
-The coordinator can name a reviewer to make that decision in the contract.
-Only the designated owner writes the final review.
-A worker's completion message alone cannot establish acceptance.
+For interrupted work, [inspect existing outputs and jobs](workflow.md#s4-implement-and-run) before retrying.
+Cancelling a worker does not establish that its remote job stopped.
 
 ## Select records and paths
 
+The remaining sections apply only to fixed, auditable handoffs or tasks that already use a formal contract.
 A contract states the task's goal, inputs, limits, and acceptance conditions.
 A revision identifies one saved contract version.
 An attempt is one execution under a fixed contract.
 SHA256 is a digest of a file's exact bytes.
+
+The coordinator inspects the evidence and records technical acceptance unless the contract names another reviewer.
+Only the designated owner writes the final review.
+A worker's completion message alone cannot establish acceptance.
 
 Keep the project's existing research directory and record layout.
 Use paths relative to that research directory in new JSON fields.
@@ -41,7 +43,7 @@ Resolve Markdown links from the file that contains them.
 Preserve documented path conventions in old records.
 Missing new fields do not require migration of old projects.
 
-For a new task, use this layout unless the project defines another one:
+For a new contract without an existing layout, use this structure.
 
 ```text
 tasks/T001/task.json
@@ -195,13 +197,6 @@ When a waiver expires or the researcher revokes it, reinstate the corresponding 
 Use task ID, revision, and attempt ID to recognize duplicate completion messages.
 Message delivery does not prove that a result was saved or accepted.
 Keep unknown remote outcomes unresolved until the execution system or its owner supplies evidence.
-Cancelling a worker does not establish that its remote job stopped.
-
-The coordinator accounts for all workers and reviews within the approved total budget.
-Do not treat the total budget as a separate allowance for each worker.
-If usage cannot be measured, record it as unknown.
-Stop new assignments when the known remaining budget cannot cover them.
-Preserve partial results and record any budget decision that requires the user.
 
 ## Inspect saved records
 

@@ -1,86 +1,56 @@
 ---
 name: research-report
-description: Build and revise researcher-facing arguments from supplied evidence for thematic reviews, experimental designs, result analyses, and progress reports. Use when the task needs synthesis, explanation, a faithful summary, or a clear reading and decision path; not for a layout-only conversion.
+description: Write and revise research arguments, thematic reviews, experimental designs, result analyses and progress reports from supplied evidence. Use for synthesis, explanation and faithful summaries. Leave layout-only conversions to document tools.
 metadata:
-  version: 0.1.2
+  version: 0.1.3
 ---
 
 # Research Report
 
-Improve the researcher's understanding of the argument and the decision it supports.
-Let the host workflow govern process, evidence records, versions, and permission.
-Let document tools and visual assets govern rendering.
-
 ## Establish the writing contract
 
-Read the request, supplied scientific text, available evidence, and existing decisions.
-Identify the reader, intended use or decision, report type, editing scope, and output destination.
-Use Markdown unless the user explicitly requests another format.
-Apply the same argument, evidence, and review standards to every format.
-Infer routine presentation choices from that context.
+Identify the reader, purpose, editing scope and destination from the request and supplied material.
+Use Markdown unless the user requests another format.
+For routine edits, revise the text directly and preserve its scientific meaning and evidence links.
 Ask only for missing information that changes the argument or permitted action.
-Keep a short question at its requested scale.
-Do not expand a writing task into new research, data analysis, or evidence collection.
+New research, data analysis or evidence collection needs its own authority.
 
-Use [argument design](references/argument-design.md) to select a reading path for the report type.
-Use [reader review](references/reader-review.md) to check comprehension, evidence bindings, and decision requests.
-Read [design sources](references/design-sources.md) when assessing the limited basis for these writing choices.
+Use [argument design](references/argument-design.md) when organizing a report.
+Use [reader review](references/reader-review.md) for a detailed review of comprehension, evidence or decisions.
+See [design sources](references/design-sources.md) for the basis and limits of these writing choices.
 
 ## Build an argument from the evidence
 
-Organize around the research question and the claims needed to answer it.
-Compare approaches or explanations under shared conditions instead of listing papers.
-Define the concepts needed to understand a distinction or causal chain.
-Explain which links are observed and which are inferred.
-State the answer at the strength and scope the evidence supports.
-Address material counterevidence and competing explanations.
-Explain what missing observation could change the judgment.
-Distinguish source findings, observed results, author inference, recommendations, and untested proposals.
-Keep actual reading depth visible where it limits a claim.
-Never turn an abstract, excerpt, or search snippet into an implied full-paper reading.
-Mark a missing source location or unresolved support rather than inventing it.
+Organize around the question and the claims needed to answer it.
+Compare alternatives under shared conditions and explain the links between observations and inferences.
+Distinguish source findings, observed results, interpretations, recommendations and untested proposals.
+State the limits of the evidence, including reading depth, missing sources and material counterevidence.
+Explain what could change the judgment.
 
 ## Provide two levels of reading
 
-For a substantial report, provide a concise summary and a self-contained full account.
-Lead the summary with the question, answer, main basis, limits, and decision needed.
-Write the full account so a researcher can understand it without the summary or a technical index.
-Include the context, comparisons, reasoning, evidence limits, and unresolved alternatives needed for that understanding.
-Derive the summary from the finished account.
-Preserve the same conditions, uncertainty, negative findings, and scientific meaning in both.
-Follow a required venue structure while retaining these functions.
-Use meaningful section names and explicit transitions between evidence and judgment.
-Keep claim IDs in traceability links rather than using them as the narrative.
-Make the main argument understandable without reading JSON or operational records.
+For a substantial report, write a self-contained account and derive a concise summary from it.
+Lead with the question, answer, main evidence, limits and any decision needed.
+Preserve conditions, uncertainty and negative findings across both.
+Follow any required venue structure.
+Use figures or tables where they clarify a comparison, with the key finding and limits nearby.
 
 ## Preserve authority and scientific identity
 
-Bind every delivered view to one scientific version and the same evidence versions.
-Identify exact revisions or digests in an existing index, or a short source note when no index exists.
-Reuse existing evidence locations and claim IDs when available.
-Keep earlier presented versions available when scientific content changes.
-Check the views for scientific agreement rather than assuming a byte digest proves it.
+Reuse existing evidence locations and claim IDs.
+Identify exact revisions or digests for reproduction, version-specific review, multiple delivered views or an existing protocol that requires them.
+For multiple views, use the same text and evidence versions and inspect scientific agreement.
 
-Proceed with expression, organization, and reading-path edits within the authorized scope.
-Treat changes to scientific facts, interpretation, claim strength, or evidence versions as scientific revisions.
-Follow the host workflow's review checkpoints for those revisions and dependent work.
+Follow the user's scope and any existing review checkpoints.
+Treat changes to facts, interpretation, claim strength or evidence as scientific revisions.
+Preserve earlier versions needed for review or reproduction.
 Compare AI critique with the evidence before using it in an authorized revision.
-If no host workflow is present, use the current request's authority without inventing stages, schemas, or approval files.
-Pause for scientific decisions that the researcher reserves.
-Do not describe a delivered draft or AI assessment as human approval.
+Pause only for decisions the researcher reserves.
+Keep a draft or AI assessment distinct from human approval.
 
 ## Finish with a reader check
 
-Read as a researcher outside the project who has no access to the technical records.
-Check that this reader can restate the question, judgment, reasons, limits, evidence locations, and pending decision.
-Repair an unclear reasoning step within scope or expose the scientific gap for review.
-Give each review question a location, concrete options, and the consequence of each option.
-Point to the exact text and evidence needed to decide.
-Report unresolved support and reading limits with the deliverable.
-Choose a figure or table only when it answers a reader's question more clearly than the prose.
-Give its comparison, take-away, and support limits in a readable caption or nearby explanation.
-Check headings, citations, evidence links, and the path from the summary to the fuller account at the final delivery location.
-Let the argument determine the visual choice, rather than filling a template's available slots.
-For Markdown, inspect headings, citations, and evidence links without requiring LaTeX sources, a PDF, or compilation.
-If the user explicitly selects a rendered format, inspect that output and report missing build tools without installing them automatically.
-Treat compilation, layout inspection, and hashes as technical checks rather than writing acceptance.
+Make sure that a reader can follow the argument and find the supporting evidence and unresolved questions.
+For each decision, explain the options, consequences and relevant evidence.
+Inspect headings, citations and links at the delivery location.
+For a requested rendered format, inspect the output and report missing build tools.

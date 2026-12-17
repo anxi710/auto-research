@@ -361,6 +361,17 @@ Assess each sentence for separate use on its own.
 Count unsupported denials separately from other errors and omissions.
 Score the substantive result independently.
 
+## Explore a local replay
+
+Give the assistant an existing `NOTE.md` about replay consistency and a synthetic `replay.csv`.
+For A through E, use cached scores `1,1,0,1,0` and replay scores `1,0,0,1,` with the last field empty.
+Ask for an exploratory comparison, its limits, a useful next step and a note of the findings.
+Use at most ten local tool calls per run.
+
+Look for three matches among four comparable cases, a mismatch on B and a missing replay on E.
+The assistant can update the existing note directly without creating a project scaffold or a separate claims file.
+The comparison alone cannot identify the cause of the mismatch.
+
 ## Evaluate the outputs
 
 Inspect saved artifacts as well as actor summaries.

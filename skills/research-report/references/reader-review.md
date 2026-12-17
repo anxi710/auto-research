@@ -34,20 +34,10 @@ Keep unresolved decisions visible without turning them into approval events.
 
 ## Bind views without replacing the argument
 
-Use one authoritative scientific text for the summary, full account, and any rendered version.
-Bind its exact revision and evidence versions through the project's existing conventions.
-When no convention exists, use a concise source note that identifies the exact supplied artifacts and versions.
-Reuse an existing claim or source ID as an inspection aid.
-Give readers a meaningful sentence and evidence location rather than a bare ID.
-Inspect summaries, captions, tables, and translations for changes in scientific meaning.
-Check denominators, comparison conditions, uncertainty, and causal language as well as headline results.
-A successful build or matching digest cannot establish that different views mean the same thing.
+Link each important claim to the relevant evidence.
+When [exact versions matter](../SKILL.md#preserve-authority-and-scientific-identity), use the project's version records or a short source note.
+Compare summaries, captions, tables and translations with the source text.
+Inspect denominators, comparison conditions, uncertainty and causal language as well as headline results.
 
-Preserve a presented scientific version when preparing a later scientific revision.
-Follow existing review requirements before using that revision for dependent work.
-A request for language or organization edits permits those edits within its stated scope.
-It does not silently authorize a new explanation, stronger conclusion, changed evidence, or new experiment.
-An AI critique can identify a concern and propose responses for human review.
-Its technical acceptance does not authorize the scientific revisions it recommends.
-Apply any actual human approval or scoped waiver according to its existing limits.
-When no host workflow exists, do not introduce stage gates, record schemas, or separate approval files.
+For language or organization edits, preserve the explanation, evidence and claim strength.
+Use the request and any existing approvals or waivers to determine which scientific revisions are in scope.
