@@ -46,6 +46,7 @@ If you move the package, update its path in the project rules.
 
 Research records stay in the target repository.
 Use the README's resume prompt after switching harnesses.
+Keep the project's [review checkpoints](../skills/research-workflow/references/human-review.md), decisions and any waiver limits in effect.
 Browser logins, tool connections, permissions, and chat history do not transfer with these files.
 
 Each package copy evolves independently.

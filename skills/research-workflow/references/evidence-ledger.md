@@ -36,8 +36,8 @@ Link its stable claim IDs to the exact ledger and review records.
 Do not maintain a second final verdict in the ledger or CLAIMS.
 Record scientific assessments in the existing review's task acceptance block.
 
-Keep human decisions under the existing [human review procedure](human-review.md).
-A clean structural check and an AI review do not authorize dependent research.
+Keep any [human decisions](human-review.md) separate from technical checks and scientific assessments.
+Neither a check nor an AI assessment expands the task's authority.
 
 If claim text or evidence changes, use a new attempt.
 Preserve the prior ledger, manuscript, result, and reviews.
@@ -198,8 +198,9 @@ A structurally valid review can record partial or negative support and still acc
 The checker makes sure that the references and declared review scope match the records.
 It does not judge scientific support.
 
-Before proposing extra experiments, identify the unresolved explanation and discriminating observation.
-State the smallest useful resources and seek the existing required authorization.
+Before extra experiments, identify the unresolved explanation and the observation that would distinguish it.
+Use the smallest test that answers the question within scope.
+Seek approval for any expansion of access, budget or scope.
 Do not retry until a preferred verdict appears.
 
 ## Inspect and migrate only the selected scope

@@ -1,13 +1,13 @@
 # Coordinate research tasks
 
-Keep dependent steps for one output together, even across several files or skills.
-Delegate only within existing authority and budget.
-Use another assistant only for independent review or tasks that can proceed separately with clear owners and outputs.
-Resume existing assignments from their saved records.
-Use the existing [stages](workflow.md) to decide what evidence the research needs.
-This procedure adds records, not a scheduler or tool permissions.
-Apply the [human review procedure](human-review.md) to every delegated output and AI assessment.
-Technical task acceptance does not authorize dependent research without human approval or a matching waiver.
+Use parallel work when it improves speed, coverage or independent scrutiny.
+Give each worker a clear question, output and share of the authorized budget.
+Check the returned evidence against the relevant [stage](workflow.md) and use it within scope.
+Apply any [explicit review checkpoints](human-review.md) to the affected steps, including delegated work.
+Technical acceptance and AI assessments cannot expand that scope.
+
+For routine delegation, use the project's existing records.
+Use the contract and attempt format below when the task needs fixed, auditable handoffs or the project already uses it.
 
 ## Choose responsibilities
 
@@ -18,24 +18,15 @@ A reviewer inspects that output against the task requirements.
 For independent review, use a separate reviewer in a fresh context.
 Supply the fixed output, evidence and criteria.
 Omit the preferred conclusion.
-If no independent reviewer is available, report the unmet requirement.
-Label any assessment by the author as self-review.
-Keep work that requires independent review on hold.
+If no independent reviewer is available, label self-review accurately.
+Hold only the parts that require independence.
 
-1. Select only tasks that need separate ownership or review.
-2. Record the execution mode and its reason in `STATE.md` when state exists.
-3. Assign one coordinator to shared `STATE.md`, `CLAIMS.md`, and task contracts.
-4. Give each worker a separate output directory.
-5. Assign one reviewer to each review record.
-
-If workers share writable files without workspace isolation, run their tasks in sequence.
-If separate assistants are unavailable, perform only roles that do not require independence.
-The coordinator records technical task acceptance after inspecting the review evidence.
-The coordinator can delegate that decision to one named reviewer in the task's acceptance conditions.
-The decision owner alone writes the final review record.
-Do not treat a worker message or a runtime task status as an acceptance decision.
-Present the output and AI assessment to the researcher before dependent research proceeds.
-Delegating technical acceptance does not delegate the researcher's authority.
+Assign one coordinator to shared records.
+Keep workers' writes separate or schedule conflicting edits in sequence.
+For a formal contract, the coordinator inspects the evidence and records technical acceptance.
+The coordinator can name a reviewer to make that decision in the contract.
+Only the designated owner writes the final review.
+A worker's completion message alone cannot establish acceptance.
 
 ## Select records and paths
 
@@ -89,9 +80,8 @@ Template values do not establish authorization or completed work.
 6. State when the worker must stop.
 7. Save the current contract and copy its exact bytes to the attempt's `task.json` before dispatch.
 
-Include the required human review in `acceptance` and `stop_condition`, unless a matching waiver applies.
-Link the actual human decision or waiver in the contract's acceptance conditions when one already permits the task.
-Keep its authority and limits in the linked record rather than copying them into several contracts.
+Include any explicit review checkpoints in `acceptance` and `stop_condition`.
+Link relevant decisions or waivers to their authoritative records.
 
 The coordinator makes the contract copy before the worker starts.
 The worker must not edit either contract file.
@@ -107,7 +97,7 @@ Each entry contains `task_path`, `task_revision`, `result_path`, `result_sha256`
 `task_path` identifies the upstream current contract, so later revisions remain visible.
 The result identifies its own fixed contract copy.
 The review must accept that exact result and remain valid under the rules below.
-Before dependent dispatch, also establish the required human approval or matching waiver for its inputs and next action.
+Confirm that the downstream task falls within scope and satisfies any explicit review checkpoint.
 Keep optional background sources in `inputs` instead of treating an unfinished branch as accepted work.
 For typed worker responses, use the optional [response collection contract](response-collection.md).
 It records literal coverage without replacing task acceptance or human decisions.
@@ -147,7 +137,7 @@ Keep its support assessments in the existing review.
 Use the optional task acceptance block in [REVIEW.md](../templates/REVIEW.md).
 Keep ordinary S7 discussions in that template's existing prose sections.
 The acceptance block is the authority for technical task acceptance.
-Record the human decision separately under the [human review procedure](human-review.md#record-the-human-decision).
+Record any [human decision](human-review.md#record-the-human-decision) separately.
 HTML comments do not supply active acceptance content.
 Comment markers inside fenced code remain literal data.
 
@@ -160,7 +150,7 @@ Comment markers inside fenced code remain literal data.
 7. As the decision owner, save `accepted`, `rework`, or `blocked` in a new review record.
 
 `accepted` means that this result meets its contract.
-An AI `accepted` decision alone does not authorize the next research task.
+Continue with authorized downstream work once its requirements are met.
 `rework` means that the result needs correction.
 `blocked` means that required evidence or access is missing.
 If a required input is unavailable, record the limit and withhold acceptance.
@@ -199,8 +189,8 @@ If it disagrees with those records, rebuild the summary from them.
 4. Apply the existing [job recovery rules](workflow.md#s4-implement-and-run) to active or unknown jobs.
 5. Update the shared index and one next action after the decision.
 
-Restore human review requests, their exact output versions, and any active waiver before scheduling dependent work.
-If a waiver ended or was revoked, restore the required human review.
+Restore explicit checkpoints, version-specific decisions and any active waivers.
+When a waiver expires or the researcher revokes it, reinstate the corresponding checkpoint.
 
 Use task ID, revision, and attempt ID to recognize duplicate completion messages.
 Message delivery does not prove that a result was saved or accepted.

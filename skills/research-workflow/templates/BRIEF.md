@@ -3,7 +3,7 @@
 Use known project facts.
 Mark missing facts as unknown.
 Do not infer permission from a resource appearing in this file.
-Follow [human review](../references/human-review.md) for research outputs and unresolved research choices.
+Record any explicit [review checkpoints](../references/human-review.md) and the actions they cover.
 Replace template links with project links before saving this record.
 
 ## Goal and scope
@@ -38,7 +38,7 @@ Time limit: Unknown.
 Compute and spending limits: Unknown.
 Storage limits: Unknown.
 Existing authorization and its source: None recorded.
-Human decision and review waiver records: None linked.
+Explicit checkpoints, decisions or waivers, if any: None linked.
 Actions that need a user decision: None recorded.
 Publication target and deadline: Unknown.
 

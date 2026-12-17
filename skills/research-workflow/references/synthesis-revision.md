@@ -4,7 +4,7 @@ A synthesis explains what several sources support together.
 A literal aggregate preserves worker responses without adding a joint conclusion.
 Use [response collection](response-collection.md) when a task needs these distinct artifacts.
 Keep scientific support judgments in the existing [evidence review](evidence-ledger.md#assess-support-in-the-existing-review).
-Keep permission in the existing [human review records](human-review.md).
+Honor any [explicit review checkpoints](human-review.md) that cover the synthesis or revision.
 
 ## Build the joint answer
 
@@ -47,7 +47,7 @@ The [W022 cases](../../../tests/synthesis) provide bounded examples, not a gener
 A dependency closure includes every output that uses a changed premise.
 Freeze the initial draft, evidence versions, feedback, and criteria before revision.
 Keep the feedback's actual source visible, including synthetic or delegated AI feedback.
-Use the existing human-review boundary before dependent research.
+Use feedback to revise the argument within the requested scope.
 
 1. Locate each requested scientific correction and the claim that it changes.
 2. List correct facts, counterevidence, and conditions to retain, plus evidence-based reasons for withdrawing earlier conclusions.

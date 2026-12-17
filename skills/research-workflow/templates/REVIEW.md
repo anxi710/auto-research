@@ -4,8 +4,8 @@ Use this file for review, meeting preparation, a talk, or a response to reviewer
 Keep plans separate from events that occurred.
 Record AI review as simulation.
 Use only the sections that the requested task needs.
-By default, propose changes without editing the reviewed files.
-Present proposed changes for human review before dependent work uses them.
+For a critique alone, propose changes.
+When revisions are in scope, use checked findings to make them.
 For standalone work, put needed human decision fields in the requested output or response.
 Follow [human review](../references/human-review.md) for the decision and waiver records below.
 Replace template links with project links before saving this record.
@@ -57,7 +57,7 @@ Decision ID and date: Not recorded.
 Presented output paths and exact revisions or SHA256 digests: Not recorded.
 Evidence, uncertainties, and alternatives: Not recorded.
 Requested next actions: Not recorded.
-Decision status: Pending.
+Decision status, if required: Not recorded.
 Researcher and decision source: Not recorded.
 Approved next actions and limits: None.
 Reasons or requested revisions: None recorded.
@@ -78,7 +78,7 @@ End condition: Not recorded.
 Waiver status: Not granted.
 End or revocation source: None recorded.
 
-Use this section only for an explicit waiver under the shared human review rule.
+Use this section only when the researcher waives an explicit checkpoint.
 Use `active`, `ended`, or `revoked` after the researcher grants the waiver.
 Retain the original scope and source after the waiver ends.
 Link this record from project navigation instead of copying its fields.

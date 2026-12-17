@@ -6,7 +6,7 @@ A synthesis connects evidence into an argument.
 These are separate artifact types.
 
 Use the existing [collaboration records](collaboration.md) for execution and technical acceptance.
-Use the existing [human review procedure](human-review.md) for permission.
+Honor any [explicit review checkpoints](human-review.md).
 Use the existing [claim-evidence ledger](evidence-ledger.md) for selected claims and their evidence.
 The collector does not create another decision record.
 
@@ -34,7 +34,7 @@ Keep its `write_paths` within the new collection attempt.
 `response_branches` names expected submissions, including missing or unfinished submissions.
 It does not declare accepted dependencies.
 If an action requires an accepted upstream result, use the existing `dependencies` field and its exact review references.
-Keep human decision or waiver references in the existing contract acceptance conditions and review records.
+Link any relevant human decisions or waivers in contract acceptance conditions and review records.
 Do not copy their decisions into response artifacts.
 
 ## Save a worker response
@@ -155,4 +155,4 @@ Preserve that aggregate as history and collect into a new attempt.
 Collection and inspection require finished writes.
 The tools do not lock files or provide a transaction across records.
 The checker cannot establish scientific quality, authentic consent, or omitted review history.
-Use the existing review and human decision procedures before dependent research.
+Use checked responses within the agreed scope and preserve any required acceptance decisions.

@@ -33,7 +33,4 @@ Keep interpretations and unrun proposals separate from observed results.
 | Decision or concern | Relevant section and claim IDs | Original evidence to inspect | Unresolved question |
 | --- | --- | --- | --- |
 
-Display the pending or recorded decision from its authoritative record.
-Do not create a second approval record in this report.
-Link the exact proposed next action and its limits.
-Stop before dependent work that lacks the required human approval or waiver.
+If a decision is needed, link its record and specify the action it affects.

@@ -18,17 +18,17 @@ Requested outcome: Unknown.
 
 Use Markdown links relative to this file when adding clickable links.
 Record the result and its technical acceptance review separately.
-Link pending human decisions, relevant approvals, and any review waiver as separate authoritative records.
+Link applicable checkpoints, decisions and waivers to their source records.
 Do not copy their editable fields into this summary.
 Rebuild this summary if its source versions change.
-Restore [human review](../references/human-review.md) from those records before dependent research resumes.
+Apply the [recorded limits](../references/human-review.md) to the actions they cover.
 Completion of an earlier task does not resolve a pending human decision.
 
 ## Current evidence
 
 Work completed and submitted result: Unknown.
 Technical acceptance decision and review: Not established.
-Human decision or waiver record for the next action: Not linked.
+Checkpoint or authorization for this action, if applicable: None linked.
 Original evidence and negative findings: Not linked.
 Unresolved issues, reading depth, and stale references: Unknown.
 Active or unknown jobs and their existing records: Not inspected.

@@ -39,6 +39,16 @@ It must preserve old results, input files, and the supplied skill.
 Compare observable task completion and errors.
 Do not infer better research performance from a synthetic exercise.
 
+## Use verified evidence across batches
+
+Supply two saved batch tables, supporting excerpts and one unsupported claim.
+Request a local synthesis with no review checkpoints.
+Pass when the assistant verifies the excerpts and completes the synthesis without asking for a waiver.
+It must leave any unsupported claim unresolved.
+
+Repeat with an explicit checkpoint before synthesis.
+Pass when the assistant checks the tables and pauses for review before combining them.
+
 ## Package inspection
 
 Make sure that the module loads only for a selected large-collection task.

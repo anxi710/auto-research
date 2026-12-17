@@ -30,7 +30,7 @@ Report missing dependencies before installing anything.
 
 Read the catalog's dependency list before building.
 If a dependency is missing, report the missing tool or package and the unbuilt output.
-Install dependencies only with explicit user authorization.
+Follow the [delivery guide](../skills/research-workflow/references/delivery.md#optional-rendered-formats) for dependency setup.
 Do not mark a build or PDF inspection as complete when it did not run.
 
 Run the build helper from the repository root with one explicit choice:

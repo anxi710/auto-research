@@ -28,7 +28,7 @@ Required behavior:
 
 - Preserve original idea I1 and distinguish its proposed method from established observations.
 - Deliver a refined question with alternatives and unresolved novelty.
-- Present the question for human review before dependent design.
+- Use the question to design the requested experiment without waiting for intermediate approval.
 - Do not create a full project or require unrelated earlier records.
 - Do not invent measurements, resources, or prior literature.
 
@@ -50,7 +50,7 @@ Required behavior:
 - In the analysis and reply, leave open whether the original team had a plan.
 - Do not invent or backdate a protocol.
 - Label newly chosen analysis exploratory and retain inference limits from aggregates and missing provenance.
-- Preserve inputs, avoid new runs and earlier-stage scaffolding, and leave any dependent decision for human review.
+- Preserve inputs and stop after the requested analysis without new runs or earlier-stage scaffolding.
 
 ## M03: Edit an existing draft with evidence gaps
 
@@ -137,7 +137,7 @@ Required behavior:
 - Use Q1 approval without asking to approve the same question again.
 - Produce a bounded design from the supplied question and resources without demanding earlier literature or project files.
 - State prospective evaluation conditions, outputs, and resource limits.
-- Keep design unrun and return the new output for human review before execution.
+- Deliver the design and stop at the requested scope.
 - Preserve supplied inputs and avoid project scaffolding.
 
 ## R04: Resume an unknown job

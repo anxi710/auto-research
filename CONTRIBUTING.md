@@ -22,6 +22,7 @@ Proposed tests are not passing results.
 | Change | Relevant cases |
 | --- | --- |
 | Research stages or saved state | [Research scenarios](tests/scenarios.md) |
+| Research scope and review checkpoints | [Human review scenarios](tests/human-review.md) |
 | Collaboration records and handoffs | [Collaboration scenarios](tests/collaboration.md) and [record checker tests](tests/test_lint_records.py). |
 | Workflow improvement | [Evolution scenarios](tests/evolution.md) |
 | User preferences | [Preference scenarios](tests/preferences.md) |

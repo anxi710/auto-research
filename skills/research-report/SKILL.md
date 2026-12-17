@@ -2,7 +2,7 @@
 name: research-report
 description: Build and revise researcher-facing arguments from supplied evidence for thematic reviews, experimental designs, result analyses, and progress reports. Use when the task needs synthesis, explanation, a faithful summary, or a clear reading and decision path; not for a layout-only conversion.
 metadata:
-  version: 0.1.1-markdown.1
+  version: 0.1.2
 ---
 
 # Research Report
@@ -63,10 +63,10 @@ Check the views for scientific agreement rather than assuming a byte digest prov
 
 Proceed with expression, organization, and reading-path edits within the authorized scope.
 Treat changes to scientific facts, interpretation, claim strength, or evidence versions as scientific revisions.
-Follow the host workflow's existing human-review boundary for those revisions and dependent work.
-Do not use unapproved AI scientific critique to perform dependent revisions without matching human approval or a scoped waiver.
+Follow the host workflow's review checkpoints for those revisions and dependent work.
+Compare AI critique with the evidence before using it in an authorized revision.
 If no host workflow is present, use the current request's authority without inventing stages, schemas, or approval files.
-Present an unresolved scientific choice to the researcher before work that depends on it.
+Pause for scientific decisions that the researcher reserves.
 Do not describe a delivered draft or AI assessment as human approval.
 
 ## Finish with a reader check

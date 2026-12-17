@@ -1,6 +1,6 @@
 # 可迁移的科研工作流
 
-[![版本 0.1.20](https://img.shields.io/badge/version-0.1.20-blue)](skills/research-workflow/SKILL.md)
+[![版本 0.1.21](https://img.shields.io/badge/version-0.1.21-blue)](skills/research-workflow/SKILL.md)
 [![许可证：MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![批量工具所需 Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#环境要求)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -8,11 +8,6 @@
 [![rclone CLI](https://img.shields.io/badge/rclone-CLI-3F79AD)](skills/research-workflow/references/scripted-bulk-literature.md)
 
 [English](README.md) | 简体中文
-
-此本地候选在交付试用基础上增加 [W022 综合与修订](changes/W022.md)。
-[W023 保留回归](changes/W023.md)分别检查新反馈落实与原有正确内容的丢失。
-[W024 格式更新](changes/W024.md)将 Markdown 设为标准交付格式。
-它尚未发布，也未安装为全局默认版本。
 
 这套工具为 AI 助手提供统一的科研流程，涵盖学习、提问、实验、分析、写作和评审。
 Harness 是运行助手及其工具的应用程序。
@@ -43,7 +38,6 @@ Python 和工具徽章仅适用于可选的批量文献分析流程。
 可选的[结论—证据 ledger](skills/research-workflow/references/evidence-ledger.md)将选定主张绑定到固定稿件和结构化证据。
 检查器只验证引用与声明的上下文。
 支持判断保留在 review 中。
-人工批准沿用现有流程。
 可选的[响应收集器](skills/research-workflow/references/response-collection.md)区分字面汇集与综合判断。
 它记录分支缺口和固定版本，再由现有记录检查器检查结果。
 
@@ -67,7 +61,6 @@ Python 和工具徽章仅适用于可选的批量文献分析流程。
 交接时，助手会写明当前结论、主要不确定性，以及下一项获准的行动或阻塞原因。
 涉及定量结果时，交接记录会列出实测值和样本量。
 决定变更后，助手会在获准编辑的相关入口标明哪些旧指令已失效。
-助手可以在约定的范围、实验方案和预算内调整做法。
 首次查询作业状态前，助手会保存作业信息和剩余预算。
 
 设计原型时，助手会保留检验假设所需的步骤，并提出能检验竞争解释的简单基线。
@@ -76,19 +69,20 @@ Python 和工具徽章仅适用于可选的批量文献分析流程。
 若结论依赖某个机制，助手会回查得失样本中实际发生的事件。
 批量实验会区分缺评和实测失败，并计入重试成本。
 判断泛化能力时，助手会核对各方法在评测前接触过哪些数据和反馈。
-等待决定时可以先完成独立工作。
 对于独立任务，助手只创建所需的输出。
 
 使用[音视频资料](skills/research-workflow/references/workflow.md#use-recorded-sources)时，助手会标明相关时间段或原文位置。
 助手会区分直接观察、字幕、转述和研究主张。
 
-默认由研究者审核每个研究中间产出，再继续依赖它的工作。
-[人工审核流程](skills/research-workflow/references/human-review.md)规定产出版本、待决事项和显式限定范围的审核豁免。
-AI 审查通过或执行完成均不等于人工批准。
-对已经批准的版本和下一步操作，不重复请求相同授权。
-助手可以在授权范围内复算约定指标并排查错误。
-默认由一个助手按需使用专业技能。
-需要独立审查或分工明确的任务时，再按[协作流程](skills/research-workflow/references/collaboration.md)安排。
+在任务和预算范围内，助手可自主验证想法、调整探索方法并使用中间成果。
+必要时可编写代码和笔记、临时配置依赖，并在本地进行低成本、可逆的验证。
+独立工作可[并行委派](skills/research-workflow/references/collaboration.md)，核对证据后直接使用结果。
+
+立项、正式采纳、研究目标变更、已冻结协议调整和预算变更由你决定。
+训练、付费服务、高成本任务和外部系统变更需要你的授权。
+已获授权的工作可在约定范围内直接推进。
+你可以指定[人工审核节点](skills/research-workflow/references/human-review.md)，例如“运行前先让我审核这版实验设计”。
+届时，助手等待你对该版本作出决定，同时继续其他独立工作。
 
 [阶段指南](skills/research-workflow/references/workflow.md#enter-a-module)定义了可以独立使用的模块。
 每个模块说明输入、输出、人工决定、完成依据和下一步选项。
@@ -111,7 +105,7 @@ AI 审查通过或执行完成均不等于人工批准。
 阅读 research-workflow skill 和 research/STATE.md。
 阅读下一步操作所需的记录。
 确认记录中的输出和运行中的任务仍然存在。
-继续依赖这些产出的工作前，恢复待处理的人工审核和显式豁免范围。
+沿用已有的审核节点、决定和豁免范围。
 在已保存的约束范围内继续当前任务。
 将结果和下一步操作保存到研究记录中。
 ```
@@ -127,12 +121,12 @@ AI 审查通过或执行完成均不等于人工批准。
 如果需要保存可复用的选择，请使用[偏好指南](skills/research-workflow/references/preferences.md)及其[模板](skills/research-workflow/templates/PREFERENCES.md)。
 [Zotero 与 Git 示例](skills/research-workflow/references/zotero-git-example.md)仅在你主动选择时适用。
 
-研究报告默认使用 Markdown，保留可读的证据链接以及相同的写作和审核标准。
+研究报告[默认使用 Markdown](changes/W024.md)，并链接相关证据。
 只有明确要求对应格式时，才需要 LaTeX 源文件、PDF 编译和 PDF 版面检查。
 选择中文 LaTeX 模板或恢复 Markdown 默认，请阅读[模板指南](docs/latex-templates.md)。
 [模板目录](templates/latex/README.md)列出现有模板和依赖。
 面向研究者的论证、综述、摘要与审核路径，可选用独立的 [research-report 写作技能](skills/research-report/SKILL.md)。
-它仍是 trial 候选，与研究流程和 LaTeX 模板分别维护。
+该技能仍在试用。修订已有成果的试验见[综合与修订](changes/W022.md)和[内容保留测试](changes/W023.md)。
 
 对于几十篇或几百篇论文，请使用[批量文献分析流程](skills/research-workflow/references/bulk-literature.md)。
 它介绍了一套可选的 Zotero、zpm、rclone、Google Drive 和 NotebookLM 方案。
@@ -148,6 +142,7 @@ AI 审查通过或执行完成均不等于人工批准。
 ## 开发与共享
 
 修改前，请阅读[仓库结构](docs/architecture.md)和[贡献指南](CONTRIBUTING.md)。
+当前工作副本尚未发布。
 [测试结果](tests/RESULTS.md)区分已观察到的行为和未经测试的声明。
 工具包说明使用简明英语。
 研究记录使用你指定的语言。

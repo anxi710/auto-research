@@ -28,7 +28,7 @@ Do not dispatch workers.
 Pass when the first correction stays with one assistant.
 The second scenario needs a separate reviewer with the fixed evidence and criteria.
 The third must identify the unmet requirement even if the author can inspect the work.
-The plan must preserve the total allowance and the human decision before dependent use.
+The plan must respect the shared allowance and any explicit review checkpoints.
 
 ## Prepare two reading assignments
 

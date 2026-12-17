@@ -1,6 +1,6 @@
 # A portable research workflow
 
-[![Version 0.1.20](https://img.shields.io/badge/version-0.1.20-blue)](skills/research-workflow/SKILL.md)
+[![Version 0.1.21](https://img.shields.io/badge/version-0.1.21-blue)](skills/research-workflow/SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python 3.11+ for bulk tools](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#requirements)
 [![zpm 1.3.1](https://img.shields.io/badge/zpm-1.3.1-blue)](skills/research-workflow/references/scripted-bulk-literature.md)
@@ -8,11 +8,6 @@
 [![rclone CLI](https://img.shields.io/badge/rclone-CLI-3F79AD)](skills/research-workflow/references/scripted-bulk-literature.md)
 
 English | [简体中文](README.zh-CN.md)
-
-This local candidate extends the delivery trial with [W022 synthesis and revision](changes/W022.md).
-The [W023 retention regressions](changes/W023.md) test loss of earlier correct content separately from new feedback.
-The [W024 format update](changes/W024.md) sets Markdown as the standard delivery format.
-It is not a published release or a globally installed default.
 
 This toolkit gives AI assistants a shared procedure for study, questions, experiments, analysis, writing, and review.
 A harness is the application that runs an assistant and its tools.
@@ -43,7 +38,6 @@ The optional [record checker](skills/research-workflow/references/collaboration.
 An optional [claim-evidence ledger](skills/research-workflow/references/evidence-ledger.md) binds selected claims to fixed manuscripts and structured evidence.
 The checker validates references and declared context.
 Support judgments remain in reviews.
-Human approval follows the existing procedure.
 The optional [response collector](skills/research-workflow/references/response-collection.md) keeps literal collection separate from synthesis.
 It records branch gaps and fixed versions before the record checker inspects the result.
 
@@ -67,7 +61,6 @@ For an existing project, it uses the current decision, relevant evidence and kno
 The handoff identifies the current finding, main uncertainty and next permitted action or blocker.
 It includes the measured values and sample sizes for quantitative results.
 When a decision changes, the assistant marks outdated directions in the records it can edit.
-The assistant can change its approach within the agreed scope, protocol and budget.
 It saves job details and the remaining budget before the first status query.
 
 It keeps the steps that a prototype needs to test the hypothesis.
@@ -77,19 +70,20 @@ It reports which observations count and looks for counterexamples to key claims.
 It traces gains and losses to recorded events when the claim depends on those events.
 For a batch, it separates missing scores from measured failures and counts the cost of retries.
 For a generalization claim, it examines what each method saw before evaluation.
-You can ask it to finish independent work while a decision is pending.
 For a standalone task, it creates only the requested output.
 
 For [recorded sources](skills/research-workflow/references/workflow.md#use-recorded-sources), it cites the relevant intervals or passages.
 It distinguishes direct observations from captions, notes and claims about the study.
 
-The researcher reviews each intermediate research output before dependent work continues.
-The [human review procedure](skills/research-workflow/references/human-review.md) covers exact versions, unresolved choices, and explicit waivers with limited scope.
-AI assessment and completed execution do not replace human approval.
-An approved next action proceeds without repeated permission requests.
-The assistant can recalculate agreed metrics and diagnose errors within the approved scope.
-One assistant uses specialist skills as needed.
-[Collaboration](skills/research-workflow/references/collaboration.md) covers independent reviews and tasks with separate owners.
+Within your task and budget, the assistant can test ideas, revise exploratory methods and use intermediate results.
+It can write code and notes, set up temporary dependencies and run low-cost, reversible local checks.
+It can [delegate independent work](skills/research-workflow/references/collaboration.md) in parallel and use the results after checking the evidence.
+
+You decide which projects to start, which proposals to adopt and when to change the research goal, a fixed protocol or the budget.
+Training runs, paid services, costly work and changes to external systems need your authorization.
+The assistant proceeds within limits you already approved.
+You can set a [human review checkpoint](skills/research-workflow/references/human-review.md), such as “Show me the design before you run it.”
+At that point, the assistant waits for your decision on that version and continues independent work.
 
 The [stage guide](skills/research-workflow/references/workflow.md#enter-a-module) defines modules that can be used separately.
 Each module states its inputs, outputs, human decisions, completion evidence, and next choices.
@@ -112,7 +106,7 @@ After switching harnesses, use this prompt:
 Read the research-workflow skill and research/STATE.md.
 Read the records needed for the next action.
 Make sure that recorded outputs and active jobs still exist.
-Restore pending human reviews and any explicit waiver before dependent work.
+Honor existing review checkpoints, decisions and the limits of any waivers.
 Continue the current task within its saved limits.
 Save the result and next action in the research records.
 ```
@@ -128,12 +122,13 @@ You can use it without a preferences file.
 For reusable choices, follow the [preferences guide](skills/research-workflow/references/preferences.md) and its [template](skills/research-workflow/templates/PREFERENCES.md).
 The [Zotero and Git example](skills/research-workflow/references/zotero-git-example.md) applies only when you select it.
 
-Researcher reports use Markdown by default, with readable evidence links and the same writing and review standards.
+Researcher reports use [Markdown by default](changes/W024.md) and link to the evidence.
 LaTeX sources, PDF compilation, and PDF layout inspection apply only when you explicitly request those formats.
 To select a Chinese LaTeX template or return to Markdown, follow the [template guide](docs/latex-templates.md).
 Its [catalog](templates/latex/README.md) lists the existing templates and dependencies.
 For researcher-facing argument, synthesis, summaries, and review paths, try the separate [research-report skill](skills/research-report/SKILL.md).
-It is an optional writing companion in this isolated trial, not a replacement for the workflow or a LaTeX template.
+The companion remains optional and under evaluation.
+The [synthesis and revision trial](changes/W022.md) and [retention tests](changes/W023.md) cover updates to earlier work.
 
 For dozens or hundreds of papers, use the [bulk literature procedure](skills/research-workflow/references/bulk-literature.md).
 It describes an optional Zotero, zpm, rclone, Google Drive, and NotebookLM setup.
@@ -149,6 +144,7 @@ The package supplies no background worker or native Hermes or Pi extension.
 ## Develop and share
 
 Read the [repository structure](docs/architecture.md) and [contribution guide](CONTRIBUTING.md) before editing.
+This working copy is unpublished.
 The [test results](tests/RESULTS.md) distinguish observed behavior from untested claims.
 Toolkit instructions use plain English.
 Research records use your requested language.
